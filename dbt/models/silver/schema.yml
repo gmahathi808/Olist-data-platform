@@ -1,0 +1,44 @@
+version: 2
+
+# SILVER LAYER: cleaned, typed copies of the raw tables (views).
+models:
+  - name: stg_orders
+    description: "Orders with timestamps converted from text."
+    columns:
+      - name: order_id
+        data_tests: [unique, not_null]
+  - name: stg_customers
+    description: "One row per customer_id (Olist creates a new customer_id for every order)."
+    columns:
+      - name: customer_id
+        data_tests: [unique, not_null]
+  - name: stg_order_items
+    description: "Order items with prices as numbers."
+  - name: stg_payments
+    description: "Payments with values as numbers. An order can have several payments."
+  - name: stg_reviews
+    description: "One review per order; the latest is kept when the source has duplicates (547 orders)."
+    columns:
+      - name: order_id
+        description: "Unique here: proves the duplicate reviews were removed."
+        data_tests: [unique, not_null]
+  - name: stg_products
+    description: "Products with English category names and corrected column names."
+    columns:
+      - name: product_id
+        data_tests: [unique, not_null]
+  - name: stg_sellers
+    description: "Sellers with cleaned city and state."
+    columns:
+      - name: seller_id
+        data_tests: [unique, not_null]
+  - name: stg_geolocation
+    description: "One averaged location per zip prefix (from ~1 million raw rows)."
+    columns:
+      - name: zip_prefix
+        data_tests: [unique, not_null]
+  - name: stg_category_translation
+    description: "Portuguese to English category names, plus 2 that Olist did not translate."
+    columns:
+      - name: product_category_name
+        data_tests: [unique]

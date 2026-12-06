@@ -1,0 +1,181 @@
+version: 2
+
+# ---------------------------------------------------------------------------
+# GOLD LAYER: data dictionary + data quality tests
+#   severity: error -> the pipeline FAILS (structural rules that must hold)
+#   severity: warn  -> known issue in the source data, tracked in the DQ score
+#   meta.pii: true  -> personal data; analysts only see the masked views
+# ---------------------------------------------------------------------------
+
+models:
+  - name: fact_orders
+    description: "One row per order. Main table for analysis, dashboards and ML."
+    meta:
+      owner: "Data Engineering"
+      layer: gold
+    columns:
+      - name: order_id
+        description: "Unique order identifier (primary key)."
+        data_tests: [unique, not_null]
+      - name: customer_unique_id
+        description: "The real customer who placed the order. Links to dim_customer."
+        meta: {pii: true}
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_customer')
+                field: customer_unique_id
+      - name: order_date
+        description: "Purchase date. Links to dim_date."
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_date')
+                field: date_day
+      - name: order_status
+        description: "Order status as given by Olist."
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['delivered', 'shipped', 'canceled', 'unavailable', 'invoiced', 'processing', 'created', 'approved']
+      - name: order_revenue
+        description: "Sum of item prices (R$), excluding freight."
+      - name: freight_total
+        description: "Sum of freight charges (R$)."
+      - name: payment_total
+        description: "Sum of all payments for the order (R$)."
+      - name: main_payment_type
+        description: "Payment method that covered the largest share of the order."
+      - name: review_score
+        description: "Customer review score from 1 (worst) to 5 (best); latest review if several."
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [1, 2, 3, 4, 5]
+                quote: false
+      - name: delivery_days
+        description: "Calendar days from purchase to delivery."
+      - name: delay_days
+        description: "Delivery date minus estimated date. Positive = late."
+      - name: is_late
+        description: "TRUE if delivered on a later calendar day than estimated (see docs/glossary.md). NULL if not delivered."
+
+  - name: fact_order_items
+    description: "One row per item in an order. Used for revenue by category and seller."
+    meta:
+      owner: "Data Engineering"
+      layer: gold
+    columns:
+      - name: order_id
+        description: "Order the item belongs to."
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('fact_orders')
+                field: order_id
+      - name: product_id
+        description: "Product sold. Links to dim_product."
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('dim_product')
+                field: product_id
+      - name: seller_id
+        description: "Seller of the item. Links to dim_seller."
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('dim_seller')
+                field: seller_id
+      - name: price
+        description: "Item price (R$)."
+        data_tests: [not_null]
+
+  - name: dim_customer
+    description: "One row per real customer (customer_unique_id). Contains personal data."
+    meta:
+      owner: "Customer Analytics"
+      layer: gold
+      contains_pii: true
+    columns:
+      - name: customer_unique_id
+        description: "Unique customer identifier (primary key)."
+        meta: {pii: true}
+        data_tests: [unique, not_null]
+      - name: city
+        description: "City of the customer's most recent order."
+        meta: {pii: true}
+      - name: state
+        description: "State (UF) of the customer's most recent order."
+      - name: zip_prefix
+        description: "First 5 digits of the customer's zip code."
+        meta: {pii: true}
+      - name: total_orders
+        description: "Number of orders the customer has placed."
+      - name: customer_segment
+        description: "One-time buyer (1 order), Returning (2), Loyal (3+)."
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['One-time buyer', 'Returning (2 orders)', 'Loyal (3+ orders)']
+
+  - name: dim_product
+    description: "One row per product, with English category."
+    meta:
+      owner: "Catalog team"
+      layer: gold
+    columns:
+      - name: product_id
+        description: "Unique product identifier (primary key)."
+        data_tests: [unique, not_null]
+      - name: category
+        description: "English category name; 'unknown' when the source has none."
+        data_tests:
+          - not_null
+
+  - name: dim_seller
+    description: "One row per seller, with location."
+    meta:
+      owner: "Seller operations"
+      layer: gold
+    columns:
+      - name: seller_id
+        description: "Unique seller identifier (primary key)."
+        data_tests: [unique, not_null]
+      - name: latitude
+        description: "Average latitude of the seller's zip prefix."
+        data_tests:
+          - not_null:
+              config:
+                severity: warn
+
+  - name: dim_date
+    description: "Calendar table, one row per day."
+    meta:
+      owner: "Data Engineering"
+      layer: gold
+    columns:
+      - name: date_day
+        description: "The date (primary key)."
+        data_tests: [unique, not_null]
+
+  - name: dim_customer_masked
+    description: "PII-safe customer table for analysts: ID hashed, city removed, zip shortened."
+    meta:
+      owner: "Data Governance"
+      layer: gold
+      access: "analyst role"
+    columns:
+      - name: customer_key
+        description: "MD5 hash of customer_unique_id. Joins to fact_orders_masked."
+        data_tests: [unique, not_null]
+
+  - name: fact_orders_masked
+    description: "fact_orders with the customer ID replaced by its hash, for the analyst role."
+    meta:
+      owner: "Data Governance"
+      layer: gold
+      access: "analyst role"

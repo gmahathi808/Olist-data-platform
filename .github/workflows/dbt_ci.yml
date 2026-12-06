@@ -1,0 +1,44 @@
+# Runs the whole dbt pipeline and all data quality tests on every push to main.
+# If a test with severity "error" fails, this workflow fails (red X on GitHub).
+name: dbt build and data quality tests
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:        # also allows a manual run from the Actions tab
+
+jobs:
+  dbt-build:
+    runs-on: ubuntu-latest
+
+    env:
+      # Values come from GitHub Secrets (Settings -> Secrets and variables -> Actions)
+      DBT_HOST: ${{ secrets.DBT_HOST }}
+      DBT_USER: ${{ secrets.DBT_USER }}
+      DBT_PASSWORD: ${{ secrets.DBT_PASSWORD }}
+      DBT_DBNAME: ${{ secrets.DBT_DBNAME }}
+      DATABASE_URL: ${{ secrets.DATABASE_URL }}
+
+    steps:
+      - name: Check out the code
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install packages
+        run: pip install dbt-postgres pandas sqlalchemy "psycopg[binary]" python-dotenv
+
+      - name: Check the database connection
+        working-directory: dbt
+        run: dbt debug
+
+      - name: Build models and run all tests
+        working-directory: dbt
+        run: dbt build
+
+      - name: Record data quality results
+        if: always()          # record results even when a test fails
+        run: python governance/record_dq_results.py
