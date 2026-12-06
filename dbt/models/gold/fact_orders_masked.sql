@@ -4,6 +4,7 @@
 select
     order_id,
     md5(customer_unique_id) as customer_key,
+    customer_state,
     order_date,
     order_status,
     items_count,

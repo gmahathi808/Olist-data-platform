@@ -26,6 +26,8 @@ models:
               arguments:
                 to: ref('dim_customer')
                 field: customer_unique_id
+      - name: customer_state
+        description: "Customer's state (UF) at the time of this order."
       - name: order_date
         description: "Purchase date. Links to dim_date."
         data_tests:
@@ -161,6 +163,23 @@ models:
       - name: date_day
         description: "The date (primary key)."
         data_tests: [unique, not_null]
+
+  - name: ml_order_features
+    description: "One row per delivered, reviewed order with model features. Input for the low-review ML model."
+    meta:
+      owner: "Data Science"
+      layer: gold
+    columns:
+      - name: order_id
+        data_tests: [unique, not_null]
+      - name: is_low_review
+        description: "ML target: 1 if review score is 1 or 2 (see glossary), else 0."
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: [0, 1]
+                quote: false
 
   - name: dim_customer_masked
     description: "PII-safe customer table for analysts: ID hashed, city removed, zip shortened."

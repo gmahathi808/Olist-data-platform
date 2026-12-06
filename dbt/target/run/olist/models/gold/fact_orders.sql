@@ -33,6 +33,7 @@ payments as (
 select
     o.order_id,
     c.customer_unique_id,
+    c.state                                      as customer_state,   -- state at the time of THIS order
     o.purchased_at::date                         as order_date,       -- joins to dim_date
     o.order_status,
     o.purchased_at,
