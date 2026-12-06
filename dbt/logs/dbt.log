@@ -1,0 +1,1782 @@
+[0m13:58:04.416467 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CF1EFEA270>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CF1CB50CD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CF21A63890>]}
+
+
+============================== 13:58:04.425325 | 1b2241b7-d506-461d-b1da-fdcf09ad3a3e ==============================
+[0m13:58:04.425325 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m13:58:04.426174 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'static_parser': 'True', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\turum\\Desktop\\Olist data platform\\dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt debug', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'C:\\Users\\turum\\Desktop\\Olist data platform\\dbt\\logs'}
+[0m13:58:04.426790 [debug] [MainThread]: Tracking: tracking
+[0m13:58:04.493430 [info ] [MainThread]: dbt version: 1.13.0-b1
+[0m13:58:04.493991 [info ] [MainThread]: python version: 3.14.5
+[0m13:58:04.494403 [info ] [MainThread]: python path: C:\Users\turum\Desktop\Olist data platform\venv\Scripts\python.exe
+[0m13:58:04.494839 [info ] [MainThread]: os info: Windows-11-10.0.26300-SP0
+[0m13:58:04.793980 [info ] [MainThread]: Using profiles dir at C:\Users\turum\Desktop\Olist data platform\dbt
+[0m13:58:04.794856 [info ] [MainThread]: Using profiles.yml file at C:\Users\turum\Desktop\Olist data platform\dbt\profiles.yml
+[0m13:58:04.795927 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\turum\Desktop\Olist data platform\dbt\dbt_project.yml
+[0m13:58:04.799387 [info ] [MainThread]: adapter type: postgres
+[0m13:58:04.800048 [info ] [MainThread]: adapter version: 1.11.0
+[0m13:58:04.926358 [info ] [MainThread]: Configuration:
+[0m13:58:04.927048 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m13:58:04.927674 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m13:58:04.928238 [info ] [MainThread]: Required dependencies:
+[0m13:58:04.928870 [debug] [MainThread]: Executing "git --help"
+[0m13:58:05.016676 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m13:58:05.017250 [debug] [MainThread]: STDERR: "b''"
+[0m13:58:05.017706 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m13:58:05.018152 [info ] [MainThread]: Connection:
+[0m13:58:05.018562 [info ] [MainThread]:   host: ep-twilight-salad-bd7iziby-pooler.c-8.us-east-2.aws.neon.tech
+[0m13:58:05.018903 [info ] [MainThread]:   port: 5432
+[0m13:58:05.019312 [info ] [MainThread]:   user: neondb_owner
+[0m13:58:05.019616 [info ] [MainThread]:   database: olist
+[0m13:58:05.019921 [info ] [MainThread]:   schema: public
+[0m13:58:05.020239 [info ] [MainThread]:   connect_timeout: 15
+[0m13:58:05.020542 [info ] [MainThread]:   role: None
+[0m13:58:05.020965 [info ] [MainThread]:   search_path: None
+[0m13:58:05.021346 [info ] [MainThread]:   keepalives_idle: 0
+[0m13:58:05.021683 [info ] [MainThread]:   sslmode: require
+[0m13:58:05.021991 [info ] [MainThread]:   sslcert: None
+[0m13:58:05.022465 [info ] [MainThread]:   sslkey: None
+[0m13:58:05.022957 [info ] [MainThread]:   sslrootcert: None
+[0m13:58:05.023641 [info ] [MainThread]:   application_name: dbt
+[0m13:58:05.024136 [info ] [MainThread]:   autocommit: False
+[0m13:58:05.024824 [info ] [MainThread]:   retries: 1
+[0m13:58:05.025570 [info ] [MainThread]: Registered adapter: postgres=1.11.0
+[0m13:58:05.733415 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m13:58:10.073420 [debug] [MainThread]: Using postgres connection "debug"
+[0m13:58:10.074194 [debug] [MainThread]: On debug: select 1 as id
+[0m13:58:10.074715 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m13:58:16.522102 [debug] [MainThread]: SQL status: SELECT 1 in 6.447 seconds
+[0m13:58:16.525590 [debug] [MainThread]: On debug: Close
+[0m13:58:16.529379 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m13:58:16.531278 [info ] [MainThread]: [32mAll checks passed![0m
+[0m13:58:16.533687 [debug] [MainThread]: Command `dbt debug` succeeded at 13:58:16.533342 after 12.41 seconds
+[0m13:58:16.535077 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m13:58:16.536039 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CF21B05E00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CF21D47530>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CF1CB4C6B0>]}
+[0m13:58:16.536840 [debug] [MainThread]: Flushing usage events
+[0m13:58:19.389254 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m13:58:53.322258 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A55BBB5E80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A559720CD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A55E61F9D0>]}
+
+
+============================== 13:58:53.328044 | c4d5cf44-1215-487c-9dac-8d0d77a1239d ==============================
+[0m13:58:53.328044 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m13:58:53.328954 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'target_path': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\turum\\Desktop\\Olist data platform\\dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'invocation_command': 'dbt run', 'log_path': 'C:\\Users\\turum\\Desktop\\Olist data platform\\dbt\\logs'}
+[0m13:58:53.329464 [debug] [MainThread]: Tracking: tracking
+[0m13:58:53.667468 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'c4d5cf44-1215-487c-9dac-8d0d77a1239d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A55E58B5C0>]}
+[0m13:58:53.768471 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'c4d5cf44-1215-487c-9dac-8d0d77a1239d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A55E763790>]}
+[0m13:58:53.771801 [info ] [MainThread]: Registered adapter: postgres=1.11.0
+[0m13:58:54.210036 [debug] [MainThread]: checksum: 9c3a6c3a7f07e8e9e472df5ae600bf343a947b49c0fcf1538177675fbf88b02e, vars: {}, profile: olist, target: dev, version: 1.13.0b1
+[0m13:58:54.211765 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m13:58:54.213097 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': 'c4d5cf44-1215-487c-9dac-8d0d77a1239d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A55E5B1750>]}
+[0m13:58:57.872311 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'c4d5cf44-1215-487c-9dac-8d0d77a1239d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A55E3CB980>]}
+[0m13:58:57.961936 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\turum\Desktop\Olist data platform\dbt\target\manifest.json
+[0m13:58:57.986674 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\turum\Desktop\Olist data platform\dbt\target\semantic_manifest.json
+[0m13:58:58.048815 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\turum\Desktop\Olist data platform\dbt\target\osi_document.json
+[0m13:58:58.080853 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'c4d5cf44-1215-487c-9dac-8d0d77a1239d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A55F0C4830>]}
+[0m13:58:58.081348 [info ] [MainThread]: Found 15 models, 9 sources, 481 macros
+[0m13:58:58.081836 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'c4d5cf44-1215-487c-9dac-8d0d77a1239d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A55EC47860>]}
+[0m13:58:58.084587 [info ] [MainThread]: 
+[0m13:58:58.084971 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m13:58:58.085289 [info ] [MainThread]: 
+[0m13:58:58.085789 [debug] [MainThread]: Acquiring new postgres connection 'master'
+[0m13:58:58.092257 [debug] [ThreadPool]: Acquiring new postgres connection 'list_olist'
+[0m13:58:58.101464 [debug] [ThreadPool]: Acquiring new postgres connection 'list_olist'
+[0m13:58:58.162024 [debug] [ThreadPool]: Using postgres connection "list_olist"
+[0m13:58:58.162978 [debug] [ThreadPool]: On list_olist: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "connection_name": "list_olist"} */
+
+    select distinct nspname from pg_namespace
+  
+[0m13:58:58.163279 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m13:58:58.162521 [debug] [ThreadPool]: Using postgres connection "list_olist"
+[0m13:58:58.163711 [debug] [ThreadPool]: On list_olist: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "connection_name": "list_olist"} */
+
+    select distinct nspname from pg_namespace
+  
+[0m13:58:58.164523 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m13:59:01.987680 [debug] [ThreadPool]: SQL status: SELECT 4 in 3.823 seconds
+[0m13:59:01.989673 [debug] [ThreadPool]: On list_olist: Close
+[0m13:59:01.988160 [debug] [ThreadPool]: SQL status: SELECT 4 in 3.825 seconds
+[0m13:59:01.990837 [debug] [ThreadPool]: On list_olist: Close
+[0m13:59:01.991856 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_olist, now create_olist_silver)
+[0m13:59:01.992226 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_olist, now create_olist_gold)
+[0m13:59:01.993430 [debug] [ThreadPool]: Creating schema "database: "olist"
+schema: "gold"
+"
+[0m13:59:01.997090 [debug] [ThreadPool]: Using postgres connection "create_olist_gold"
+[0m13:59:01.997376 [debug] [ThreadPool]: On create_olist_gold: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "connection_name": "create_olist_gold"} */
+create schema if not exists "gold"
+[0m13:59:01.997638 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m13:59:01.993030 [debug] [ThreadPool]: Creating schema "database: "olist"
+schema: "silver"
+"
+[0m13:59:01.999009 [debug] [ThreadPool]: Using postgres connection "create_olist_silver"
+[0m13:59:01.999444 [debug] [ThreadPool]: On create_olist_silver: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "connection_name": "create_olist_silver"} */
+create schema if not exists "silver"
+[0m13:59:01.999794 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m13:59:05.679480 [debug] [ThreadPool]: SQL status: CREATE SCHEMA in 3.682 seconds
+[0m13:59:05.680496 [debug] [ThreadPool]: SQL status: CREATE SCHEMA in 3.681 seconds
+[0m13:59:05.685088 [debug] [ThreadPool]: On create_olist_silver: COMMIT
+[0m13:59:05.685878 [debug] [ThreadPool]: Using postgres connection "create_olist_silver"
+[0m13:59:05.686642 [debug] [ThreadPool]: On create_olist_silver: COMMIT
+[0m13:59:05.682803 [debug] [ThreadPool]: On create_olist_gold: COMMIT
+[0m13:59:05.687668 [debug] [ThreadPool]: Using postgres connection "create_olist_gold"
+[0m13:59:05.688489 [debug] [ThreadPool]: On create_olist_gold: COMMIT
+[0m13:59:06.234113 [debug] [ThreadPool]: SQL status: COMMIT in 0.547 seconds
+[0m13:59:06.235318 [debug] [ThreadPool]: On create_olist_silver: Close
+[0m13:59:06.234747 [debug] [ThreadPool]: SQL status: COMMIT in 0.546 seconds
+[0m13:59:06.235935 [debug] [ThreadPool]: On create_olist_gold: Close
+[0m13:59:06.239790 [debug] [ThreadPool]: Acquiring new postgres connection 'list_olist_silver'
+[0m13:59:06.242458 [debug] [ThreadPool]: Acquiring new postgres connection 'list_olist_gold'
+[0m13:59:06.246324 [debug] [ThreadPool]: Using postgres connection "list_olist_gold"
+[0m13:59:06.246644 [debug] [ThreadPool]: On list_olist_gold: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "connection_name": "list_olist_gold"} */
+select
+      'olist' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'gold'
+    union all
+    select
+      'olist' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'gold'
+    union all
+    select
+      'olist' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'gold'
+    union all
+    select distinct
+     'olist' as database,
+     proname as name,
+     ns.nspname as schema,
+     'function' as type
+    from pg_proc
+     join pg_namespace as ns on pronamespace = ns.oid
+    where ns.nspname ilike 'gold'
+  
+[0m13:59:06.245403 [debug] [ThreadPool]: Using postgres connection "list_olist_silver"
+[0m13:59:06.247258 [debug] [ThreadPool]: On list_olist_silver: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "connection_name": "list_olist_silver"} */
+select
+      'olist' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'silver'
+    union all
+    select
+      'olist' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'silver'
+    union all
+    select
+      'olist' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'silver'
+    union all
+    select distinct
+     'olist' as database,
+     proname as name,
+     ns.nspname as schema,
+     'function' as type
+    from pg_proc
+     join pg_namespace as ns on pronamespace = ns.oid
+    where ns.nspname ilike 'silver'
+  
+[0m13:59:06.247558 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m13:59:06.246956 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m13:59:09.974807 [debug] [ThreadPool]: SQL status: SELECT 0 in 3.727 seconds
+[0m13:59:09.977005 [debug] [ThreadPool]: On list_olist_silver: ROLLBACK
+[0m13:59:09.975478 [debug] [ThreadPool]: SQL status: SELECT 0 in 3.728 seconds
+[0m13:59:09.978422 [debug] [ThreadPool]: On list_olist_gold: ROLLBACK
+[0m13:59:10.488626 [debug] [ThreadPool]: On list_olist_gold: Close
+[0m13:59:10.489635 [debug] [ThreadPool]: On list_olist_silver: Close
+[0m13:59:10.496995 [debug] [MainThread]: Using postgres connection "master"
+[0m13:59:10.497525 [debug] [MainThread]: On master: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "connection_name": "master"} */
+select distinct
+        dependent_namespace.nspname as dependent_schema,
+        dependent_class.relname as dependent_name,
+        referenced_namespace.nspname as referenced_schema,
+        referenced_class.relname as referenced_name
+
+    -- Query for views: views are entries in pg_class with an entry in pg_rewrite, but we avoid
+    -- a seq scan on pg_rewrite by leveraging the fact there is an "internal" row in pg_depend for
+    -- the view...
+    from pg_class as dependent_class
+    join pg_namespace as dependent_namespace on dependent_namespace.oid = dependent_class.relnamespace
+    join pg_depend as dependent_depend on dependent_depend.refobjid = dependent_class.oid
+        and dependent_depend.classid = 'pg_rewrite'::regclass
+        and dependent_depend.refclassid = 'pg_class'::regclass
+        and dependent_depend.deptype = 'i'
+
+    -- ... and via pg_depend (that has a row per column, hence the need for "distinct" above, and
+    -- making sure to exclude the internal row to avoid a view appearing to depend on itself)...
+    join pg_depend as joining_depend on joining_depend.objid = dependent_depend.objid
+        and joining_depend.classid = 'pg_rewrite'::regclass
+        and joining_depend.refclassid = 'pg_class'::regclass
+        and joining_depend.refobjid != dependent_depend.refobjid
+
+    -- ... we can find the tables they query from in pg_class, but excluding system tables. Note we
+    -- don't need need to exclude _dependent_ system tables, because they only query from other
+    -- system tables, and so are automatically excluded by excluding _referenced_ system tables
+    join pg_class as referenced_class on referenced_class.oid = joining_depend.refobjid
+    join pg_namespace as referenced_namespace on referenced_namespace.oid = referenced_class.relnamespace
+        and referenced_namespace.nspname != 'information_schema'
+        and referenced_namespace.nspname not like 'pg\_%'
+
+    order by
+        dependent_schema, dependent_name, referenced_schema, referenced_name;
+[0m13:59:10.497959 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m13:59:14.610553 [debug] [MainThread]: SQL status: SELECT 0 in 4.112 seconds
+[0m13:59:14.612521 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'c4d5cf44-1215-487c-9dac-8d0d77a1239d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A55F55C350>]}
+[0m13:59:14.613329 [debug] [MainThread]: On master: ROLLBACK
+[0m13:59:15.049027 [debug] [MainThread]: On master: COMMIT
+[0m13:59:15.049946 [debug] [MainThread]: Using postgres connection "master"
+[0m13:59:15.050462 [debug] [MainThread]: On master: COMMIT
+[0m13:59:16.015574 [debug] [MainThread]: SQL status: COMMIT in 0.965 seconds
+[0m13:59:16.016246 [debug] [MainThread]: On master: Close
+[0m13:59:16.028695 [debug] [Thread-3 (]: Began running node model.olist.stg_geolocation
+[0m13:59:16.029482 [debug] [Thread-1 (]: Began running node model.olist.stg_category_translation
+[0m13:59:16.030062 [debug] [Thread-4 (]: Began running node model.olist.stg_order_items
+[0m13:59:16.030651 [debug] [Thread-2 (]: Began running node model.olist.stg_customers
+[0m13:59:16.031441 [info ] [Thread-3 (]: 3 of 15 START sql view model silver.stg_geolocation ............................ [RUN]
+[0m13:59:16.034947 [debug] [Thread-3 (]: Acquiring new postgres connection 'model.olist.stg_geolocation'
+[0m13:59:16.033067 [info ] [Thread-4 (]: 4 of 15 START sql view model silver.stg_order_items ............................ [RUN]
+[0m13:59:16.032188 [info ] [Thread-1 (]: 1 of 15 START sql view model silver.stg_category_translation ................... [RUN]
+[0m13:59:16.033863 [info ] [Thread-2 (]: 2 of 15 START sql view model silver.stg_customers .............................. [RUN]
+[0m13:59:16.035803 [debug] [Thread-3 (]: Began compiling node model.olist.stg_geolocation
+[0m13:59:16.036699 [debug] [Thread-4 (]: Acquiring new postgres connection 'model.olist.stg_order_items'
+[0m13:59:16.068265 [debug] [Thread-1 (]: Acquiring new postgres connection 'model.olist.stg_category_translation'
+[0m13:59:16.069348 [debug] [Thread-2 (]: Acquiring new postgres connection 'model.olist.stg_customers'
+[0m13:59:16.079238 [debug] [Thread-3 (]: Writing injected SQL for node "model.olist.stg_geolocation"
+[0m13:59:16.081346 [debug] [Thread-4 (]: Began compiling node model.olist.stg_order_items
+[0m13:59:16.086674 [debug] [Thread-4 (]: Writing injected SQL for node "model.olist.stg_order_items"
+[0m13:59:16.083057 [debug] [Thread-2 (]: Began compiling node model.olist.stg_customers
+[0m13:59:16.082086 [debug] [Thread-1 (]: Began compiling node model.olist.stg_category_translation
+[0m13:59:16.093797 [debug] [Thread-1 (]: Writing injected SQL for node "model.olist.stg_category_translation"
+[0m13:59:16.090524 [debug] [Thread-2 (]: Writing injected SQL for node "model.olist.stg_customers"
+[0m13:59:16.099070 [debug] [Thread-3 (]: Began executing node model.olist.stg_geolocation
+[0m13:59:16.115095 [debug] [Thread-1 (]: Began executing node model.olist.stg_category_translation
+[0m13:59:16.168274 [debug] [Thread-1 (]: Writing runtime sql for node "model.olist.stg_category_translation"
+[0m13:59:16.169134 [debug] [Thread-4 (]: Began executing node model.olist.stg_order_items
+[0m13:59:16.173053 [debug] [Thread-4 (]: Writing runtime sql for node "model.olist.stg_order_items"
+[0m13:59:16.169733 [debug] [Thread-3 (]: Writing runtime sql for node "model.olist.stg_geolocation"
+[0m13:59:16.173652 [debug] [Thread-2 (]: Began executing node model.olist.stg_customers
+[0m13:59:16.177524 [debug] [Thread-2 (]: Writing runtime sql for node "model.olist.stg_customers"
+[0m13:59:16.182056 [debug] [Thread-3 (]: Using postgres connection "model.olist.stg_geolocation"
+[0m13:59:16.182982 [debug] [Thread-3 (]: On model.olist.stg_geolocation: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "node_id": "model.olist.stg_geolocation"} */
+
+  create view "olist"."silver"."stg_geolocation__dbt_tmp"
+    
+    
+  as (
+    -- Silver: ONE location per zip prefix.
+-- The raw table has ~1 million rows with many points per zip prefix;
+-- we average them so it can be joined to customers and sellers.
+select
+    geolocation_zip_code_prefix                 as zip_prefix,
+    avg(geolocation_lat::numeric)::numeric(9, 6) as latitude,
+    avg(geolocation_lng::numeric)::numeric(9, 6) as longitude,
+    min(upper(geolocation_state))               as state
+from "olist"."raw"."geolocation"
+group by geolocation_zip_code_prefix
+  );
+[0m13:59:16.183701 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m13:59:16.184833 [debug] [Thread-1 (]: Using postgres connection "model.olist.stg_category_translation"
+[0m13:59:16.186798 [debug] [Thread-1 (]: On model.olist.stg_category_translation: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "node_id": "model.olist.stg_category_translation"} */
+
+  create view "olist"."silver"."stg_category_translation__dbt_tmp"
+    
+    
+  as (
+    -- Silver: Portuguese -> English category names.
+-- Two categories are missing from Olist's translation file, so we add them here.
+select
+    product_category_name,
+    product_category_name_english
+from "olist"."raw"."category_translation"
+
+union all
+
+select * from (values
+    ('portateis_cozinha_e_preparadores_de_alimentos', 'portable_kitchen_and_food_preparers'),
+    ('pc_gamer', 'pc_gamer')
+) as missing(product_category_name, product_category_name_english)
+  );
+[0m13:59:16.187349 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m13:59:16.185552 [debug] [Thread-4 (]: Using postgres connection "model.olist.stg_order_items"
+[0m13:59:16.186190 [debug] [Thread-2 (]: Using postgres connection "model.olist.stg_customers"
+[0m13:59:16.188634 [debug] [Thread-2 (]: On model.olist.stg_customers: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "node_id": "model.olist.stg_customers"} */
+
+  create view "olist"."silver"."stg_customers__dbt_tmp"
+    
+    
+  as (
+    -- Silver: one row per customer_id. Note: Olist gives a NEW customer_id for every
+-- order, so customer_unique_id is the real person.
+select
+    customer_id,
+    customer_unique_id,
+    customer_zip_code_prefix          as zip_prefix,    -- kept as text: leading zeros matter
+    initcap(trim(customer_city))      as city,
+    upper(trim(customer_state))       as state
+from "olist"."raw"."customers"
+  );
+[0m13:59:16.189169 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m13:59:16.188045 [debug] [Thread-4 (]: On model.olist.stg_order_items: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "node_id": "model.olist.stg_order_items"} */
+
+  create view "olist"."silver"."stg_order_items__dbt_tmp"
+    
+    
+  as (
+    -- Silver: one row per item in an order.
+select
+    order_id,
+    order_item_id::int                  as order_item_id,
+    product_id,
+    seller_id,
+    shipping_limit_date::timestamp      as shipping_limit_at,
+    price::numeric(10, 2)               as price,
+    freight_value::numeric(10, 2)       as freight_value
+from "olist"."raw"."order_items"
+  );
+[0m13:59:16.189877 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m13:59:19.941969 [debug] [Thread-2 (]: Postgres adapter: Postgres error: relation "raw.customers" does not exist
+LINE 15: from "olist"."raw"."customers"
+              ^
+
+[0m13:59:19.942711 [debug] [Thread-2 (]: On model.olist.stg_customers: ROLLBACK
+[0m13:59:19.943465 [debug] [Thread-4 (]: Postgres adapter: Postgres error: relation "raw.order_items" does not exist
+LINE 16: from "olist"."raw"."order_items"
+              ^
+
+[0m13:59:19.943771 [debug] [Thread-4 (]: On model.olist.stg_order_items: ROLLBACK
+[0m13:59:19.944627 [debug] [Thread-1 (]: Postgres adapter: Postgres error: relation "raw.category_translation" does not exist
+LINE 12: from "olist"."raw"."category_translation"
+              ^
+
+[0m13:59:19.945097 [debug] [Thread-1 (]: On model.olist.stg_category_translation: ROLLBACK
+[0m13:59:19.946214 [debug] [Thread-3 (]: Postgres adapter: Postgres error: relation "raw.geolocation" does not exist
+LINE 15: from "olist"."raw"."geolocation"
+              ^
+
+[0m13:59:19.946542 [debug] [Thread-3 (]: On model.olist.stg_geolocation: ROLLBACK
+[0m13:59:20.388391 [debug] [Thread-2 (]: On model.olist.stg_customers: Close
+[0m13:59:20.390791 [debug] [Thread-4 (]: On model.olist.stg_order_items: Close
+[0m13:59:20.390254 [debug] [Thread-3 (]: On model.olist.stg_geolocation: Close
+[0m13:59:20.389605 [debug] [Thread-1 (]: On model.olist.stg_category_translation: Close
+[0m13:59:20.558617 [debug] [Thread-2 (]: Database Error in model stg_customers (models\silver\stg_customers.sql)
+  relation "raw.customers" does not exist
+  LINE 15: from "olist"."raw"."customers"
+                ^
+  compiled code at target\run\olist\models\silver\stg_customers.sql
+[0m13:59:20.562531 [debug] [Thread-4 (]: Database Error in model stg_order_items (models\silver\stg_order_items.sql)
+  relation "raw.order_items" does not exist
+  LINE 16: from "olist"."raw"."order_items"
+                ^
+  compiled code at target\run\olist\models\silver\stg_order_items.sql
+[0m13:59:20.559428 [debug] [Thread-1 (]: Database Error in model stg_category_translation (models\silver\stg_category_translation.sql)
+  relation "raw.category_translation" does not exist
+  LINE 12: from "olist"."raw"."category_translation"
+                ^
+  compiled code at target\run\olist\models\silver\stg_category_translation.sql
+[0m13:59:20.563514 [debug] [Thread-3 (]: Database Error in model stg_geolocation (models\silver\stg_geolocation.sql)
+  relation "raw.geolocation" does not exist
+  LINE 15: from "olist"."raw"."geolocation"
+                ^
+  compiled code at target\run\olist\models\silver\stg_geolocation.sql
+[0m13:59:20.565631 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'c4d5cf44-1215-487c-9dac-8d0d77a1239d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A55F0D9BD0>]}
+[0m13:59:20.567130 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'c4d5cf44-1215-487c-9dac-8d0d77a1239d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A55F466DE0>]}
+[0m13:59:20.567491 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'c4d5cf44-1215-487c-9dac-8d0d77a1239d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A55C0C33D0>]}
+[0m13:59:20.568254 [error] [Thread-1 (]: 1 of 15 ERROR creating sql view model silver.stg_category_translation .......... [[31mERROR[0m in 4.50s]
+[0m13:59:20.566066 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'c4d5cf44-1215-487c-9dac-8d0d77a1239d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A55F0D3A70>]}
+[0m13:59:20.566797 [error] [Thread-2 (]: 2 of 15 ERROR creating sql view model silver.stg_customers ..................... [[31mERROR[0m in 4.49s]
+[0m13:59:20.568956 [error] [Thread-3 (]: 3 of 15 ERROR creating sql view model silver.stg_geolocation ................... [[31mERROR[0m in 4.53s]
+[0m13:59:20.570166 [debug] [Thread-1 (]: Finished running node model.olist.stg_category_translation
+[0m13:59:20.572009 [debug] [Thread-2 (]: Finished running node model.olist.stg_customers
+[0m13:59:20.571080 [error] [Thread-4 (]: 4 of 15 ERROR creating sql view model silver.stg_order_items ................... [[31mERROR[0m in 4.53s]
+[0m13:59:20.572860 [debug] [Thread-3 (]: Finished running node model.olist.stg_geolocation
+[0m13:59:20.573558 [debug] [Thread-1 (]: Began running node model.olist.stg_orders
+[0m13:59:20.574107 [debug] [Thread-7 (]: Marking all children of 'model.olist.stg_category_translation' to be skipped because of status 'error'.  Reason: Database Error in model stg_category_translation (models\silver\stg_category_translation.sql)
+  relation "raw.category_translation" does not exist
+  LINE 12: from "olist"."raw"."category_translation"
+                ^
+  compiled code at target\run\olist\models\silver\stg_category_translation.sql.
+[0m13:59:20.574517 [debug] [Thread-2 (]: Began running node model.olist.stg_payments
+[0m13:59:20.575104 [debug] [Thread-4 (]: Finished running node model.olist.stg_order_items
+[0m13:59:20.575489 [debug] [Thread-3 (]: Began running node model.olist.stg_reviews
+[0m13:59:20.577465 [debug] [Thread-7 (]: Marking all children of 'model.olist.stg_customers' to be skipped because of status 'error'.  Reason: Database Error in model stg_customers (models\silver\stg_customers.sql)
+  relation "raw.customers" does not exist
+  LINE 15: from "olist"."raw"."customers"
+                ^
+  compiled code at target\run\olist\models\silver\stg_customers.sql.
+[0m13:59:20.575962 [info ] [Thread-1 (]: 5 of 15 START sql view model silver.stg_orders ................................. [RUN]
+[0m13:59:20.579580 [debug] [Thread-4 (]: Began running node model.olist.stg_sellers
+[0m13:59:20.578725 [info ] [Thread-2 (]: 6 of 15 START sql view model silver.stg_payments ............................... [RUN]
+[0m13:59:20.581139 [debug] [Thread-7 (]: Marking all children of 'model.olist.stg_geolocation' to be skipped because of status 'error'.  Reason: Database Error in model stg_geolocation (models\silver\stg_geolocation.sql)
+  relation "raw.geolocation" does not exist
+  LINE 15: from "olist"."raw"."geolocation"
+                ^
+  compiled code at target\run\olist\models\silver\stg_geolocation.sql.
+[0m13:59:20.580407 [info ] [Thread-3 (]: 7 of 15 START sql view model silver.stg_reviews ................................ [RUN]
+[0m13:59:20.582093 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.olist.stg_category_translation, now model.olist.stg_orders)
+[0m13:59:20.584147 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.olist.stg_customers, now model.olist.stg_payments)
+[0m13:59:20.583148 [info ] [Thread-4 (]: 8 of 15 START sql view model silver.stg_sellers ................................ [RUN]
+[0m13:59:20.585963 [debug] [Thread-7 (]: Marking all children of 'model.olist.stg_order_items' to be skipped because of status 'error'.  Reason: Database Error in model stg_order_items (models\silver\stg_order_items.sql)
+  relation "raw.order_items" does not exist
+  LINE 16: from "olist"."raw"."order_items"
+                ^
+  compiled code at target\run\olist\models\silver\stg_order_items.sql.
+[0m13:59:20.586942 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly model.olist.stg_geolocation, now model.olist.stg_reviews)
+[0m13:59:20.587681 [debug] [Thread-1 (]: Began compiling node model.olist.stg_orders
+[0m13:59:20.588410 [debug] [Thread-2 (]: Began compiling node model.olist.stg_payments
+[0m13:59:20.589328 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly model.olist.stg_order_items, now model.olist.stg_sellers)
+[0m13:59:20.590451 [debug] [Thread-3 (]: Began compiling node model.olist.stg_reviews
+[0m13:59:20.592889 [debug] [Thread-1 (]: Writing injected SQL for node "model.olist.stg_orders"
+[0m13:59:20.595692 [debug] [Thread-2 (]: Writing injected SQL for node "model.olist.stg_payments"
+[0m13:59:20.596219 [debug] [Thread-4 (]: Began compiling node model.olist.stg_sellers
+[0m13:59:20.600722 [debug] [Thread-4 (]: Writing injected SQL for node "model.olist.stg_sellers"
+[0m13:59:20.598130 [debug] [Thread-3 (]: Writing injected SQL for node "model.olist.stg_reviews"
+[0m13:59:20.601696 [debug] [Thread-1 (]: Began executing node model.olist.stg_orders
+[0m13:59:20.606428 [debug] [Thread-1 (]: Writing runtime sql for node "model.olist.stg_orders"
+[0m13:59:20.602335 [debug] [Thread-2 (]: Began executing node model.olist.stg_payments
+[0m13:59:20.610343 [debug] [Thread-2 (]: Writing runtime sql for node "model.olist.stg_payments"
+[0m13:59:20.610825 [debug] [Thread-4 (]: Began executing node model.olist.stg_sellers
+[0m13:59:20.614635 [debug] [Thread-4 (]: Writing runtime sql for node "model.olist.stg_sellers"
+[0m13:59:20.611431 [debug] [Thread-3 (]: Began executing node model.olist.stg_reviews
+[0m13:59:20.618131 [debug] [Thread-3 (]: Writing runtime sql for node "model.olist.stg_reviews"
+[0m13:59:20.615408 [debug] [Thread-1 (]: Using postgres connection "model.olist.stg_orders"
+[0m13:59:20.618984 [debug] [Thread-1 (]: On model.olist.stg_orders: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "node_id": "model.olist.stg_orders"} */
+
+  create view "olist"."silver"."stg_orders__dbt_tmp"
+    
+    
+  as (
+    -- Silver: one row per order, timestamps converted from text.
+select
+    order_id,
+    customer_id,
+    order_status,
+    order_purchase_timestamp::timestamp       as purchased_at,
+    order_approved_at::timestamp              as approved_at,
+    order_delivered_carrier_date::timestamp   as shipped_at,
+    order_delivered_customer_date::timestamp  as delivered_at,
+    order_estimated_delivery_date::timestamp  as estimated_delivery_at
+from "olist"."raw"."orders"
+  );
+[0m13:59:20.620526 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m13:59:20.619852 [debug] [Thread-2 (]: Using postgres connection "model.olist.stg_payments"
+[0m13:59:20.621609 [debug] [Thread-2 (]: On model.olist.stg_payments: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "node_id": "model.olist.stg_payments"} */
+
+  create view "olist"."silver"."stg_payments__dbt_tmp"
+    
+    
+  as (
+    -- Silver: one row per payment (an order can be paid in several parts).
+select
+    order_id,
+    payment_sequential::int             as payment_sequential,
+    payment_type,
+    payment_installments::int           as payment_installments,
+    payment_value::numeric(10, 2)       as payment_value
+from "olist"."raw"."payments"
+  );
+[0m13:59:20.622084 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m13:59:20.622683 [debug] [Thread-4 (]: Using postgres connection "model.olist.stg_sellers"
+[0m13:59:20.623970 [debug] [Thread-4 (]: On model.olist.stg_sellers: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "node_id": "model.olist.stg_sellers"} */
+
+  create view "olist"."silver"."stg_sellers__dbt_tmp"
+    
+    
+  as (
+    -- Silver: one row per seller.
+select
+    seller_id,
+    seller_zip_code_prefix          as zip_prefix,
+    initcap(trim(seller_city))      as city,
+    upper(trim(seller_state))       as state
+from "olist"."raw"."sellers"
+  );
+[0m13:59:20.624507 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+[0m13:59:20.623380 [debug] [Thread-3 (]: Using postgres connection "model.olist.stg_reviews"
+[0m13:59:20.625191 [debug] [Thread-3 (]: On model.olist.stg_reviews: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "node_id": "model.olist.stg_reviews"} */
+
+  create view "olist"."silver"."stg_reviews__dbt_tmp"
+    
+    
+  as (
+    -- Silver: ONE review per order.
+-- In the raw data 547 orders have more than one review; we keep the most recent.
+with ranked as (
+    select
+        review_id,
+        order_id,
+        review_score::int                       as review_score,
+        nullif(trim(review_comment_title), '')   as comment_title,
+        nullif(trim(review_comment_message), '') as comment_message,
+        review_creation_date::timestamp          as created_at,
+        review_answer_timestamp::timestamp       as answered_at,
+        row_number() over (
+            partition by order_id
+            order by review_creation_date::timestamp desc,
+                     review_answer_timestamp::timestamp desc
+        ) as rn
+    from "olist"."raw"."reviews"
+)
+select
+    review_id,
+    order_id,
+    review_score,
+    comment_title,
+    comment_message,
+    created_at,
+    answered_at
+from ranked
+where rn = 1
+  );
+[0m13:59:20.625810 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m13:59:24.023105 [debug] [Thread-4 (]: Postgres adapter: Postgres error: relation "raw.sellers" does not exist
+LINE 13: from "olist"."raw"."sellers"
+              ^
+
+[0m13:59:24.025254 [debug] [Thread-4 (]: On model.olist.stg_sellers: ROLLBACK
+[0m13:59:24.022205 [debug] [Thread-1 (]: Postgres adapter: Postgres error: relation "raw.orders" does not exist
+LINE 17: from "olist"."raw"."orders"
+              ^
+
+[0m13:59:24.027872 [debug] [Thread-1 (]: On model.olist.stg_orders: ROLLBACK
+[0m13:59:24.029251 [debug] [Thread-3 (]: Postgres adapter: Postgres error: relation "raw.reviews" does not exist
+LINE 23:     from "olist"."raw"."reviews"
+                  ^
+
+[0m13:59:24.026474 [debug] [Thread-2 (]: Postgres adapter: Postgres error: relation "raw.payments" does not exist
+LINE 14: from "olist"."raw"."payments"
+              ^
+
+[0m13:59:24.031303 [debug] [Thread-2 (]: On model.olist.stg_payments: ROLLBACK
+[0m13:59:24.030252 [debug] [Thread-3 (]: On model.olist.stg_reviews: ROLLBACK
+[0m13:59:24.519127 [debug] [Thread-1 (]: On model.olist.stg_orders: Close
+[0m13:59:24.520884 [debug] [Thread-3 (]: On model.olist.stg_reviews: Close
+[0m13:59:24.522237 [debug] [Thread-2 (]: On model.olist.stg_payments: Close
+[0m13:59:24.524037 [debug] [Thread-4 (]: On model.olist.stg_sellers: Close
+[0m13:59:24.543174 [debug] [Thread-1 (]: Database Error in model stg_orders (models\silver\stg_orders.sql)
+  relation "raw.orders" does not exist
+  LINE 17: from "olist"."raw"."orders"
+                ^
+  compiled code at target\run\olist\models\silver\stg_orders.sql
+[0m13:59:24.544794 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'c4d5cf44-1215-487c-9dac-8d0d77a1239d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A55F9840B0>]}
+[0m13:59:24.546575 [error] [Thread-1 (]: 5 of 15 ERROR creating sql view model silver.stg_orders ........................ [[31mERROR[0m in 3.96s]
+[0m13:59:24.548996 [debug] [Thread-1 (]: Finished running node model.olist.stg_orders
+[0m13:59:24.550541 [debug] [Thread-1 (]: Began running node model.olist.stg_products
+[0m13:59:24.552000 [debug] [Thread-7 (]: Marking all children of 'model.olist.stg_orders' to be skipped because of status 'error'.  Reason: Database Error in model stg_orders (models\silver\stg_orders.sql)
+  relation "raw.orders" does not exist
+  LINE 17: from "olist"."raw"."orders"
+                ^
+  compiled code at target\run\olist\models\silver\stg_orders.sql.
+[0m13:59:24.553234 [info ] [Thread-1 (]: 9 of 15 SKIP relation silver.stg_products ...................................... [[33mSKIP[0m]
+[0m13:59:24.568142 [debug] [Thread-4 (]: Database Error in model stg_sellers (models\silver\stg_sellers.sql)
+  relation "raw.sellers" does not exist
+  LINE 13: from "olist"."raw"."sellers"
+                ^
+  compiled code at target\run\olist\models\silver\stg_sellers.sql
+[0m13:59:24.570581 [debug] [Thread-3 (]: Database Error in model stg_reviews (models\silver\stg_reviews.sql)
+  relation "raw.reviews" does not exist
+  LINE 23:     from "olist"."raw"."reviews"
+                    ^
+  compiled code at target\run\olist\models\silver\stg_reviews.sql
+[0m13:59:24.572045 [debug] [Thread-1 (]: Finished running node model.olist.stg_products
+[0m13:59:24.577684 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'c4d5cf44-1215-487c-9dac-8d0d77a1239d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A55F9ABDD0>]}
+[0m13:59:24.579281 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'c4d5cf44-1215-487c-9dac-8d0d77a1239d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A55F4B3BF0>]}
+[0m13:59:24.581175 [debug] [Thread-2 (]: Database Error in model stg_payments (models\silver\stg_payments.sql)
+  relation "raw.payments" does not exist
+  LINE 14: from "olist"."raw"."payments"
+                ^
+  compiled code at target\run\olist\models\silver\stg_payments.sql
+[0m13:59:24.581812 [debug] [Thread-1 (]: Began running node model.olist.dim_customer
+[0m13:59:24.582896 [error] [Thread-4 (]: 8 of 15 ERROR creating sql view model silver.stg_sellers ....................... [[31mERROR[0m in 3.99s]
+[0m13:59:24.585265 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'c4d5cf44-1215-487c-9dac-8d0d77a1239d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A55ED891F0>]}
+[0m13:59:24.584419 [error] [Thread-3 (]: 7 of 15 ERROR creating sql view model silver.stg_reviews ....................... [[31mERROR[0m in 3.99s]
+[0m13:59:24.586568 [info ] [Thread-1 (]: 10 of 15 SKIP relation gold.dim_customer ....................................... [[33mSKIP[0m]
+[0m13:59:24.588058 [debug] [Thread-4 (]: Finished running node model.olist.stg_sellers
+[0m13:59:24.589185 [error] [Thread-2 (]: 6 of 15 ERROR creating sql view model silver.stg_payments ...................... [[31mERROR[0m in 4.00s]
+[0m13:59:24.590631 [debug] [Thread-3 (]: Finished running node model.olist.stg_reviews
+[0m13:59:24.591780 [debug] [Thread-1 (]: Finished running node model.olist.dim_customer
+[0m13:59:24.592893 [debug] [Thread-4 (]: Began running node model.olist.dim_date
+[0m13:59:24.594768 [debug] [Thread-2 (]: Finished running node model.olist.stg_payments
+[0m13:59:24.595572 [debug] [Thread-7 (]: Marking all children of 'model.olist.stg_sellers' to be skipped because of status 'error'.  Reason: Database Error in model stg_sellers (models\silver\stg_sellers.sql)
+  relation "raw.sellers" does not exist
+  LINE 13: from "olist"."raw"."sellers"
+                ^
+  compiled code at target\run\olist\models\silver\stg_sellers.sql.
+[0m13:59:24.596903 [debug] [Thread-3 (]: Began running node model.olist.fact_order_items
+[0m13:59:24.598047 [debug] [Thread-1 (]: Began running node model.olist.dim_product
+[0m13:59:24.598943 [info ] [Thread-4 (]: 11 of 15 SKIP relation gold.dim_date ........................................... [[33mSKIP[0m]
+[0m13:59:24.599943 [debug] [Thread-7 (]: Marking all children of 'model.olist.stg_reviews' to be skipped because of status 'error'.  Reason: Database Error in model stg_reviews (models\silver\stg_reviews.sql)
+  relation "raw.reviews" does not exist
+  LINE 23:     from "olist"."raw"."reviews"
+                    ^
+  compiled code at target\run\olist\models\silver\stg_reviews.sql.
+[0m13:59:24.600507 [info ] [Thread-3 (]: 12 of 15 SKIP relation gold.fact_order_items ................................... [[33mSKIP[0m]
+[0m13:59:24.601476 [debug] [Thread-2 (]: Began running node model.olist.dim_seller
+[0m13:59:24.602677 [debug] [Thread-4 (]: Finished running node model.olist.dim_date
+[0m13:59:24.602032 [info ] [Thread-1 (]: 13 of 15 SKIP relation gold.dim_product ........................................ [[33mSKIP[0m]
+[0m13:59:24.603949 [debug] [Thread-7 (]: Marking all children of 'model.olist.stg_payments' to be skipped because of status 'error'.  Reason: Database Error in model stg_payments (models\silver\stg_payments.sql)
+  relation "raw.payments" does not exist
+  LINE 14: from "olist"."raw"."payments"
+                ^
+  compiled code at target\run\olist\models\silver\stg_payments.sql.
+[0m13:59:24.604800 [debug] [Thread-3 (]: Finished running node model.olist.fact_order_items
+[0m13:59:24.605681 [info ] [Thread-2 (]: 14 of 15 SKIP relation gold.dim_seller ......................................... [[33mSKIP[0m]
+[0m13:59:24.607024 [debug] [Thread-1 (]: Finished running node model.olist.dim_product
+[0m13:59:24.608320 [debug] [Thread-4 (]: Began running node model.olist.fact_orders
+[0m13:59:24.608841 [debug] [Thread-2 (]: Finished running node model.olist.dim_seller
+[0m13:59:24.609475 [info ] [Thread-4 (]: 15 of 15 SKIP relation gold.fact_orders ........................................ [[33mSKIP[0m]
+[0m13:59:24.610101 [debug] [Thread-4 (]: Finished running node model.olist.fact_orders
+[0m13:59:24.612109 [debug] [MainThread]: On master: COMMIT
+[0m13:59:24.612598 [debug] [MainThread]: Using postgres connection "master"
+[0m13:59:24.612913 [debug] [MainThread]: On master: COMMIT
+[0m13:59:24.613180 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m13:59:28.310653 [debug] [MainThread]: SQL status: COMMIT in 3.697 seconds
+[0m13:59:28.311324 [debug] [MainThread]: On master: Close
+[0m13:59:28.313107 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m13:59:28.313760 [debug] [MainThread]: Connection 'create_olist_gold' was properly closed.
+[0m13:59:28.314057 [debug] [MainThread]: Connection 'create_olist_silver' was properly closed.
+[0m13:59:28.314315 [debug] [MainThread]: Connection 'list_olist_silver' was properly closed.
+[0m13:59:28.314575 [debug] [MainThread]: Connection 'list_olist_gold' was properly closed.
+[0m13:59:28.315084 [debug] [MainThread]: Connection 'model.olist.stg_reviews' was properly closed.
+[0m13:59:28.315619 [debug] [MainThread]: Connection 'model.olist.stg_sellers' was properly closed.
+[0m13:59:28.316081 [debug] [MainThread]: Connection 'model.olist.stg_orders' was properly closed.
+[0m13:59:28.316541 [debug] [MainThread]: Connection 'model.olist.stg_payments' was properly closed.
+[0m13:59:28.317365 [info ] [MainThread]: 
+[0m13:59:28.318358 [info ] [MainThread]: Finished running 6 table models, 9 view models in 0 hours 0 minutes and 30.23 seconds (30.23s).
+[0m13:59:28.320612 [debug] [MainThread]: Command end result
+[0m13:59:28.369610 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\turum\Desktop\Olist data platform\dbt\target\manifest.json
+[0m13:59:28.374190 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\turum\Desktop\Olist data platform\dbt\target\semantic_manifest.json
+[0m13:59:28.377988 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\turum\Desktop\Olist data platform\dbt\target\osi_document.json
+[0m13:59:28.388572 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\turum\Desktop\Olist data platform\dbt\target\run_results.json
+[0m13:59:28.389128 [info ] [MainThread]: 
+[0m13:59:28.389923 [info ] [MainThread]: [31mCompleted with 8 errors, 0 partial successes, and 0 warnings:[0m
+[0m13:59:28.390604 [info ] [MainThread]: 
+[0m13:59:28.391318 [error] [MainThread]: [[31mERROR[0m]: in model stg_category_translation (models\silver\stg_category_translation.sql)
+[0m13:59:28.392067 [error] [MainThread]:   Database Error in model stg_category_translation (models\silver\stg_category_translation.sql)
+  relation "raw.category_translation" does not exist
+  LINE 12: from "olist"."raw"."category_translation"
+                ^
+  compiled code at target\run\olist\models\silver\stg_category_translation.sql
+[0m13:59:28.392805 [info ] [MainThread]: 
+[0m13:59:28.393530 [info ] [MainThread]:   compiled code at target\compiled\olist\models\silver\stg_category_translation.sql
+[0m13:59:28.394047 [info ] [MainThread]: 
+[0m13:59:28.394712 [error] [MainThread]: [[31mERROR[0m]: in model stg_customers (models\silver\stg_customers.sql)
+[0m13:59:28.395272 [error] [MainThread]:   Database Error in model stg_customers (models\silver\stg_customers.sql)
+  relation "raw.customers" does not exist
+  LINE 15: from "olist"."raw"."customers"
+                ^
+  compiled code at target\run\olist\models\silver\stg_customers.sql
+[0m13:59:28.395899 [info ] [MainThread]: 
+[0m13:59:28.396798 [info ] [MainThread]:   compiled code at target\compiled\olist\models\silver\stg_customers.sql
+[0m13:59:28.397399 [info ] [MainThread]: 
+[0m13:59:28.398081 [error] [MainThread]: [[31mERROR[0m]: in model stg_geolocation (models\silver\stg_geolocation.sql)
+[0m13:59:28.398882 [error] [MainThread]:   Database Error in model stg_geolocation (models\silver\stg_geolocation.sql)
+  relation "raw.geolocation" does not exist
+  LINE 15: from "olist"."raw"."geolocation"
+                ^
+  compiled code at target\run\olist\models\silver\stg_geolocation.sql
+[0m13:59:28.399484 [info ] [MainThread]: 
+[0m13:59:28.400225 [info ] [MainThread]:   compiled code at target\compiled\olist\models\silver\stg_geolocation.sql
+[0m13:59:28.400904 [info ] [MainThread]: 
+[0m13:59:28.401469 [error] [MainThread]: [[31mERROR[0m]: in model stg_order_items (models\silver\stg_order_items.sql)
+[0m13:59:28.402004 [error] [MainThread]:   Database Error in model stg_order_items (models\silver\stg_order_items.sql)
+  relation "raw.order_items" does not exist
+  LINE 16: from "olist"."raw"."order_items"
+                ^
+  compiled code at target\run\olist\models\silver\stg_order_items.sql
+[0m13:59:28.402783 [info ] [MainThread]: 
+[0m13:59:28.403623 [info ] [MainThread]:   compiled code at target\compiled\olist\models\silver\stg_order_items.sql
+[0m13:59:28.404387 [info ] [MainThread]: 
+[0m13:59:28.405042 [error] [MainThread]: [[31mERROR[0m]: in model stg_orders (models\silver\stg_orders.sql)
+[0m13:59:28.405918 [error] [MainThread]:   Database Error in model stg_orders (models\silver\stg_orders.sql)
+  relation "raw.orders" does not exist
+  LINE 17: from "olist"."raw"."orders"
+                ^
+  compiled code at target\run\olist\models\silver\stg_orders.sql
+[0m13:59:28.406854 [info ] [MainThread]: 
+[0m13:59:28.408098 [info ] [MainThread]:   compiled code at target\compiled\olist\models\silver\stg_orders.sql
+[0m13:59:28.409182 [info ] [MainThread]: 
+[0m13:59:28.410375 [error] [MainThread]: [[31mERROR[0m]: in model stg_sellers (models\silver\stg_sellers.sql)
+[0m13:59:28.411715 [error] [MainThread]:   Database Error in model stg_sellers (models\silver\stg_sellers.sql)
+  relation "raw.sellers" does not exist
+  LINE 13: from "olist"."raw"."sellers"
+                ^
+  compiled code at target\run\olist\models\silver\stg_sellers.sql
+[0m13:59:28.412756 [info ] [MainThread]: 
+[0m13:59:28.413609 [info ] [MainThread]:   compiled code at target\compiled\olist\models\silver\stg_sellers.sql
+[0m13:59:28.414261 [info ] [MainThread]: 
+[0m13:59:28.414933 [error] [MainThread]: [[31mERROR[0m]: in model stg_reviews (models\silver\stg_reviews.sql)
+[0m13:59:28.415721 [error] [MainThread]:   Database Error in model stg_reviews (models\silver\stg_reviews.sql)
+  relation "raw.reviews" does not exist
+  LINE 23:     from "olist"."raw"."reviews"
+                    ^
+  compiled code at target\run\olist\models\silver\stg_reviews.sql
+[0m13:59:28.416372 [info ] [MainThread]: 
+[0m13:59:28.417136 [info ] [MainThread]:   compiled code at target\compiled\olist\models\silver\stg_reviews.sql
+[0m13:59:28.417795 [info ] [MainThread]: 
+[0m13:59:28.418538 [error] [MainThread]: [[31mERROR[0m]: in model stg_payments (models\silver\stg_payments.sql)
+[0m13:59:28.419197 [error] [MainThread]:   Database Error in model stg_payments (models\silver\stg_payments.sql)
+  relation "raw.payments" does not exist
+  LINE 14: from "olist"."raw"."payments"
+                ^
+  compiled code at target\run\olist\models\silver\stg_payments.sql
+[0m13:59:28.420286 [info ] [MainThread]: 
+[0m13:59:28.421356 [info ] [MainThread]:   compiled code at target\compiled\olist\models\silver\stg_payments.sql
+[0m13:59:28.422771 [info ] [MainThread]: 
+[0m13:59:28.423647 [info ] [MainThread]: Done. PASS=0 WARN=0 ERROR=8 SKIP=7 NO-OP=0 REUSED=0 TOTAL=15
+[0m13:59:28.426140 [debug] [MainThread]: Command `dbt run` failed at 13:59:28.425819 after 35.31 seconds
+[0m13:59:28.427077 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A55E996B70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A55EEA3B30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A55C819C10>]}
+[0m13:59:28.427863 [debug] [MainThread]: Flushing usage events
+[0m13:59:30.967310 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m14:03:26.247670 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A7B52E5E80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A7B2E60CD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A7B7D4F9D0>]}
+
+
+============================== 14:03:26.257303 | f2121f94-deeb-4fe9-9172-f37d804a516e ==============================
+[0m14:03:26.257303 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m14:03:26.258335 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'static_parser': 'True', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\turum\\Desktop\\Olist data platform\\dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt run', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'C:\\Users\\turum\\Desktop\\Olist data platform\\dbt\\logs'}
+[0m14:03:26.258893 [debug] [MainThread]: Tracking: tracking
+[0m14:03:26.546571 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'f2121f94-deeb-4fe9-9172-f37d804a516e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A7B7CBB5C0>]}
+[0m14:03:26.619335 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'f2121f94-deeb-4fe9-9172-f37d804a516e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A7B7E93790>]}
+[0m14:03:26.623032 [info ] [MainThread]: Registered adapter: postgres=1.11.0
+[0m14:03:26.864399 [debug] [MainThread]: checksum: 9c3a6c3a7f07e8e9e472df5ae600bf343a947b49c0fcf1538177675fbf88b02e, vars: {}, profile: olist, target: dev, version: 1.13.0b1
+[0m14:03:26.962753 [info ] [MainThread]: Unable to do partial parsing because profile has changed
+[0m14:03:26.963494 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': 'f2121f94-deeb-4fe9-9172-f37d804a516e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A7B82D8050>]}
+[0m14:03:28.207200 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'f2121f94-deeb-4fe9-9172-f37d804a516e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A7B85F8F50>]}
+[0m14:03:28.329826 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\turum\Desktop\Olist data platform\dbt\target\manifest.json
+[0m14:03:28.334054 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\turum\Desktop\Olist data platform\dbt\target\semantic_manifest.json
+[0m14:03:28.396118 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\turum\Desktop\Olist data platform\dbt\target\osi_document.json
+[0m14:03:28.420430 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'f2121f94-deeb-4fe9-9172-f37d804a516e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A7B87F90F0>]}
+[0m14:03:28.421213 [info ] [MainThread]: Found 15 models, 9 sources, 481 macros
+[0m14:03:28.421771 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'f2121f94-deeb-4fe9-9172-f37d804a516e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A7B849D8B0>]}
+[0m14:03:28.424273 [info ] [MainThread]: 
+[0m14:03:28.424814 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m14:03:28.425261 [info ] [MainThread]: 
+[0m14:03:28.426051 [debug] [MainThread]: Acquiring new postgres connection 'master'
+[0m14:03:28.432814 [debug] [ThreadPool]: Acquiring new postgres connection 'list_neondb'
+[0m14:03:28.439110 [debug] [ThreadPool]: Acquiring new postgres connection 'list_neondb'
+[0m14:03:28.530113 [debug] [ThreadPool]: Using postgres connection "list_neondb"
+[0m14:03:28.530546 [debug] [ThreadPool]: On list_neondb: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "connection_name": "list_neondb"} */
+
+    select distinct nspname from pg_namespace
+  
+[0m14:03:28.530862 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m14:03:28.532613 [debug] [ThreadPool]: Using postgres connection "list_neondb"
+[0m14:03:28.533025 [debug] [ThreadPool]: On list_neondb: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "connection_name": "list_neondb"} */
+
+    select distinct nspname from pg_namespace
+  
+[0m14:03:28.533379 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m14:03:32.053392 [debug] [ThreadPool]: SQL status: SELECT 5 in 3.520 seconds
+[0m14:03:32.057180 [debug] [ThreadPool]: On list_neondb: Close
+[0m14:03:32.058261 [debug] [ThreadPool]: SQL status: SELECT 5 in 3.527 seconds
+[0m14:03:32.061766 [debug] [ThreadPool]: On list_neondb: Close
+[0m14:03:32.064068 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_neondb, now create_neondb_gold)
+[0m14:03:32.065848 [debug] [ThreadPool]: Creating schema "database: "neondb"
+schema: "gold"
+"
+[0m14:03:32.069739 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_neondb, now create_neondb_silver)
+[0m14:03:32.070425 [debug] [ThreadPool]: Creating schema "database: "neondb"
+schema: "silver"
+"
+[0m14:03:32.074900 [debug] [ThreadPool]: Using postgres connection "create_neondb_silver"
+[0m14:03:32.075185 [debug] [ThreadPool]: On create_neondb_silver: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "connection_name": "create_neondb_silver"} */
+create schema if not exists "silver"
+[0m14:03:32.075425 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m14:03:32.076246 [debug] [ThreadPool]: Using postgres connection "create_neondb_gold"
+[0m14:03:32.076649 [debug] [ThreadPool]: On create_neondb_gold: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "connection_name": "create_neondb_gold"} */
+create schema if not exists "gold"
+[0m14:03:32.076957 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m14:03:35.215237 [debug] [ThreadPool]: SQL status: CREATE SCHEMA in 3.138 seconds
+[0m14:03:35.217351 [debug] [ThreadPool]: On create_neondb_gold: COMMIT
+[0m14:03:35.218088 [debug] [ThreadPool]: Using postgres connection "create_neondb_gold"
+[0m14:03:35.218773 [debug] [ThreadPool]: On create_neondb_gold: COMMIT
+[0m14:03:35.219657 [debug] [ThreadPool]: SQL status: CREATE SCHEMA in 3.144 seconds
+[0m14:03:35.221483 [debug] [ThreadPool]: On create_neondb_silver: COMMIT
+[0m14:03:35.222398 [debug] [ThreadPool]: Using postgres connection "create_neondb_silver"
+[0m14:03:35.223042 [debug] [ThreadPool]: On create_neondb_silver: COMMIT
+[0m14:03:35.602367 [debug] [ThreadPool]: SQL status: COMMIT in 0.383 seconds
+[0m14:03:35.604255 [debug] [ThreadPool]: On create_neondb_gold: Close
+[0m14:03:35.603424 [debug] [ThreadPool]: SQL status: COMMIT in 0.380 seconds
+[0m14:03:35.605451 [debug] [ThreadPool]: On create_neondb_silver: Close
+[0m14:03:35.613867 [debug] [ThreadPool]: Acquiring new postgres connection 'list_neondb_silver'
+[0m14:03:35.617035 [debug] [ThreadPool]: Acquiring new postgres connection 'list_neondb_gold'
+[0m14:03:35.624492 [debug] [ThreadPool]: Using postgres connection "list_neondb_gold"
+[0m14:03:35.626543 [debug] [ThreadPool]: On list_neondb_gold: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "connection_name": "list_neondb_gold"} */
+select
+      'neondb' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'gold'
+    union all
+    select
+      'neondb' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'gold'
+    union all
+    select
+      'neondb' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'gold'
+    union all
+    select distinct
+     'neondb' as database,
+     proname as name,
+     ns.nspname as schema,
+     'function' as type
+    from pg_proc
+     join pg_namespace as ns on pronamespace = ns.oid
+    where ns.nspname ilike 'gold'
+  
+[0m14:03:35.627051 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m14:03:35.626108 [debug] [ThreadPool]: Using postgres connection "list_neondb_silver"
+[0m14:03:35.628075 [debug] [ThreadPool]: On list_neondb_silver: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "connection_name": "list_neondb_silver"} */
+select
+      'neondb' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'silver'
+    union all
+    select
+      'neondb' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'silver'
+    union all
+    select
+      'neondb' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'silver'
+    union all
+    select distinct
+     'neondb' as database,
+     proname as name,
+     ns.nspname as schema,
+     'function' as type
+    from pg_proc
+     join pg_namespace as ns on pronamespace = ns.oid
+    where ns.nspname ilike 'silver'
+  
+[0m14:03:35.628800 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m14:03:38.572969 [debug] [ThreadPool]: SQL status: SELECT 0 in 2.944 seconds
+[0m14:03:38.575737 [debug] [ThreadPool]: On list_neondb_silver: ROLLBACK
+[0m14:03:38.576673 [debug] [ThreadPool]: SQL status: SELECT 0 in 2.949 seconds
+[0m14:03:38.579172 [debug] [ThreadPool]: On list_neondb_gold: ROLLBACK
+[0m14:03:38.982419 [debug] [ThreadPool]: On list_neondb_gold: Close
+[0m14:03:38.983252 [debug] [ThreadPool]: On list_neondb_silver: Close
+[0m14:03:38.992570 [debug] [MainThread]: Using postgres connection "master"
+[0m14:03:38.993504 [debug] [MainThread]: On master: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "connection_name": "master"} */
+select distinct
+        dependent_namespace.nspname as dependent_schema,
+        dependent_class.relname as dependent_name,
+        referenced_namespace.nspname as referenced_schema,
+        referenced_class.relname as referenced_name
+
+    -- Query for views: views are entries in pg_class with an entry in pg_rewrite, but we avoid
+    -- a seq scan on pg_rewrite by leveraging the fact there is an "internal" row in pg_depend for
+    -- the view...
+    from pg_class as dependent_class
+    join pg_namespace as dependent_namespace on dependent_namespace.oid = dependent_class.relnamespace
+    join pg_depend as dependent_depend on dependent_depend.refobjid = dependent_class.oid
+        and dependent_depend.classid = 'pg_rewrite'::regclass
+        and dependent_depend.refclassid = 'pg_class'::regclass
+        and dependent_depend.deptype = 'i'
+
+    -- ... and via pg_depend (that has a row per column, hence the need for "distinct" above, and
+    -- making sure to exclude the internal row to avoid a view appearing to depend on itself)...
+    join pg_depend as joining_depend on joining_depend.objid = dependent_depend.objid
+        and joining_depend.classid = 'pg_rewrite'::regclass
+        and joining_depend.refclassid = 'pg_class'::regclass
+        and joining_depend.refobjid != dependent_depend.refobjid
+
+    -- ... we can find the tables they query from in pg_class, but excluding system tables. Note we
+    -- don't need need to exclude _dependent_ system tables, because they only query from other
+    -- system tables, and so are automatically excluded by excluding _referenced_ system tables
+    join pg_class as referenced_class on referenced_class.oid = joining_depend.refobjid
+    join pg_namespace as referenced_namespace on referenced_namespace.oid = referenced_class.relnamespace
+        and referenced_namespace.nspname != 'information_schema'
+        and referenced_namespace.nspname not like 'pg\_%'
+
+    order by
+        dependent_schema, dependent_name, referenced_schema, referenced_name;
+[0m14:03:38.994263 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m14:03:42.055852 [debug] [MainThread]: SQL status: SELECT 0 in 3.062 seconds
+[0m14:03:42.057874 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'f2121f94-deeb-4fe9-9172-f37d804a516e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A7B8BC4A10>]}
+[0m14:03:42.058361 [debug] [MainThread]: On master: ROLLBACK
+[0m14:03:42.567701 [debug] [MainThread]: On master: COMMIT
+[0m14:03:42.568281 [debug] [MainThread]: Using postgres connection "master"
+[0m14:03:42.568658 [debug] [MainThread]: On master: COMMIT
+[0m14:03:43.384664 [debug] [MainThread]: SQL status: COMMIT in 0.815 seconds
+[0m14:03:43.386010 [debug] [MainThread]: On master: Close
+[0m14:03:43.401140 [debug] [Thread-1 (]: Began running node model.olist.stg_category_translation
+[0m14:03:43.401833 [debug] [Thread-3 (]: Began running node model.olist.stg_geolocation
+[0m14:03:43.402366 [debug] [Thread-4 (]: Began running node model.olist.stg_order_items
+[0m14:03:43.402834 [debug] [Thread-2 (]: Began running node model.olist.stg_customers
+[0m14:03:43.403503 [info ] [Thread-1 (]: 1 of 15 START sql view model silver.stg_category_translation ................... [RUN]
+[0m14:03:43.405994 [debug] [Thread-1 (]: Acquiring new postgres connection 'model.olist.stg_category_translation'
+[0m14:03:43.406452 [debug] [Thread-1 (]: Began compiling node model.olist.stg_category_translation
+[0m14:03:43.404303 [info ] [Thread-3 (]: 3 of 15 START sql view model silver.stg_geolocation ............................ [RUN]
+[0m14:03:43.405307 [info ] [Thread-2 (]: 2 of 15 START sql view model silver.stg_customers .............................. [RUN]
+[0m14:03:43.404830 [info ] [Thread-4 (]: 4 of 15 START sql view model silver.stg_order_items ............................ [RUN]
+[0m14:03:43.412865 [debug] [Thread-4 (]: Acquiring new postgres connection 'model.olist.stg_order_items'
+[0m14:03:43.413153 [debug] [Thread-4 (]: Began compiling node model.olist.stg_order_items
+[0m14:03:43.414629 [debug] [Thread-4 (]: Writing injected SQL for node "model.olist.stg_order_items"
+[0m14:03:43.411588 [debug] [Thread-1 (]: Writing injected SQL for node "model.olist.stg_category_translation"
+[0m14:03:43.412060 [debug] [Thread-3 (]: Acquiring new postgres connection 'model.olist.stg_geolocation'
+[0m14:03:43.412471 [debug] [Thread-2 (]: Acquiring new postgres connection 'model.olist.stg_customers'
+[0m14:03:43.415825 [debug] [Thread-2 (]: Began compiling node model.olist.stg_customers
+[0m14:03:43.419101 [debug] [Thread-2 (]: Writing injected SQL for node "model.olist.stg_customers"
+[0m14:03:43.419896 [debug] [Thread-1 (]: Began executing node model.olist.stg_category_translation
+[0m14:03:43.420712 [debug] [Thread-4 (]: Began executing node model.olist.stg_order_items
+[0m14:03:43.415188 [debug] [Thread-3 (]: Began compiling node model.olist.stg_geolocation
+[0m14:03:43.473186 [debug] [Thread-3 (]: Writing injected SQL for node "model.olist.stg_geolocation"
+[0m14:03:43.470420 [debug] [Thread-4 (]: Writing runtime sql for node "model.olist.stg_order_items"
+[0m14:03:43.476827 [debug] [Thread-2 (]: Began executing node model.olist.stg_customers
+[0m14:03:43.476065 [debug] [Thread-1 (]: Writing runtime sql for node "model.olist.stg_category_translation"
+[0m14:03:43.482711 [debug] [Thread-2 (]: Writing runtime sql for node "model.olist.stg_customers"
+[0m14:03:43.484056 [debug] [Thread-3 (]: Began executing node model.olist.stg_geolocation
+[0m14:03:43.487179 [debug] [Thread-3 (]: Writing runtime sql for node "model.olist.stg_geolocation"
+[0m14:03:43.488365 [debug] [Thread-2 (]: Using postgres connection "model.olist.stg_customers"
+[0m14:03:43.490482 [debug] [Thread-2 (]: On model.olist.stg_customers: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "node_id": "model.olist.stg_customers"} */
+
+  create view "neondb"."silver"."stg_customers__dbt_tmp"
+    
+    
+  as (
+    -- Silver: one row per customer_id. Note: Olist gives a NEW customer_id for every
+-- order, so customer_unique_id is the real person.
+select
+    customer_id,
+    customer_unique_id,
+    customer_zip_code_prefix          as zip_prefix,    -- kept as text: leading zeros matter
+    initcap(trim(customer_city))      as city,
+    upper(trim(customer_state))       as state
+from "neondb"."raw"."customers"
+  );
+[0m14:03:43.490999 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m14:03:43.489144 [debug] [Thread-4 (]: Using postgres connection "model.olist.stg_order_items"
+[0m14:03:43.489921 [debug] [Thread-1 (]: Using postgres connection "model.olist.stg_category_translation"
+[0m14:03:43.492222 [debug] [Thread-1 (]: On model.olist.stg_category_translation: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "node_id": "model.olist.stg_category_translation"} */
+
+  create view "neondb"."silver"."stg_category_translation__dbt_tmp"
+    
+    
+  as (
+    -- Silver: Portuguese -> English category names.
+-- Two categories are missing from Olist's translation file, so we add them here.
+select
+    product_category_name,
+    product_category_name_english
+from "neondb"."raw"."category_translation"
+
+union all
+
+select * from (values
+    ('portateis_cozinha_e_preparadores_de_alimentos', 'portable_kitchen_and_food_preparers'),
+    ('pc_gamer', 'pc_gamer')
+) as missing(product_category_name, product_category_name_english)
+  );
+[0m14:03:43.493364 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m14:03:43.491713 [debug] [Thread-4 (]: On model.olist.stg_order_items: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "node_id": "model.olist.stg_order_items"} */
+
+  create view "neondb"."silver"."stg_order_items__dbt_tmp"
+    
+    
+  as (
+    -- Silver: one row per item in an order.
+select
+    order_id,
+    order_item_id::int                  as order_item_id,
+    product_id,
+    seller_id,
+    shipping_limit_date::timestamp      as shipping_limit_at,
+    price::numeric(10, 2)               as price,
+    freight_value::numeric(10, 2)       as freight_value
+from "neondb"."raw"."order_items"
+  );
+[0m14:03:43.494075 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m14:03:43.492896 [debug] [Thread-3 (]: Using postgres connection "model.olist.stg_geolocation"
+[0m14:03:43.494864 [debug] [Thread-3 (]: On model.olist.stg_geolocation: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "node_id": "model.olist.stg_geolocation"} */
+
+  create view "neondb"."silver"."stg_geolocation__dbt_tmp"
+    
+    
+  as (
+    -- Silver: ONE location per zip prefix.
+-- The raw table has ~1 million rows with many points per zip prefix;
+-- we average them so it can be joined to customers and sellers.
+select
+    geolocation_zip_code_prefix                 as zip_prefix,
+    avg(geolocation_lat::numeric)::numeric(9, 6) as latitude,
+    avg(geolocation_lng::numeric)::numeric(9, 6) as longitude,
+    min(upper(geolocation_state))               as state
+from "neondb"."raw"."geolocation"
+group by geolocation_zip_code_prefix
+  );
+[0m14:03:43.495475 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m14:03:46.353591 [debug] [Thread-4 (]: SQL status: CREATE VIEW in 2.859 seconds
+[0m14:03:46.368968 [debug] [Thread-4 (]: Using postgres connection "model.olist.stg_order_items"
+[0m14:03:46.355615 [debug] [Thread-1 (]: SQL status: CREATE VIEW in 2.862 seconds
+[0m14:03:46.354742 [debug] [Thread-3 (]: SQL status: CREATE VIEW in 2.859 seconds
+[0m14:03:46.370311 [debug] [Thread-2 (]: SQL status: CREATE VIEW in 2.879 seconds
+[0m14:03:46.371297 [debug] [Thread-4 (]: On model.olist.stg_order_items: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "node_id": "model.olist.stg_order_items"} */
+alter table "neondb"."silver"."stg_order_items__dbt_tmp" rename to "stg_order_items"
+[0m14:03:46.376312 [debug] [Thread-1 (]: Using postgres connection "model.olist.stg_category_translation"
+[0m14:03:46.381496 [debug] [Thread-3 (]: Using postgres connection "model.olist.stg_geolocation"
+[0m14:03:46.386074 [debug] [Thread-2 (]: Using postgres connection "model.olist.stg_customers"
+[0m14:03:46.387274 [debug] [Thread-1 (]: On model.olist.stg_category_translation: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "node_id": "model.olist.stg_category_translation"} */
+alter table "neondb"."silver"."stg_category_translation__dbt_tmp" rename to "stg_category_translation"
+[0m14:03:46.388385 [debug] [Thread-3 (]: On model.olist.stg_geolocation: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "node_id": "model.olist.stg_geolocation"} */
+alter table "neondb"."silver"."stg_geolocation__dbt_tmp" rename to "stg_geolocation"
+[0m14:03:46.389263 [debug] [Thread-2 (]: On model.olist.stg_customers: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "node_id": "model.olist.stg_customers"} */
+alter table "neondb"."silver"."stg_customers__dbt_tmp" rename to "stg_customers"
+[0m14:03:46.707356 [debug] [Thread-4 (]: SQL status: ALTER TABLE in 0.320 seconds
+[0m14:03:46.726207 [debug] [Thread-4 (]: On model.olist.stg_order_items: COMMIT
+[0m14:03:46.708722 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.319 seconds
+[0m14:03:46.708068 [debug] [Thread-3 (]: SQL status: ALTER TABLE in 0.318 seconds
+[0m14:03:46.726729 [debug] [Thread-2 (]: SQL status: ALTER TABLE in 0.337 seconds
+[0m14:03:46.727182 [debug] [Thread-4 (]: Using postgres connection "model.olist.stg_order_items"
+[0m14:03:46.728407 [debug] [Thread-1 (]: On model.olist.stg_category_translation: COMMIT
+[0m14:03:46.729981 [debug] [Thread-3 (]: On model.olist.stg_geolocation: COMMIT
+[0m14:03:46.732015 [debug] [Thread-3 (]: Using postgres connection "model.olist.stg_geolocation"
+[0m14:03:46.732284 [debug] [Thread-3 (]: On model.olist.stg_geolocation: COMMIT
+[0m14:03:46.731716 [debug] [Thread-1 (]: Using postgres connection "model.olist.stg_category_translation"
+[0m14:03:46.731081 [debug] [Thread-2 (]: On model.olist.stg_customers: COMMIT
+[0m14:03:46.732960 [debug] [Thread-2 (]: Using postgres connection "model.olist.stg_customers"
+[0m14:03:46.731416 [debug] [Thread-4 (]: On model.olist.stg_order_items: COMMIT
+[0m14:03:46.733289 [debug] [Thread-2 (]: On model.olist.stg_customers: COMMIT
+[0m14:03:46.732634 [debug] [Thread-1 (]: On model.olist.stg_category_translation: COMMIT
+[0m14:03:47.070044 [debug] [Thread-3 (]: SQL status: COMMIT in 0.337 seconds
+[0m14:03:47.070727 [debug] [Thread-4 (]: SQL status: COMMIT in 0.337 seconds
+[0m14:03:47.071246 [debug] [Thread-1 (]: SQL status: COMMIT in 0.337 seconds
+[0m14:03:47.071693 [debug] [Thread-2 (]: SQL status: COMMIT in 0.338 seconds
+[0m14:03:47.079229 [debug] [Thread-3 (]: Applying DROP to: "neondb"."silver"."stg_geolocation__dbt_backup"
+[0m14:03:47.080663 [debug] [Thread-4 (]: Applying DROP to: "neondb"."silver"."stg_order_items__dbt_backup"
+[0m14:03:47.081860 [debug] [Thread-1 (]: Applying DROP to: "neondb"."silver"."stg_category_translation__dbt_backup"
+[0m14:03:47.085114 [debug] [Thread-2 (]: Applying DROP to: "neondb"."silver"."stg_customers__dbt_backup"
+[0m14:03:47.095116 [debug] [Thread-3 (]: Using postgres connection "model.olist.stg_geolocation"
+[0m14:03:47.096102 [debug] [Thread-4 (]: Using postgres connection "model.olist.stg_order_items"
+[0m14:03:47.096784 [debug] [Thread-1 (]: Using postgres connection "model.olist.stg_category_translation"
+[0m14:03:47.098486 [debug] [Thread-1 (]: On model.olist.stg_category_translation: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "node_id": "model.olist.stg_category_translation"} */
+drop view if exists "neondb"."silver"."stg_category_translation__dbt_backup" cascade
+[0m14:03:47.097838 [debug] [Thread-3 (]: On model.olist.stg_geolocation: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "node_id": "model.olist.stg_geolocation"} */
+drop view if exists "neondb"."silver"."stg_geolocation__dbt_backup" cascade
+[0m14:03:47.098181 [debug] [Thread-4 (]: On model.olist.stg_order_items: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "node_id": "model.olist.stg_order_items"} */
+drop view if exists "neondb"."silver"."stg_order_items__dbt_backup" cascade
+[0m14:03:47.097445 [debug] [Thread-2 (]: Using postgres connection "model.olist.stg_customers"
+[0m14:03:47.099034 [debug] [Thread-2 (]: On model.olist.stg_customers: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "node_id": "model.olist.stg_customers"} */
+drop view if exists "neondb"."silver"."stg_customers__dbt_backup" cascade
+[0m14:03:47.480156 [debug] [Thread-3 (]: SQL status: DROP VIEW in 0.381 seconds
+[0m14:03:47.483820 [debug] [Thread-3 (]: On model.olist.stg_geolocation: Close
+[0m14:03:47.485583 [debug] [Thread-2 (]: SQL status: DROP VIEW in 0.386 seconds
+[0m14:03:47.485121 [debug] [Thread-1 (]: SQL status: DROP VIEW in 0.386 seconds
+[0m14:03:47.484635 [debug] [Thread-4 (]: SQL status: DROP VIEW in 0.386 seconds
+[0m14:03:47.488597 [debug] [Thread-2 (]: On model.olist.stg_customers: Close
+[0m14:03:47.490241 [debug] [Thread-1 (]: On model.olist.stg_category_translation: Close
+[0m14:03:47.491764 [debug] [Thread-4 (]: On model.olist.stg_order_items: Close
+[0m14:03:47.493942 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'f2121f94-deeb-4fe9-9172-f37d804a516e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A7B8C481B0>]}
+[0m14:03:47.495563 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'f2121f94-deeb-4fe9-9172-f37d804a516e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A7B57F33D0>]}
+[0m14:03:47.494773 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'f2121f94-deeb-4fe9-9172-f37d804a516e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A7B8C36AD0>]}
+[0m14:03:47.494360 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'f2121f94-deeb-4fe9-9172-f37d804a516e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A7B8B460D0>]}
+[0m14:03:47.495297 [info ] [Thread-3 (]: 3 of 15 OK created sql view model silver.stg_geolocation ....................... [[32mCREATE VIEW[0m in 4.07s]
+[0m14:03:47.498439 [debug] [Thread-3 (]: Finished running node model.olist.stg_geolocation
+[0m14:03:47.499108 [debug] [Thread-3 (]: Began running node model.olist.stg_orders
+[0m14:03:47.497096 [info ] [Thread-4 (]: 4 of 15 OK created sql view model silver.stg_order_items ....................... [[32mCREATE VIEW[0m in 4.08s]
+[0m14:03:47.500272 [debug] [Thread-4 (]: Finished running node model.olist.stg_order_items
+[0m14:03:47.500740 [debug] [Thread-4 (]: Began running node model.olist.stg_payments
+[0m14:03:47.496335 [info ] [Thread-1 (]: 1 of 15 OK created sql view model silver.stg_category_translation .............. [[32mCREATE VIEW[0m in 4.09s]
+[0m14:03:47.502400 [debug] [Thread-1 (]: Finished running node model.olist.stg_category_translation
+[0m14:03:47.502858 [debug] [Thread-1 (]: Began running node model.olist.stg_reviews
+[0m14:03:47.497737 [info ] [Thread-2 (]: 2 of 15 OK created sql view model silver.stg_customers ......................... [[32mCREATE VIEW[0m in 4.08s]
+[0m14:03:47.507422 [debug] [Thread-2 (]: Finished running node model.olist.stg_customers
+[0m14:03:47.508020 [debug] [Thread-2 (]: Began running node model.olist.stg_sellers
+[0m14:03:47.499660 [info ] [Thread-3 (]: 5 of 15 START sql view model silver.stg_orders ................................. [RUN]
+[0m14:03:47.510068 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly model.olist.stg_geolocation, now model.olist.stg_orders)
+[0m14:03:47.510914 [debug] [Thread-3 (]: Began compiling node model.olist.stg_orders
+[0m14:03:47.513164 [debug] [Thread-3 (]: Writing injected SQL for node "model.olist.stg_orders"
+[0m14:03:47.501242 [info ] [Thread-4 (]: 6 of 15 START sql view model silver.stg_payments ............................... [RUN]
+[0m14:03:47.513884 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly model.olist.stg_order_items, now model.olist.stg_payments)
+[0m14:03:47.514411 [debug] [Thread-4 (]: Began compiling node model.olist.stg_payments
+[0m14:03:47.516827 [debug] [Thread-4 (]: Writing injected SQL for node "model.olist.stg_payments"
+[0m14:03:47.503539 [info ] [Thread-1 (]: 7 of 15 START sql view model silver.stg_reviews ................................ [RUN]
+[0m14:03:47.517914 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.olist.stg_category_translation, now model.olist.stg_reviews)
+[0m14:03:47.519022 [debug] [Thread-1 (]: Began compiling node model.olist.stg_reviews
+[0m14:03:47.509176 [info ] [Thread-2 (]: 8 of 15 START sql view model silver.stg_sellers ................................ [RUN]
+[0m14:03:47.521844 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.olist.stg_customers, now model.olist.stg_sellers)
+[0m14:03:47.518499 [debug] [Thread-3 (]: Began executing node model.olist.stg_orders
+[0m14:03:47.526236 [debug] [Thread-3 (]: Writing runtime sql for node "model.olist.stg_orders"
+[0m14:03:47.521319 [debug] [Thread-1 (]: Writing injected SQL for node "model.olist.stg_reviews"
+[0m14:03:47.522661 [debug] [Thread-4 (]: Began executing node model.olist.stg_payments
+[0m14:03:47.522216 [debug] [Thread-2 (]: Began compiling node model.olist.stg_sellers
+[0m14:03:47.534844 [debug] [Thread-2 (]: Writing injected SQL for node "model.olist.stg_sellers"
+[0m14:03:47.531852 [debug] [Thread-4 (]: Writing runtime sql for node "model.olist.stg_payments"
+[0m14:03:47.535776 [debug] [Thread-1 (]: Began executing node model.olist.stg_reviews
+[0m14:03:47.539778 [debug] [Thread-1 (]: Writing runtime sql for node "model.olist.stg_reviews"
+[0m14:03:47.536498 [debug] [Thread-3 (]: Using postgres connection "model.olist.stg_orders"
+[0m14:03:47.540904 [debug] [Thread-3 (]: On model.olist.stg_orders: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "node_id": "model.olist.stg_orders"} */
+
+  create view "neondb"."silver"."stg_orders__dbt_tmp"
+    
+    
+  as (
+    -- Silver: one row per order, timestamps converted from text.
+select
+    order_id,
+    customer_id,
+    order_status,
+    order_purchase_timestamp::timestamp       as purchased_at,
+    order_approved_at::timestamp              as approved_at,
+    order_delivered_carrier_date::timestamp   as shipped_at,
+    order_delivered_customer_date::timestamp  as delivered_at,
+    order_estimated_delivery_date::timestamp  as estimated_delivery_at
+from "neondb"."raw"."orders"
+  );
+[0m14:03:47.541481 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m14:03:47.542236 [debug] [Thread-2 (]: Began executing node model.olist.stg_sellers
+[0m14:03:47.546613 [debug] [Thread-2 (]: Writing runtime sql for node "model.olist.stg_sellers"
+[0m14:03:47.542823 [debug] [Thread-4 (]: Using postgres connection "model.olist.stg_payments"
+[0m14:03:47.547423 [debug] [Thread-4 (]: On model.olist.stg_payments: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "node_id": "model.olist.stg_payments"} */
+
+  create view "neondb"."silver"."stg_payments__dbt_tmp"
+    
+    
+  as (
+    -- Silver: one row per payment (an order can be paid in several parts).
+select
+    order_id,
+    payment_sequential::int             as payment_sequential,
+    payment_type,
+    payment_installments::int           as payment_installments,
+    payment_value::numeric(10, 2)       as payment_value
+from "neondb"."raw"."payments"
+  );
+[0m14:03:47.548071 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+[0m14:03:47.549014 [debug] [Thread-1 (]: Using postgres connection "model.olist.stg_reviews"
+[0m14:03:47.549763 [debug] [Thread-1 (]: On model.olist.stg_reviews: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "node_id": "model.olist.stg_reviews"} */
+
+  create view "neondb"."silver"."stg_reviews__dbt_tmp"
+    
+    
+  as (
+    -- Silver: ONE review per order.
+-- In the raw data 547 orders have more than one review; we keep the most recent.
+with ranked as (
+    select
+        review_id,
+        order_id,
+        review_score::int                       as review_score,
+        nullif(trim(review_comment_title), '')   as comment_title,
+        nullif(trim(review_comment_message), '') as comment_message,
+        review_creation_date::timestamp          as created_at,
+        review_answer_timestamp::timestamp       as answered_at,
+        row_number() over (
+            partition by order_id
+            order by review_creation_date::timestamp desc,
+                     review_answer_timestamp::timestamp desc
+        ) as rn
+    from "neondb"."raw"."reviews"
+)
+select
+    review_id,
+    order_id,
+    review_score,
+    comment_title,
+    comment_message,
+    created_at,
+    answered_at
+from ranked
+where rn = 1
+  );
+[0m14:03:47.550451 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m14:03:47.550998 [debug] [Thread-2 (]: Using postgres connection "model.olist.stg_sellers"
+[0m14:03:47.551648 [debug] [Thread-2 (]: On model.olist.stg_sellers: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "node_id": "model.olist.stg_sellers"} */
+
+  create view "neondb"."silver"."stg_sellers__dbt_tmp"
+    
+    
+  as (
+    -- Silver: one row per seller.
+select
+    seller_id,
+    seller_zip_code_prefix          as zip_prefix,
+    initcap(trim(seller_city))      as city,
+    upper(trim(seller_state))       as state
+from "neondb"."raw"."sellers"
+  );
+[0m14:03:47.552033 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m14:03:50.655280 [debug] [Thread-1 (]: SQL status: CREATE VIEW in 3.104 seconds
+[0m14:03:50.657198 [debug] [Thread-3 (]: SQL status: CREATE VIEW in 3.115 seconds
+[0m14:03:50.658385 [debug] [Thread-4 (]: SQL status: CREATE VIEW in 3.110 seconds
+[0m14:03:50.659355 [debug] [Thread-2 (]: SQL status: CREATE VIEW in 3.107 seconds
+[0m14:03:50.663280 [debug] [Thread-1 (]: Using postgres connection "model.olist.stg_reviews"
+[0m14:03:50.667491 [debug] [Thread-3 (]: Using postgres connection "model.olist.stg_orders"
+[0m14:03:50.670467 [debug] [Thread-4 (]: Using postgres connection "model.olist.stg_payments"
+[0m14:03:50.673547 [debug] [Thread-2 (]: Using postgres connection "model.olist.stg_sellers"
+[0m14:03:50.674190 [debug] [Thread-1 (]: On model.olist.stg_reviews: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "node_id": "model.olist.stg_reviews"} */
+alter table "neondb"."silver"."stg_reviews__dbt_tmp" rename to "stg_reviews"
+[0m14:03:50.674721 [debug] [Thread-3 (]: On model.olist.stg_orders: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "node_id": "model.olist.stg_orders"} */
+alter table "neondb"."silver"."stg_orders__dbt_tmp" rename to "stg_orders"
+[0m14:03:50.675225 [debug] [Thread-4 (]: On model.olist.stg_payments: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "node_id": "model.olist.stg_payments"} */
+alter table "neondb"."silver"."stg_payments__dbt_tmp" rename to "stg_payments"
+[0m14:03:50.675712 [debug] [Thread-2 (]: On model.olist.stg_sellers: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "node_id": "model.olist.stg_sellers"} */
+alter table "neondb"."silver"."stg_sellers__dbt_tmp" rename to "stg_sellers"
+[0m14:03:51.063637 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.387 seconds
+[0m14:03:51.066006 [debug] [Thread-1 (]: On model.olist.stg_reviews: COMMIT
+[0m14:03:51.064510 [debug] [Thread-4 (]: SQL status: ALTER TABLE in 0.388 seconds
+[0m14:03:51.064158 [debug] [Thread-3 (]: SQL status: ALTER TABLE in 0.388 seconds
+[0m14:03:51.066357 [debug] [Thread-2 (]: SQL status: ALTER TABLE in 0.390 seconds
+[0m14:03:51.066645 [debug] [Thread-1 (]: Using postgres connection "model.olist.stg_reviews"
+[0m14:03:51.068402 [debug] [Thread-4 (]: On model.olist.stg_payments: COMMIT
+[0m14:03:51.070022 [debug] [Thread-3 (]: On model.olist.stg_orders: COMMIT
+[0m14:03:51.072364 [debug] [Thread-3 (]: Using postgres connection "model.olist.stg_orders"
+[0m14:03:51.072696 [debug] [Thread-3 (]: On model.olist.stg_orders: COMMIT
+[0m14:03:51.072004 [debug] [Thread-4 (]: Using postgres connection "model.olist.stg_payments"
+[0m14:03:51.071281 [debug] [Thread-2 (]: On model.olist.stg_sellers: COMMIT
+[0m14:03:51.071622 [debug] [Thread-1 (]: On model.olist.stg_reviews: COMMIT
+[0m14:03:51.073195 [debug] [Thread-4 (]: On model.olist.stg_payments: COMMIT
+[0m14:03:51.073556 [debug] [Thread-2 (]: Using postgres connection "model.olist.stg_sellers"
+[0m14:03:51.074155 [debug] [Thread-2 (]: On model.olist.stg_sellers: COMMIT
+[0m14:03:51.475997 [debug] [Thread-2 (]: SQL status: COMMIT in 0.401 seconds
+[0m14:03:51.481414 [debug] [Thread-2 (]: Applying DROP to: "neondb"."silver"."stg_sellers__dbt_backup"
+[0m14:03:51.478242 [debug] [Thread-4 (]: SQL status: COMMIT in 0.404 seconds
+[0m14:03:51.486697 [debug] [Thread-4 (]: Applying DROP to: "neondb"."silver"."stg_payments__dbt_backup"
+[0m14:03:51.483651 [debug] [Thread-1 (]: SQL status: COMMIT in 0.410 seconds
+[0m14:03:51.482890 [debug] [Thread-2 (]: Using postgres connection "model.olist.stg_sellers"
+[0m14:03:51.488150 [debug] [Thread-4 (]: Using postgres connection "model.olist.stg_payments"
+[0m14:03:51.477356 [debug] [Thread-3 (]: SQL status: COMMIT in 0.404 seconds
+[0m14:03:51.491931 [debug] [Thread-1 (]: Applying DROP to: "neondb"."silver"."stg_reviews__dbt_backup"
+[0m14:03:51.492744 [debug] [Thread-2 (]: On model.olist.stg_sellers: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "node_id": "model.olist.stg_sellers"} */
+drop view if exists "neondb"."silver"."stg_sellers__dbt_backup" cascade
+[0m14:03:51.493342 [debug] [Thread-4 (]: On model.olist.stg_payments: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "node_id": "model.olist.stg_payments"} */
+drop view if exists "neondb"."silver"."stg_payments__dbt_backup" cascade
+[0m14:03:51.494932 [debug] [Thread-3 (]: Applying DROP to: "neondb"."silver"."stg_orders__dbt_backup"
+[0m14:03:51.496773 [debug] [Thread-3 (]: Using postgres connection "model.olist.stg_orders"
+[0m14:03:51.497084 [debug] [Thread-3 (]: On model.olist.stg_orders: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "node_id": "model.olist.stg_orders"} */
+drop view if exists "neondb"."silver"."stg_orders__dbt_backup" cascade
+[0m14:03:51.495622 [debug] [Thread-1 (]: Using postgres connection "model.olist.stg_reviews"
+[0m14:03:51.497527 [debug] [Thread-1 (]: On model.olist.stg_reviews: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "node_id": "model.olist.stg_reviews"} */
+drop view if exists "neondb"."silver"."stg_reviews__dbt_backup" cascade
+[0m14:03:51.887538 [debug] [Thread-1 (]: SQL status: DROP VIEW in 0.389 seconds
+[0m14:03:51.889942 [debug] [Thread-1 (]: On model.olist.stg_reviews: Close
+[0m14:03:51.888609 [debug] [Thread-4 (]: SQL status: DROP VIEW in 0.392 seconds
+[0m14:03:51.888238 [debug] [Thread-2 (]: SQL status: DROP VIEW in 0.392 seconds
+[0m14:03:51.890320 [debug] [Thread-3 (]: SQL status: DROP VIEW in 0.393 seconds
+[0m14:03:51.891730 [debug] [Thread-4 (]: On model.olist.stg_payments: Close
+[0m14:03:51.892266 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'f2121f94-deeb-4fe9-9172-f37d804a516e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A7B8B37470>]}
+[0m14:03:51.893394 [debug] [Thread-2 (]: On model.olist.stg_sellers: Close
+[0m14:03:51.894546 [debug] [Thread-3 (]: On model.olist.stg_orders: Close
+[0m14:03:51.895898 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'f2121f94-deeb-4fe9-9172-f37d804a516e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A7B8B36630>]}
+[0m14:03:51.895374 [info ] [Thread-1 (]: 7 of 15 OK created sql view model silver.stg_reviews ........................... [[32mCREATE VIEW[0m in 4.37s]
+[0m14:03:51.899136 [debug] [Thread-1 (]: Finished running node model.olist.stg_reviews
+[0m14:03:51.899632 [debug] [Thread-1 (]: Began running node model.olist.stg_products
+[0m14:03:51.897592 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'f2121f94-deeb-4fe9-9172-f37d804a516e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A7B8B37230>]}
+[0m14:03:51.898397 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'f2121f94-deeb-4fe9-9172-f37d804a516e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A7B8B36630>]}
+[0m14:03:51.896964 [info ] [Thread-4 (]: 6 of 15 OK created sql view model silver.stg_payments .......................... [[32mCREATE VIEW[0m in 4.38s]
+[0m14:03:51.902968 [debug] [Thread-4 (]: Finished running node model.olist.stg_payments
+[0m14:03:51.900386 [info ] [Thread-1 (]: 9 of 15 START sql view model silver.stg_products ............................... [RUN]
+[0m14:03:51.904163 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.olist.stg_reviews, now model.olist.stg_products)
+[0m14:03:51.901908 [info ] [Thread-2 (]: 8 of 15 OK created sql view model silver.stg_sellers ........................... [[32mCREATE VIEW[0m in 4.38s]
+[0m14:03:51.905815 [debug] [Thread-2 (]: Finished running node model.olist.stg_sellers
+[0m14:03:51.904845 [debug] [Thread-1 (]: Began compiling node model.olist.stg_products
+[0m14:03:51.910500 [debug] [Thread-1 (]: Writing injected SQL for node "model.olist.stg_products"
+[0m14:03:51.901090 [info ] [Thread-3 (]: 5 of 15 OK created sql view model silver.stg_orders ............................ [[32mCREATE VIEW[0m in 4.39s]
+[0m14:03:51.912040 [debug] [Thread-3 (]: Finished running node model.olist.stg_orders
+[0m14:03:51.911221 [debug] [Thread-4 (]: Began running node model.olist.dim_seller
+[0m14:03:51.913025 [info ] [Thread-4 (]: 10 of 15 START sql table model gold.dim_seller ................................. [RUN]
+[0m14:03:51.914569 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly model.olist.stg_payments, now model.olist.dim_seller)
+[0m14:03:51.913875 [debug] [Thread-1 (]: Began executing node model.olist.stg_products
+[0m14:03:51.919503 [debug] [Thread-1 (]: Writing runtime sql for node "model.olist.stg_products"
+[0m14:03:51.915533 [debug] [Thread-3 (]: Began running node model.olist.dim_date
+[0m14:03:51.915842 [debug] [Thread-4 (]: Began compiling node model.olist.dim_seller
+[0m14:03:51.915192 [debug] [Thread-2 (]: Began running node model.olist.dim_customer
+[0m14:03:51.924120 [debug] [Thread-4 (]: Writing injected SQL for node "model.olist.dim_seller"
+[0m14:03:51.926166 [debug] [Thread-1 (]: Using postgres connection "model.olist.stg_products"
+[0m14:03:51.926787 [debug] [Thread-1 (]: On model.olist.stg_products: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "node_id": "model.olist.stg_products"} */
+
+  create view "neondb"."silver"."stg_products__dbt_tmp"
+    
+    
+  as (
+    -- Silver: one row per product, with the English category name.
+-- Source columns are misspelled ("lenght"); we fix the names here.
+-- 610 products have no category in the source: labelled 'unknown'.
+select
+    p.product_id,
+    p.product_category_name                                   as category_name_pt,
+    coalesce(t.product_category_name_english, 'unknown')      as category,
+    p.product_name_lenght::int                                as name_length,
+    p.product_description_lenght::int                         as description_length,
+    p.product_photos_qty::int                                 as photos_qty,
+    p.product_weight_g::int                                   as weight_g,
+    p.product_length_cm::int                                  as length_cm,
+    p.product_height_cm::int                                  as height_cm,
+    p.product_width_cm::int                                   as width_cm
+from "neondb"."raw"."products" p
+left join "neondb"."silver"."stg_category_translation" t
+    on p.product_category_name = t.product_category_name
+  );
+[0m14:03:51.927229 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m14:03:51.925321 [info ] [Thread-2 (]: 11 of 15 START sql table model gold.dim_customer ............................... [RUN]
+[0m14:03:51.927893 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.olist.stg_sellers, now model.olist.dim_customer)
+[0m14:03:51.920632 [info ] [Thread-3 (]: 12 of 15 START sql table model gold.dim_date ................................... [RUN]
+[0m14:03:51.929087 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly model.olist.stg_orders, now model.olist.dim_date)
+[0m14:03:51.929447 [debug] [Thread-3 (]: Began compiling node model.olist.dim_date
+[0m14:03:51.931934 [debug] [Thread-3 (]: Writing injected SQL for node "model.olist.dim_date"
+[0m14:03:51.932453 [debug] [Thread-4 (]: Began executing node model.olist.dim_seller
+[0m14:03:51.928425 [debug] [Thread-2 (]: Began compiling node model.olist.dim_customer
+[0m14:03:51.959569 [debug] [Thread-2 (]: Writing injected SQL for node "model.olist.dim_customer"
+[0m14:03:51.956656 [debug] [Thread-4 (]: Writing runtime sql for node "model.olist.dim_seller"
+[0m14:03:51.960794 [debug] [Thread-3 (]: Began executing node model.olist.dim_date
+[0m14:03:51.963741 [debug] [Thread-3 (]: Writing runtime sql for node "model.olist.dim_date"
+[0m14:03:51.964560 [debug] [Thread-2 (]: Began executing node model.olist.dim_customer
+[0m14:03:51.967965 [debug] [Thread-2 (]: Writing runtime sql for node "model.olist.dim_customer"
+[0m14:03:51.968971 [debug] [Thread-4 (]: Using postgres connection "model.olist.dim_seller"
+[0m14:03:51.969517 [debug] [Thread-4 (]: On model.olist.dim_seller: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "node_id": "model.olist.dim_seller"} */
+
+  
+    
+
+  create  table "neondb"."gold"."dim_seller__dbt_tmp"
+  
+  
+    as
+  
+  (
+    -- Gold: one row per seller, with location coordinates.
+select
+    s.seller_id,
+    s.city,
+    s.state,
+    s.zip_prefix,
+    g.latitude,
+    g.longitude
+from "neondb"."silver"."stg_sellers" s
+left join "neondb"."silver"."stg_geolocation" g on g.zip_prefix = s.zip_prefix
+  );
+  
+[0m14:03:51.970042 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+[0m14:03:51.971701 [debug] [Thread-3 (]: Using postgres connection "model.olist.dim_date"
+[0m14:03:51.972809 [debug] [Thread-3 (]: On model.olist.dim_date: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "node_id": "model.olist.dim_date"} */
+
+  
+    
+
+  create  table "neondb"."gold"."dim_date__dbt_tmp"
+  
+  
+    as
+  
+  (
+    -- Gold: calendar table, one row per day from the first order to the last estimated delivery.
+with bounds as (
+    select
+        min(purchased_at)::date           as start_date,
+        max(estimated_delivery_at)::date  as end_date
+    from "neondb"."silver"."stg_orders"
+)
+select
+    d::date                              as date_day,
+    extract(year from d)::int            as year,
+    extract(quarter from d)::int         as quarter,
+    extract(month from d)::int           as month,
+    to_char(d, 'Mon')                    as month_name,
+    to_char(d, 'YYYY-MM')                as year_month,
+    extract(isodow from d)::int          as day_of_week,      -- 1 = Monday
+    extract(isodow from d) in (6, 7)     as is_weekend
+from bounds,
+     generate_series(bounds.start_date, bounds.end_date, interval '1 day') as d
+  );
+  
+[0m14:03:51.973418 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m14:03:51.974092 [debug] [Thread-2 (]: Using postgres connection "model.olist.dim_customer"
+[0m14:03:51.974615 [debug] [Thread-2 (]: On model.olist.dim_customer: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "node_id": "model.olist.dim_customer"} */
+
+  
+    
+
+  create  table "neondb"."gold"."dim_customer__dbt_tmp"
+  
+  
+    as
+  
+  (
+    -- Gold: one row per REAL customer (customer_unique_id).
+-- Location = where they placed their most recent order.
+-- Segment uses the same rules as the original segmentation notebook.
+with customer_orders as (
+    select
+        c.customer_unique_id,
+        c.city,
+        c.state,
+        c.zip_prefix,
+        o.order_id,
+        o.purchased_at,
+        row_number() over (
+            partition by c.customer_unique_id order by o.purchased_at desc
+        ) as rn
+    from "neondb"."silver"."stg_customers" c
+    join "neondb"."silver"."stg_orders" o on o.customer_id = c.customer_id
+),
+summary as (
+    select
+        customer_unique_id,
+        count(order_id)    as total_orders,
+        min(purchased_at)  as first_order_at,
+        max(purchased_at)  as last_order_at
+    from customer_orders
+    group by customer_unique_id
+)
+select
+    s.customer_unique_id,
+    co.city,
+    co.state,
+    co.zip_prefix,
+    s.total_orders,
+    s.first_order_at,
+    s.last_order_at,
+    case
+        when s.total_orders = 1 then 'One-time buyer'
+        when s.total_orders = 2 then 'Returning (2 orders)'
+        else 'Loyal (3+ orders)'
+    end as customer_segment
+from summary s
+join customer_orders co
+    on co.customer_unique_id = s.customer_unique_id and co.rn = 1
+  );
+  
+[0m14:03:51.974991 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m14:03:55.057214 [debug] [Thread-1 (]: SQL status: CREATE VIEW in 3.130 seconds
+[0m14:03:55.060436 [debug] [Thread-1 (]: Using postgres connection "model.olist.stg_products"
+[0m14:03:55.061079 [debug] [Thread-1 (]: On model.olist.stg_products: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "node_id": "model.olist.stg_products"} */
+alter table "neondb"."silver"."stg_products__dbt_tmp" rename to "stg_products"
+[0m14:03:55.364681 [debug] [Thread-3 (]: SQL status: SELECT 800 in 3.391 seconds
+[0m14:03:55.365366 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.304 seconds
+[0m14:03:55.375831 [debug] [Thread-1 (]: On model.olist.stg_products: COMMIT
+[0m14:03:55.374600 [debug] [Thread-3 (]: Using postgres connection "model.olist.dim_date"
+[0m14:03:55.376507 [debug] [Thread-3 (]: On model.olist.dim_date: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "node_id": "model.olist.dim_date"} */
+alter table "neondb"."gold"."dim_date__dbt_tmp" rename to "dim_date"
+[0m14:03:55.376201 [debug] [Thread-1 (]: Using postgres connection "model.olist.stg_products"
+[0m14:03:55.376888 [debug] [Thread-1 (]: On model.olist.stg_products: COMMIT
+[0m14:03:55.773982 [debug] [Thread-3 (]: SQL status: ALTER TABLE in 0.397 seconds
+[0m14:03:55.776415 [debug] [Thread-3 (]: On model.olist.dim_date: COMMIT
+[0m14:03:55.774665 [debug] [Thread-1 (]: SQL status: COMMIT in 0.397 seconds
+[0m14:03:55.778734 [debug] [Thread-1 (]: Applying DROP to: "neondb"."silver"."stg_products__dbt_backup"
+[0m14:03:55.776888 [debug] [Thread-3 (]: Using postgres connection "model.olist.dim_date"
+[0m14:03:55.780154 [debug] [Thread-3 (]: On model.olist.dim_date: COMMIT
+[0m14:03:55.779608 [debug] [Thread-1 (]: Using postgres connection "model.olist.stg_products"
+[0m14:03:55.780745 [debug] [Thread-1 (]: On model.olist.stg_products: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "node_id": "model.olist.stg_products"} */
+drop view if exists "neondb"."silver"."stg_products__dbt_backup" cascade
+[0m14:03:56.187431 [debug] [Thread-1 (]: SQL status: DROP VIEW in 0.406 seconds
+[0m14:03:56.190064 [debug] [Thread-1 (]: On model.olist.stg_products: Close
+[0m14:03:56.188073 [debug] [Thread-3 (]: SQL status: COMMIT in 0.407 seconds
+[0m14:03:56.192898 [debug] [Thread-3 (]: Applying DROP to: "neondb"."gold"."dim_date__dbt_backup"
+[0m14:03:56.197316 [debug] [Thread-3 (]: Using postgres connection "model.olist.dim_date"
+[0m14:03:56.193781 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'f2121f94-deeb-4fe9-9172-f37d804a516e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A7B9086DB0>]}
+[0m14:03:56.197843 [debug] [Thread-3 (]: On model.olist.dim_date: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "node_id": "model.olist.dim_date"} */
+drop table if exists "neondb"."gold"."dim_date__dbt_backup" cascade
+[0m14:03:56.198595 [info ] [Thread-1 (]: 9 of 15 OK created sql view model silver.stg_products .......................... [[32mCREATE VIEW[0m in 4.29s]
+[0m14:03:56.199573 [debug] [Thread-1 (]: Finished running node model.olist.stg_products
+[0m14:03:56.200127 [debug] [Thread-1 (]: Began running node model.olist.fact_order_items
+[0m14:03:56.200748 [info ] [Thread-1 (]: 13 of 15 START sql table model gold.fact_order_items ........................... [RUN]
+[0m14:03:56.201488 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.olist.stg_products, now model.olist.fact_order_items)
+[0m14:03:56.201923 [debug] [Thread-1 (]: Began compiling node model.olist.fact_order_items
+[0m14:03:56.204264 [debug] [Thread-1 (]: Writing injected SQL for node "model.olist.fact_order_items"
+[0m14:03:56.205673 [debug] [Thread-1 (]: Began executing node model.olist.fact_order_items
+[0m14:03:56.210087 [debug] [Thread-1 (]: Writing runtime sql for node "model.olist.fact_order_items"
+[0m14:03:56.212427 [debug] [Thread-1 (]: Using postgres connection "model.olist.fact_order_items"
+[0m14:03:56.213023 [debug] [Thread-1 (]: On model.olist.fact_order_items: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "node_id": "model.olist.fact_order_items"} */
+
+  
+    
+
+  create  table "neondb"."gold"."fact_order_items__dbt_tmp"
+  
+  
+    as
+  
+  (
+    -- Gold: ONE ROW PER ITEM in an order. Used for revenue by category and by seller.
+select
+    i.order_id,
+    i.order_item_id,
+    i.product_id,
+    i.seller_id,
+    o.purchased_at::date   as order_date,
+    i.price,
+    i.freight_value
+from "neondb"."silver"."stg_order_items" i
+join "neondb"."silver"."stg_orders" o on o.order_id = i.order_id
+  );
+  
+[0m14:03:56.213417 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m14:03:56.593568 [debug] [Thread-4 (]: SQL status: SELECT 3095 in 4.623 seconds
+[0m14:03:56.597975 [debug] [Thread-4 (]: Using postgres connection "model.olist.dim_seller"
+[0m14:03:56.594895 [debug] [Thread-3 (]: SQL status: DROP TABLE in 0.396 seconds
+[0m14:03:56.594324 [debug] [Thread-2 (]: SQL status: SELECT 96096 in 4.619 seconds
+[0m14:03:56.598549 [debug] [Thread-4 (]: On model.olist.dim_seller: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "node_id": "model.olist.dim_seller"} */
+alter table "neondb"."gold"."dim_seller__dbt_tmp" rename to "dim_seller"
+[0m14:03:56.600390 [debug] [Thread-3 (]: On model.olist.dim_date: Close
+[0m14:03:56.603673 [debug] [Thread-2 (]: Using postgres connection "model.olist.dim_customer"
+[0m14:03:56.604570 [debug] [Thread-2 (]: On model.olist.dim_customer: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "node_id": "model.olist.dim_customer"} */
+alter table "neondb"."gold"."dim_customer__dbt_tmp" rename to "dim_customer"
+[0m14:03:56.605362 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'f2121f94-deeb-4fe9-9172-f37d804a516e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A7B9086F30>]}
+[0m14:03:56.606365 [info ] [Thread-3 (]: 12 of 15 OK created sql table model gold.dim_date .............................. [[32mSELECT 800[0m in 4.68s]
+[0m14:03:56.607374 [debug] [Thread-3 (]: Finished running node model.olist.dim_date
+[0m14:03:56.607956 [debug] [Thread-3 (]: Began running node model.olist.fact_orders
+[0m14:03:56.608655 [info ] [Thread-3 (]: 14 of 15 START sql table model gold.fact_orders ................................ [RUN]
+[0m14:03:56.609392 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly model.olist.dim_date, now model.olist.fact_orders)
+[0m14:03:56.609863 [debug] [Thread-3 (]: Began compiling node model.olist.fact_orders
+[0m14:03:56.613887 [debug] [Thread-3 (]: Writing injected SQL for node "model.olist.fact_orders"
+[0m14:03:56.615650 [debug] [Thread-3 (]: Began executing node model.olist.fact_orders
+[0m14:03:56.619252 [debug] [Thread-3 (]: Writing runtime sql for node "model.olist.fact_orders"
+[0m14:03:56.621187 [debug] [Thread-3 (]: Using postgres connection "model.olist.fact_orders"
+[0m14:03:56.621947 [debug] [Thread-3 (]: On model.olist.fact_orders: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "node_id": "model.olist.fact_orders"} */
+
+  
+    
+
+  create  table "neondb"."gold"."fact_orders__dbt_tmp"
+  
+  
+    as
+  
+  (
+    -- Gold: ONE ROW PER ORDER, the main table for analysis and ML.
+-- Late delivery rule (see docs/glossary): delivered on a later CALENDAR DAY
+-- than the estimated delivery date.
+with items as (
+    select
+        order_id,
+        count(*)            as items_count,
+        sum(price)          as order_revenue,
+        sum(freight_value)  as freight_total
+    from "neondb"."silver"."stg_order_items"
+    group by order_id
+),
+payments as (
+    select
+        order_id,
+        sum(payment_value)          as payment_total,
+        max(payment_installments)   as max_installments,
+        -- the payment type that covered the largest share of the order
+        (array_agg(payment_type order by payment_value desc))[1] as main_payment_type
+    from "neondb"."silver"."stg_payments"
+    group by order_id
+)
+select
+    o.order_id,
+    c.customer_unique_id,
+    o.purchased_at::date                         as order_date,       -- joins to dim_date
+    o.order_status,
+    o.purchased_at,
+    o.approved_at,
+    o.shipped_at,
+    o.delivered_at,
+    o.estimated_delivery_at,
+
+    coalesce(i.items_count, 0)                   as items_count,
+    coalesce(i.order_revenue, 0)                 as order_revenue,
+    coalesce(i.freight_total, 0)                 as freight_total,
+    p.payment_total,
+    p.main_payment_type,
+    p.max_installments,
+
+    r.review_score,
+    r.comment_message is not null                as has_review_comment,
+
+    -- delivery metrics (only for delivered orders)
+    (o.delivered_at::date - o.purchased_at::date)            as delivery_days,
+    (o.estimated_delivery_at::date - o.purchased_at::date)   as estimated_days,
+    (o.delivered_at::date - o.estimated_delivery_at::date)   as delay_days,
+    case
+        when o.delivered_at is null then null
+        when o.delivered_at::date > o.estimated_delivery_at::date then true
+        else false
+    end                                          as is_late
+from "neondb"."silver"."stg_orders" o
+join "neondb"."silver"."stg_customers" c on c.customer_id = o.customer_id
+left join items    i on i.order_id = o.order_id
+left join payments p on p.order_id = o.order_id
+left join "neondb"."silver"."stg_reviews" r on r.order_id = o.order_id
+  );
+  
+[0m14:03:56.622606 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m14:03:57.009156 [debug] [Thread-4 (]: SQL status: ALTER TABLE in 0.404 seconds
+[0m14:03:57.015279 [debug] [Thread-4 (]: On model.olist.dim_seller: COMMIT
+[0m14:03:57.016417 [debug] [Thread-4 (]: Using postgres connection "model.olist.dim_seller"
+[0m14:03:57.010814 [debug] [Thread-2 (]: SQL status: ALTER TABLE in 0.405 seconds
+[0m14:03:57.020733 [debug] [Thread-2 (]: On model.olist.dim_customer: COMMIT
+[0m14:03:57.017434 [debug] [Thread-4 (]: On model.olist.dim_seller: COMMIT
+[0m14:03:57.021694 [debug] [Thread-2 (]: Using postgres connection "model.olist.dim_customer"
+[0m14:03:57.022917 [debug] [Thread-2 (]: On model.olist.dim_customer: COMMIT
+[0m14:03:57.415450 [debug] [Thread-4 (]: SQL status: COMMIT in 0.393 seconds
+[0m14:03:57.419289 [debug] [Thread-4 (]: Applying DROP to: "neondb"."gold"."dim_seller__dbt_backup"
+[0m14:03:57.422869 [debug] [Thread-4 (]: Using postgres connection "model.olist.dim_seller"
+[0m14:03:57.420602 [debug] [Thread-2 (]: SQL status: COMMIT in 0.396 seconds
+[0m14:03:57.429571 [debug] [Thread-2 (]: Applying DROP to: "neondb"."gold"."dim_customer__dbt_backup"
+[0m14:03:57.424271 [debug] [Thread-4 (]: On model.olist.dim_seller: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "node_id": "model.olist.dim_seller"} */
+drop table if exists "neondb"."gold"."dim_seller__dbt_backup" cascade
+[0m14:03:57.431238 [debug] [Thread-2 (]: Using postgres connection "model.olist.dim_customer"
+[0m14:03:57.432181 [debug] [Thread-2 (]: On model.olist.dim_customer: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "node_id": "model.olist.dim_customer"} */
+drop table if exists "neondb"."gold"."dim_customer__dbt_backup" cascade
+[0m14:03:57.823348 [debug] [Thread-4 (]: SQL status: DROP TABLE in 0.391 seconds
+[0m14:03:57.825535 [debug] [Thread-4 (]: On model.olist.dim_seller: Close
+[0m14:03:57.826017 [debug] [Thread-2 (]: SQL status: DROP TABLE in 0.393 seconds
+[0m14:03:57.827838 [debug] [Thread-2 (]: On model.olist.dim_customer: Close
+[0m14:03:57.828601 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'f2121f94-deeb-4fe9-9172-f37d804a516e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A7B9085F70>]}
+[0m14:03:57.830124 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'f2121f94-deeb-4fe9-9172-f37d804a516e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A7B9086630>]}
+[0m14:03:57.829498 [info ] [Thread-4 (]: 10 of 15 OK created sql table model gold.dim_seller ............................ [[32mSELECT 3095[0m in 5.91s]
+[0m14:03:57.831770 [debug] [Thread-4 (]: Finished running node model.olist.dim_seller
+[0m14:03:57.832531 [debug] [Thread-4 (]: Began running node model.olist.dim_product
+[0m14:03:57.831038 [info ] [Thread-2 (]: 11 of 15 OK created sql table model gold.dim_customer .......................... [[32mSELECT 96096[0m in 5.90s]
+[0m14:03:57.834086 [debug] [Thread-2 (]: Finished running node model.olist.dim_customer
+[0m14:03:57.833236 [info ] [Thread-4 (]: 15 of 15 START sql table model gold.dim_product ................................ [RUN]
+[0m14:03:57.835070 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly model.olist.dim_seller, now model.olist.dim_product)
+[0m14:03:57.835586 [debug] [Thread-4 (]: Began compiling node model.olist.dim_product
+[0m14:03:57.838176 [debug] [Thread-4 (]: Writing injected SQL for node "model.olist.dim_product"
+[0m14:03:57.840245 [debug] [Thread-4 (]: Began executing node model.olist.dim_product
+[0m14:03:57.844421 [debug] [Thread-4 (]: Writing runtime sql for node "model.olist.dim_product"
+[0m14:03:57.846339 [debug] [Thread-4 (]: Using postgres connection "model.olist.dim_product"
+[0m14:03:57.847743 [debug] [Thread-4 (]: On model.olist.dim_product: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "node_id": "model.olist.dim_product"} */
+
+  
+    
+
+  create  table "neondb"."gold"."dim_product__dbt_tmp"
+  
+  
+    as
+  
+  (
+    -- Gold: one row per product.
+select
+    product_id,
+    category,
+    category_name_pt,
+    photos_qty,
+    weight_g,
+    length_cm,
+    height_cm,
+    width_cm
+from "neondb"."silver"."stg_products"
+  );
+  
+[0m14:03:57.848405 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+[0m14:03:59.870778 [debug] [Thread-1 (]: SQL status: SELECT 112650 in 3.657 seconds
+[0m14:03:59.876554 [debug] [Thread-1 (]: Using postgres connection "model.olist.fact_order_items"
+[0m14:03:59.877534 [debug] [Thread-1 (]: On model.olist.fact_order_items: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "node_id": "model.olist.fact_order_items"} */
+alter table "neondb"."gold"."fact_order_items__dbt_tmp" rename to "fact_order_items"
+[0m14:04:00.188210 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.310 seconds
+[0m14:04:00.191438 [debug] [Thread-1 (]: On model.olist.fact_order_items: COMMIT
+[0m14:04:00.192163 [debug] [Thread-1 (]: Using postgres connection "model.olist.fact_order_items"
+[0m14:04:00.192706 [debug] [Thread-1 (]: On model.olist.fact_order_items: COMMIT
+[0m14:04:00.488868 [debug] [Thread-1 (]: SQL status: COMMIT in 0.296 seconds
+[0m14:04:00.490554 [debug] [Thread-1 (]: Applying DROP to: "neondb"."gold"."fact_order_items__dbt_backup"
+[0m14:04:00.491155 [debug] [Thread-1 (]: Using postgres connection "model.olist.fact_order_items"
+[0m14:04:00.491473 [debug] [Thread-1 (]: On model.olist.fact_order_items: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "node_id": "model.olist.fact_order_items"} */
+drop table if exists "neondb"."gold"."fact_order_items__dbt_backup" cascade
+[0m14:04:00.894594 [debug] [Thread-1 (]: SQL status: DROP TABLE in 0.403 seconds
+[0m14:04:00.896907 [debug] [Thread-1 (]: On model.olist.fact_order_items: Close
+[0m14:04:00.898302 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'f2121f94-deeb-4fe9-9172-f37d804a516e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A7B8C80CB0>]}
+[0m14:04:00.899109 [info ] [Thread-1 (]: 13 of 15 OK created sql table model gold.fact_order_items ...................... [[32mSELECT 112650[0m in 4.70s]
+[0m14:04:00.900109 [debug] [Thread-1 (]: Finished running node model.olist.fact_order_items
+[0m14:04:00.907870 [debug] [Thread-4 (]: SQL status: SELECT 32951 in 3.059 seconds
+[0m14:04:00.911110 [debug] [Thread-4 (]: Using postgres connection "model.olist.dim_product"
+[0m14:04:00.911632 [debug] [Thread-4 (]: On model.olist.dim_product: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "node_id": "model.olist.dim_product"} */
+alter table "neondb"."gold"."dim_product__dbt_tmp" rename to "dim_product"
+[0m14:04:01.222667 [debug] [Thread-4 (]: SQL status: ALTER TABLE in 0.310 seconds
+[0m14:04:01.224572 [debug] [Thread-4 (]: On model.olist.dim_product: COMMIT
+[0m14:04:01.224906 [debug] [Thread-4 (]: Using postgres connection "model.olist.dim_product"
+[0m14:04:01.225160 [debug] [Thread-4 (]: On model.olist.dim_product: COMMIT
+[0m14:04:01.406175 [debug] [Thread-3 (]: SQL status: SELECT 99441 in 4.783 seconds
+[0m14:04:01.409439 [debug] [Thread-3 (]: Using postgres connection "model.olist.fact_orders"
+[0m14:04:01.409787 [debug] [Thread-3 (]: On model.olist.fact_orders: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "node_id": "model.olist.fact_orders"} */
+alter table "neondb"."gold"."fact_orders__dbt_tmp" rename to "fact_orders"
+[0m14:04:01.546783 [debug] [Thread-4 (]: SQL status: COMMIT in 0.321 seconds
+[0m14:04:01.548242 [debug] [Thread-4 (]: Applying DROP to: "neondb"."gold"."dim_product__dbt_backup"
+[0m14:04:01.548759 [debug] [Thread-4 (]: Using postgres connection "model.olist.dim_product"
+[0m14:04:01.549031 [debug] [Thread-4 (]: On model.olist.dim_product: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "node_id": "model.olist.dim_product"} */
+drop table if exists "neondb"."gold"."dim_product__dbt_backup" cascade
+[0m14:04:01.817791 [debug] [Thread-3 (]: SQL status: ALTER TABLE in 0.407 seconds
+[0m14:04:01.821378 [debug] [Thread-3 (]: On model.olist.fact_orders: COMMIT
+[0m14:04:01.822452 [debug] [Thread-3 (]: Using postgres connection "model.olist.fact_orders"
+[0m14:04:01.823271 [debug] [Thread-3 (]: On model.olist.fact_orders: COMMIT
+[0m14:04:01.847872 [debug] [Thread-4 (]: SQL status: DROP TABLE in 0.298 seconds
+[0m14:04:01.850947 [debug] [Thread-4 (]: On model.olist.dim_product: Close
+[0m14:04:01.852600 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'f2121f94-deeb-4fe9-9172-f37d804a516e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A7B90F80B0>]}
+[0m14:04:01.853823 [info ] [Thread-4 (]: 15 of 15 OK created sql table model gold.dim_product ........................... [[32mSELECT 32951[0m in 4.02s]
+[0m14:04:01.854759 [debug] [Thread-4 (]: Finished running node model.olist.dim_product
+[0m14:04:02.229294 [debug] [Thread-3 (]: SQL status: COMMIT in 0.405 seconds
+[0m14:04:02.232509 [debug] [Thread-3 (]: Applying DROP to: "neondb"."gold"."fact_orders__dbt_backup"
+[0m14:04:02.233609 [debug] [Thread-3 (]: Using postgres connection "model.olist.fact_orders"
+[0m14:04:02.234108 [debug] [Thread-3 (]: On model.olist.fact_orders: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "olist", "target_name": "dev", "node_id": "model.olist.fact_orders"} */
+drop table if exists "neondb"."gold"."fact_orders__dbt_backup" cascade
+[0m14:04:02.559054 [debug] [Thread-3 (]: SQL status: DROP TABLE in 0.324 seconds
+[0m14:04:02.562412 [debug] [Thread-3 (]: On model.olist.fact_orders: Close
+[0m14:04:02.564936 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'f2121f94-deeb-4fe9-9172-f37d804a516e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A7B90F8590>]}
+[0m14:04:02.566857 [info ] [Thread-3 (]: 14 of 15 OK created sql table model gold.fact_orders ........................... [[32mSELECT 99441[0m in 5.96s]
+[0m14:04:02.568686 [debug] [Thread-3 (]: Finished running node model.olist.fact_orders
+[0m14:04:02.573405 [debug] [MainThread]: On master: COMMIT
+[0m14:04:02.573898 [debug] [MainThread]: Using postgres connection "master"
+[0m14:04:02.574276 [debug] [MainThread]: On master: COMMIT
+[0m14:04:02.574580 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m14:04:05.400427 [debug] [MainThread]: SQL status: COMMIT in 2.825 seconds
+[0m14:04:05.401737 [debug] [MainThread]: On master: Close
+[0m14:04:05.404061 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m14:04:05.405018 [debug] [MainThread]: Connection 'create_neondb_silver' was properly closed.
+[0m14:04:05.406154 [debug] [MainThread]: Connection 'create_neondb_gold' was properly closed.
+[0m14:04:05.406738 [debug] [MainThread]: Connection 'list_neondb_silver' was properly closed.
+[0m14:04:05.407240 [debug] [MainThread]: Connection 'list_neondb_gold' was properly closed.
+[0m14:04:05.407701 [debug] [MainThread]: Connection 'model.olist.fact_order_items' was properly closed.
+[0m14:04:05.408175 [debug] [MainThread]: Connection 'model.olist.fact_orders' was properly closed.
+[0m14:04:05.408619 [debug] [MainThread]: Connection 'model.olist.dim_customer' was properly closed.
+[0m14:04:05.408974 [debug] [MainThread]: Connection 'model.olist.dim_product' was properly closed.
+[0m14:04:05.410402 [info ] [MainThread]: 
+[0m14:04:05.411002 [info ] [MainThread]: Finished running 6 table models, 9 view models in 0 hours 0 minutes and 36.98 seconds (36.98s).
+[0m14:04:05.414878 [debug] [MainThread]: Command end result
+[0m14:04:05.457797 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\turum\Desktop\Olist data platform\dbt\target\manifest.json
+[0m14:04:05.461623 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\turum\Desktop\Olist data platform\dbt\target\semantic_manifest.json
+[0m14:04:05.464853 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\turum\Desktop\Olist data platform\dbt\target\osi_document.json
+[0m14:04:05.473553 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\turum\Desktop\Olist data platform\dbt\target\run_results.json
+[0m14:04:05.474067 [info ] [MainThread]: 
+[0m14:04:05.474741 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m14:04:05.475258 [info ] [MainThread]: 
+[0m14:04:05.475830 [info ] [MainThread]: Done. PASS=15 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=15
+[0m14:04:05.477665 [debug] [MainThread]: Command `dbt run` succeeded at 14:04:05.477476 after 39.46 seconds
+[0m14:04:05.478189 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A7B8677FB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A7B862CE30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A7B7D437D0>]}
+[0m14:04:05.478621 [debug] [MainThread]: Flushing usage events
+[0m14:04:07.960836 [debug] [MainThread]: An error was encountered while trying to flush usage events
