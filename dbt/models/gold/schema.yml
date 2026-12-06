@@ -181,6 +181,27 @@ models:
                 values: [0, 1]
                 quote: false
 
+  - name: fact_review_complaints
+    description: "LLM-tagged low reviews (1-2 stars) with the order's delivery facts. Built from a fixed sample."
+    meta:
+      owner: "Customer Analytics"
+      layer: gold
+      source_of_labels: "Google Gemini via llm/tag_reviews.py"
+      columns:
+      - name: order_id
+        description: "One row per order (primary key)."
+        data_tests: [unique, not_null]
+      - name: review_id
+        description: "Not unique: in Olist, one review can cover several orders."
+        data_tests: [not_null]
+      - name: complaint_category
+        description: "Main complaint, assigned by the LLM. Allowed values are fixed in llm/tag_reviews.py."
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['not_received', 'late_delivery', 'missing_items', 'wrong_product', 'damaged_or_defective', 'not_as_described', 'service_issue', 'other']
+
   - name: dim_customer_masked
     description: "PII-safe customer table for analysts: ID hashed, city removed, zip shortened."
     meta:

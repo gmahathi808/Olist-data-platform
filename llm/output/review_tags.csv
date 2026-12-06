@@ -1,0 +1,1501 @@
+review_id,category,summary_en
+358834ddbcfbb9da4f5f9edab5f55f46,not_received,"Product was not delivered to home, had to pick up."
+84775964cfaf2e4fa80f8657d4cdede8,missing_items,Only one item delivered out of four ordered.
+6bccb495126cf04a3464e3b33de2990e,late_delivery,Product was delivered with a very long delay.
+4cc3444a8fea71ac32a1f60967ca6d43,not_received,Package got lost in transit and never arrived.
+d427002bb47b736fa7b521bc26c3009d,not_received,Customer asking if the product will still arrive.
+0b6f2f6cac537d5db8e3eb69bc6f976f,wrong_product,The product arrived incorrect.
+6d73860dfc4a6279a8f4e0fdc8bf3445,not_received,Paid expensive shipping and they did not deliver home.
+954f5cd113cd5b0d23fed2cd1a848564,service_issue,Wrong item received with no support for exchange or refund.
+c200b35d1eb6bacb73eb7d1d6a12b67a,missing_items,Ordered two kits but only one arrived.
+237141a00715b8bf1ee7b33e8a0d1441,service_issue,Delay in issuing invoice and no update on purchase.
+aa8907781ed98659d92da283009efd0d,not_as_described,The sent product is fake.
+5b54b7a29fc339eea574bb663f7ff196,missing_items,Bought 3 units but only 1 was delivered.
+e42fae5637cb7fdadbf376e39f237a5c,wrong_product,Received the wrong model.
+923521f64e6b242cf17f9bc9eaa5eda3,other,Praise for the store and timely delivery.
+492d9c7ee7e7d4246a23af2175e0721f,not_as_described,Iron pan description did not match.
+d065a52df69a90597f9de5b43ab6bbe7,not_received,"Delivery sent via post office instead of carrier, had to pickup."
+e7c054f53e3bf6882ed9fe134ed85e1e,not_received,Product not delivered and no customer support given.
+d90f920d62afa397559f1e46240c2a84,not_as_described,Product looks like fabric on site but is vinyl.
+81b964d7fd8249d928b939f1358c46d7,wrong_product,Out of stock item replaced with two different models.
+55e4446fe447003bf083f459685284d6,missing_items,"Ordered two items with single shipping, but only one arrived."
+ed6b240aa7ce2019fbb65188193916f8,missing_items,"Bought two units, received one, and no reply to email."
+924dc256092fdf81257724d99e5780d9,late_delivery,"Product is good, but delivery took too long."
+b8024cabec0601e21c93df35acb9e1a9,not_received,"Bought and did not receive the product, will sue."
+c3c11948ab59fd1b7854a907740004a7,wrong_product,Replacement and second order both arrived with wrong product.
+81e8fcbdfc77873a06e83ae35f512688,other,Rating score with no text description.
+91d696370490d901858c8492475a2cde,missing_items,Product arrived missing an important part to hang it.
+db27636ea82d449a9e0d1bea6b419465,not_received,Purchase has not arrived.
+5e13c06cf3e841f2d1c76cce488f566c,not_received,Have not received the product yet.
+76be8253fb9258cdd4c1210a6dfe9503,service_issue,Took too long to inform the product was out of stock.
+7a320269f8b88a481bda8b16286b9eb1,damaged_or_defective,"Watch received with a drop mark, though working."
+6faba0c70369c63f6e99f49c836fe2c9,missing_items,Invoice listed two items but only one arrived.
+08684202004f18aad861d4a702f1348b,not_received,Post office has not received the item yet.
+669bbf8d352ca8add7be6b951d17c5e0,damaged_or_defective,"Expired, old, and useless battery."
+4cc9dc519327a019f0193e75e34c851d,not_received,Have not received the product yet.
+a672fe3fe656d6985eb3810f23efd12f,service_issue,"No response from company regarding delayed shipping, cancelling order."
+f1bb08d34c167438b95b9540427e93fa,service_issue,Cancelled the purchase but they still want to ship it.
+517bc634e0c9979d4ce2f7e22a2b9878,missing_items,"Bought 3 pots of hair mask, but received only 1."
+c7bd0f7e68f485c80c51a01def7172ee,not_as_described,"Product different from advertised, with hard return process and no support."
+42bfd6d4c31e3b09289828aec945c52d,other,Will evaluate truthfully once the item is received.
+65fba10ef4086df6bc4d1630cb48adef,not_received,"Product not delivered, customer unsatisfied and requesting update."
+92f29d3e97088c891cd0a839e2ff8995,not_received,Product has not arrived after more than a month.
+cd6ddf349c0230bbd2127865d119e492,not_received,Product did not arrive.
+cfa79cb33e0df39678b56d4cd070f3f7,not_received,Informed product was out of stock and order needs cancellation.
+99fab97e6572b9414ed5b954739d2d31,not_received,"Have not received the product yet, opinion might change later."
+08f0251cfd3f79a3a41b0cd148f5700b,service_issue,Cancellation request ignored before invoice emission.
+31843114e7578d47252c985710729c43,service_issue,Neither received product nor refund due to website errors.
+b370661a9286b652f0ee547c13cb03d1,damaged_or_defective,Product arrived with broken buttons and no customer support response.
+b370661a9286b652f0ee547c13cb03d1,damaged_or_defective,Product arrived with broken buttons and no customer support response.
+748bceb2d47f389666460f7ddab1977a,not_received,Product not received and customer service is horrible.
+86180d28009805b29dafecb0a672d273,not_received,Product not received past deadline with no company response.
+c8164d4f454c84c063f7a3f4f725c31b,not_as_described,Customer expected a wireless mouse but received a wired one.
+73c1bbdd87169a7b2e8ac5961be57167,damaged_or_defective,"Product does not work properly, customer cancelled the order."
+5b223e3c1d90dce36559f0d6101c5f29,late_delivery,Store takes too long to deliver and shipping is expensive.
+c1b5d083a3cf11abfe53524dc35dca8f,missing_items,"Ordered two bed sheet sets and towels, but only one arrived."
+a2cd6215401f66af4b352cce638f1b09,late_delivery,"Order was not delivered on time, so I cancelled it."
+d54fba66ce0ba0004bcdf58476d5f51b,not_received,Did not receive the product.
+ae93f71c72582cf1a1a2f65fb687b419,not_received,"Product not received, requesting a refund."
+78d37dd0a2f9fd4997373fea9f4f69be,missing_items,Ordered two items but only one was delivered.
+81b4c0150f0f3b099b23e2362123f97e,missing_items,"Received only one bed sheet instead of two, no communication channel."
+77b046b9fa3b97a30503d023dbc818af,not_received,"Roller skates delivery was scheduled for Jan 5, still not received."
+010b7361d3c6962ffb181a8764da3b36,wrong_product,Received truck bed bag for a Ford Ranger instead of Frontier.
+cc447715e2aec11c07298c307536d02c,wrong_product,Table set received with incorrect leg sizes.
+5aa9f3f1f48f40b063f84a198408dcb7,missing_items,"Bought two wire pieces, invoice listed both, but only one arrived."
+7c2013da5deb234dd801f4f59f3db5ae,not_received,Have not received the delivery yet.
+898e8f3e52caa63be2db89cf5f34d557,not_as_described,Wants to return treadmill belt as it does not fit properly.
+b1311ded9a365b87ecef3b95511db5bf,not_as_described,The quality of the backpack material is disappointing.
+a5275081e820b545810ef0916046d86f,late_delivery,"Delivery was scheduled for March 27, delayed without any company feedback."
+e9c7b21eae49f95d880790cc9805bc68,service_issue,Urgent request for customer service or seller phone numbers.
+c38a3b6480e18295eac0f29ec7822def,wrong_product,Wants to return because everything arrived different and ugly.
+9aea405ac411a6ec4e9d0c228b53ce57,not_received,"Product not received after a month, seller is unresponsive."
+6741fb52112ee3b08a870cd4dd05ad19,other,Paid high shipping fee but had to pick up at post office.
+c6eb0a009b8da1bba0f65abf4957575d,late_delivery,Product not delivered on time and seller gave no explanation for delay.
+7fcbc2c1fd1c619254dbd58c3ebb0a64,missing_items,Did not receive the complete product.
+a061791c0bec3f4862936b05668466fd,not_received,Asking when the already paid merchandise will be delivered.
+beebe11266b7d765a2f21b8a8d70ecd3,missing_items,"Ordered two ink cartridges but received only one, requesting refund."
+76ae68cd4bd6396d407918fd97a98531,not_received,"Product never arrived, wrongly marked as a return."
+6d4c4c030c4ec5d99cf38f0378479253,late_delivery,Product has not been delivered past the deadline.
+1389fd3d86ebbb6775fa68f7526c5b4b,missing_items,Order arrived partially with missing bed sheets.
+ab39601f0ab7449e0246fe666b94c87b,not_received,Still waiting for the product delivery.
+0a41cdf23605f9efb6e1abd8bf214ac6,late_delivery,"Paid upfront, delivery is late with no information provided."
+9ad36c0035135652c7f9c0d8e6e7c253,damaged_or_defective,Arrived with defects and missing assembly components.
+f9da62bb76ddba27efd3a9111e2040a2,damaged_or_defective,"Poor quality, broken inside, and does not work at all."
+485ca325aa922c81664d44b05ed8c781,service_issue,Customer service response took too long.
+577d4e68daeaa5c35ea3b59d96a67e50,missing_items,"Order incomplete, pink baby blanket is missing."
+629a2ae931b417897d46071ae151af7d,not_received,Unfortunately the product never arrived.
+6c15fc00ab4ac19a3aa355dad9112394,wrong_product,Received model SH012 instead of SH013 shown in photo.
+c85afda1c8b28f286e6bd96b0dada99f,late_delivery,"Purchased in January, still not received with no explanation."
+28d7dc286c7c580c3135e45d96cc1a39,damaged_or_defective,Two toner cartridges are having problems and do not work.
+b6143c22244e423f17986e11bc68798f,not_received,Product was not delivered.
+0b36f24dde5f3fbd86014852ccbe5401,service_issue,"Out of stock item sold, difficult to get refund."
+58d58c288b68273f171212416f091d76,missing_items,Ordered four units but received only one.
+7081f72209330c5ce5ffdcdcb59208aa,not_received,The product has not been delivered yet.
+6834e43bf94ec788e0617df3fdf709b5,not_as_described,Product was not disclosed as a replica or parallel.
+33a4dfb18e78b711de26237112a2d503,not_as_described,The product does not have good quality.
+282b39000a7e0fc8985b455fd576e8f3,not_received,Already paid the first installment and it hasn't arrived.
+a6d0cc0527406c7a7aa82acd4c81e81d,not_as_described,"Missing instructions, battery and power plug design issues."
+6afb0c26acec57eb66b37274c6d7ace2,wrong_product,Received wrong item and replacement was also wrong.
+63d6f065a7483e120bec0f5825e1c40e,missing_items,Bought four products but received only one.
+e54c77234bc659b805999a68b5ca8309,other,Okay.
+d458ea62d7d39dc3dbe056be40f5f9a1,wrong_product,Received wrong product and unable to request exchange.
+ffc4d06e9d3f8b8296bb7c063cffcda8,not_as_described,Product is of very poor quality and falls short of expectations.
+7e46bb8d012d487d298edca93f8a3798,not_received,Product not delivered yet and customer service is not responding.
+a082d3b1921e2f392d4fb14dcca7f502,wrong_product,Received a remote control without the smart tv option.
+2c4fe37c5a6e8ab012281739e27196f6,damaged_or_defective,Product arrived broken with multiple defects and no return response.
+be57dce9160cb235e385096168002428,damaged_or_defective,Product arrived broken and customer service ignored exchange requests.
+4a2d0fd83f7a02e7c0baceaad00f6683,not_received,Product not received and no explanation or response from seller.
+18b88e111929bd2167c44214bbf8854c,not_received,I did not receive the product.
+fb7a20b2ddddef07d278997e18e1cd16,missing_items,Ordered two items but only received one.
+9443d3f8de21fcee6577eb2ac1b97780,missing_items,Paid for two blankets and only received one.
+b1a6979a01d70c35bbf0b19c89959f6a,not_received,Ordered a pendant and it never arrived.
+77948675eb7e6eef019d238bdb8e1cda,late_delivery,Delivery took much longer than any previous purchase.
+8c411799802145765084ae272c6977e4,missing_items,Received only one tablet and missing the chlorine.
+c0302c7f4f2ffbad5b0b88dd5dae6170,not_received,Have not received my product until today.
+8f2f754cfd6fa2ce3640534ee1e31032,late_delivery,Delivery is severely delayed and tracking has not updated.
+8c31fdb695a795bc320226fdf1ee4733,other,Will not buy again.
+73cc55bcec896339ed49bccda8b522c9,late_delivery,Product delayed and company failed to clarify the issue.
+aa4e2507ae1ba7caa1c7e251c271bcaf,wrong_product,Ordered one thing and received a different one.
+5484b689cb945cdb52af2029de96571d,not_as_described,"Perfume looks different, weak fragrance, seems like a counterfeit."
+42699d993e236cd5ef38a872cd31d709,service_issue,Demanding a refund since the product cannot be delivered.
+a773df5369a81d1169ee8c056aa4f783,service_issue,No response to multiple return requests for incorrect bag size.
+f3a525d1eb52754706c7f38dc2d56346,not_received,The product has not arrived yet.
+4baf65ba0f4dc753e9cf3d8863433da0,late_delivery,Both orders were delayed and customer service ignored the issue.
+a9e61054a0aac84e3346b255ef3d4e93,not_received,The store simply does not deliver the product.
+7305b636a2af61582c8b20a9bf9888e9,service_issue,No phone support available and emails are not answered.
+3ea9e0d27e1f646581fc72db31230db4,not_received,Product marked as delivered but never actually arrived.
+152e667120bd33933b44c745da0a768e,late_delivery,Delivery time should have been shorter.
+e11c35b21adfc98141d2ba17adc72fb4,service_issue,No response from company regarding product delay for days.
+663de98451ef8785972482d84156ac0d,missing_items,Ordered 4 units but received only 3.
+edbcb4e64a7459c916c159e9283b9517,not_received,No information on what happened or delivery date.
+d825c774380ba364bf48d9d8e0ff3f42,missing_items,Ordered multiple expensive items but received only one.
+a94eee8faad95408cd413c7cd3d1caa0,late_delivery,Delay in delivery.
+35c203d9769ab0d834e79a090cd24c3f,not_as_described,Received a different filter than the one pictured.
+df3619b5ba66c4bfbc8ab2f5b516ca02,missing_items,Ordered two units but received only one.
+43a43611d4d24a1540a5176079276687,service_issue,Order cancelled by company due to lack of attention.
+df270a5151e2a36ec2898bd54513bd3e,damaged_or_defective,"Product arrived dented, seems to have fallen."
+b3be6bbdc784101a6272027354f94a98,not_received,Did not receive the product.
+e6c6d2dd67da56c2d77b24cb73ff2354,not_received,The product did not arrive.
+5b34a3fbcbe815d25fd76e923766b217,not_received,Have not received this order yet.
+a5639483a41a4a4b6b7b095a34418eac,wrong_product,Ordered a window cleaner and received a scale.
+6125c137b326cdeb9fd6945bd059fe08,damaged_or_defective,"Inadequate packaging, central part of juicer arrived dented."
+1d8072168c9820d0ef1298c642fc1f40,missing_items,A pack of garbage bags was missing.
+48266562367476a51b690bc3f67a0de6,not_received,Still have not received my merchandise.
+9ea616a99291930e927a7440d212d967,wrong_product,Ordered black color and received white.
+86cf2515bef96b521072e34a169b972e,missing_items,"Received only part of the order, marked as finished."
+fbbf4c392801f63915dbf3c44a4a2d56,late_delivery,Product past delivery date with no satisfaction given.
+a1074ef6728469383f2a8bf58fd98e51,late_delivery,Delay in delivery.
+3295c59b29255af591790b625af52934,late_delivery,Product stuck at facility and not being delivered.
+c74d80686fb27fa6299b68d15cc3f800,late_delivery,Paid for express delivery but order is late.
+63e944bb35d2c90e4cefef3d5e855da6,other,Complaint about delivery during business hours.
+87293f8c688f51cdff4e02419ce09260,service_issue,Too much delay in notifying product unavailability.
+2f97a0e75596224896b36a3fe920d68c,service_issue,Seller does not reply to emails and lacks customer support.
+77e2be8de2ac3fb762322290e55e050a,late_delivery,Product delivery was delayed past the expected date.
+43371c1a0e4aca64fae050dfd86ffe96,damaged_or_defective,One watch arrived defective and the other was not delivered.
+79551e72e938bf5ff776aba808576e22,late_delivery,Had to pick up product because home delivery failed.
+50cff0af444a94c06081d87004438128,not_received,Customer did not receive the product.
+c6c9282975c2aa2db8b8f55f1f187c45,service_issue,Product was sold as in stock but later cancelled.
+84143ae342659d4bc83147adc65f6363,not_received,Product never arrived and emails received no resolution.
+f01aaa0150e499f0c268f8efc9d2182f,missing_items,Ordered two units but received only one.
+bc0cb6a0691b4787f517b1fee3ce7ec0,not_as_described,Fabric is too thin and does not stay in place.
+d9ef9121eac75c5b127bb0490b256467,not_received,Book was not received despite being invoiced weeks ago.
+1f4689a34296a4e33159b69ea27e2a4e,not_received,Product was not received by the customer.
+0e2e916ab3c258e2908c9fc37743f497,damaged_or_defective,Tablet freezes frequently and has poor performance.
+b29b505c1b5099a0ecc76b2cfa96e140,not_received,Product was not received.
+4209ad469741bc0df8f87d74bb68b89e,not_as_described,Delivery was on time but product quality is very poor.
+c16e56b93a73482b1961e460b1a9fcd6,missing_items,"Only received the shampoo, thermal cap is still missing."
+ebb82a65ec6634eef1d030c982b54451,not_received,Cannot evaluate because the product was not received.
+f520e55a4ce578d8377f900801bad44a,missing_items,Ordered two grills but only one was delivered.
+89143c34c9f9ca9f37aa7a0bfd871893,late_delivery,Delivery is delayed and customer service provided no response.
+f3f77d01a24ce4da52b6f7e83e71498d,service_issue,Unable to cancel order or get a response from support.
+8a5a80260a077272a54b849b5306e8d7,not_received,"Product not received yet, unable to evaluate."
+8b21c9383786a0242933362ae468f63e,late_delivery,Delivery is late past the scheduled date.
+0b0f4cc1eafc8171ee31442be65c5023,damaged_or_defective,"Product is fragile, adjustments fail, and time delays."
+286001d15f82e1671d6e4c25d8c9f385,service_issue,Waiting for a response or position from the store.
+6ee93eca27c9c2bb09603ebe5f506b21,damaged_or_defective,Delivered on time but the remote control does not work.
+fa6802dda2cd5015410612ad9725dfbf,service_issue,Lack of commitment from the seller.
+6a6d47eaea5802fde29dad23aca026b0,service_issue,"Out of stock item sold, informed only after 25 days."
+68854e50b649cc8afd0a2f7b360e48b2,not_received,Product has not been received yet.
+235caada97e835c59d07e71bfa7fac30,missing_items,"Invoice lists all items, but parts are missing."
+e04956abe753e1fb392b5ea164806181,wrong_product,Received a different product instead of what was ordered.
+9a4c81b6674636a6449e9433f2089d98,wrong_product,Received wrong size and customer service is not responding.
+7621c25a0acf6d97862644261b0fa76c,late_delivery,Delivery is late and has not arrived yet.
+42f877b272ea469a4f1cb3a43981b16f,late_delivery,Delivery took too long and seller did not reply.
+42b3cd1634f9613559f38187611136d3,missing_items,Chair arrived missing the backrest part.
+714b8f899b9e039e4fb59ff083935f67,damaged_or_defective,Glass product arrived broken due to poor packaging.
+af980ca9bafbc96e2fbb0576a76310a7,not_received,"Product marked as delivered elsewhere, want refund."
+86dcc780bfae4d07dea804a16c88ddcc,other,Complaining about shipping fees and third-party marketplace store.
+20ed06776b2a815d8e3091ff153dda3a,late_delivery,Delivery missed deadline by a lot.
+fc7cd89cf23ad9daef75d94d9f5757df,other,Customer was not satisfied with the product.
+b8ae7eb186dac68ab650a7a77b2be1c9,not_as_described,Product does not match what was expected.
+44df1441fd493f986b7017888f7f09eb,wrong_product,"Received a pilates ball instead of a trampoline, no reply."
+fd0e9a11be316aa6ee89027c31ab335a,missing_items,Ordered two units but only one was delivered.
+fbcbf0530b13f07d88573634f7bc2f18,other,Do not recommend the product or store.
+330bcd3b3b42cc775832221768edefe7,not_as_described,Received a fake watch instead of an authentic one.
+c289216ef68703837cd8f53db49f5174,wrong_product,Received generic princess print instead of Snow White.
+41fbe3bbe59583791d750031d36cd67e,damaged_or_defective,"Product did not work, suspect it came defective."
+985e48b93ee65708e73e0d29b1bde5ea,not_received,Did not receive the product that was paid for.
+f50690accd694abff405939a082f6468,service_issue,Waiting over a month for shipping with no store response.
+104ccffaefd53f78b891f781face4909,not_as_described,Material is poor quality and tears easily.
+a0399b74b2cb1931d80e2710e4286429,not_received,Disappointed with the loss of the order in transit.
+940c83902a74ea7909fa90c495f4d999,late_delivery,Product did not arrive before Christmas.
+21aa5eb112ed0b3921da424a813b45cd,not_received,Product was never delivered to the customer.
+cfe6019f7315635906b4ab1ea60a24d0,late_delivery,Delayed delivery and lack of tracking updates.
+7718769e2eeb280a8a0e3da662bd564c,missing_items,"Only the binoculars arrived, the tripod is missing."
+c552dc34973558585d04c7305c7b4624,not_received,The product has not been delivered.
+ef76acecb116aa7fde7a1b20af58c275,not_received,No tracking info and product has not arrived yet.
+5e94cdd99c764328967c2c658108e89c,not_received,Product not received and no notice from post office.
+378f0d32fe38ad2db1888d6cf4ef6b80,wrong_product,Received the wrong color product.
+a72e9afa3accb8da88c66b124eb6c2c5,not_as_described,Product looks very different from the illustration and delivery delayed.
+be6ef40d39adc86b0498bc0942b70fa9,service_issue,"Item sent loose without original box, invoice, or manual."
+e35932244a72e142a1acd5503274ec91,not_as_described,The cover did not fit the baby car seat.
+ab64f3e50e3925616337862810735bc4,not_received,Product not delivered due to a store error.
+eed7eaa5642e6e0f1ba87f8826860579,damaged_or_defective,The product arrived torn.
+37b784d90e253b9c15c65271f3edda67,wrong_product,One of the curtains arrived much smaller than the others.
+986501035b93774ccb1d091f288a4352,late_delivery,The product delivery is delayed.
+8fc496637461d312472c424d55662b5f,damaged_or_defective,Product arrived broken and return website does not work.
+5777d0163ed89d0403aa6be5bf1c563b,late_delivery,"Delayed invoice, shipping, and delivery past due date."
+ca6a4886877c4bcec847859c0e3596cb,service_issue,Cancelled order but still got charged and no refund update.
+8dd305432df27d5ecae8ea11144325ea,service_issue,Poor customer service and no contact after order cancellation.
+78d34a698553de7e7c2e9a0bad66dd7a,other,Delivered correctly.
+39477216ea754b8cdcde3075447c5652,wrong_product,Received watch with wrong strap colors.
+733367df45412cb97e74fdcc0c011c22,late_delivery,Delay in delivery.
+5076af2d96f24ebf0fc77530db7e695d,not_received,Order not received and deadline expired.
+f02d4978f58368f3346d8450d52f0ba2,late_delivery,Very poor delivery delays.
+bd37afc0fa5ed2d33327d6054b0cc9e2,damaged_or_defective,Poor quality material with defects and loose threads.
+49673f9eaf3b9b23234dc2c7301f5b95,damaged_or_defective,Products arrived damaged due to weak packaging.
+85d4da15aa2657f044efe9a8dcf60e73,missing_items,Bought 2 products but only 1 arrived.
+d43b19e88dd11a974afddf8c97b2a1fc,late_delivery,Delivery was delayed compared to the stated date.
+4e9e7b49e41190c67ad5d3cc6de687f5,wrong_product,Received incorrect colors for the purchased items.
+d9c54ab6bc0434f9b0a1010d38b48f71,damaged_or_defective,Missing parts and broken support on the chairs.
+69049b97da1868d57b4cdd1394bd7fba,not_as_described,Product size is too small for a child.
+7e72034d7268eed5bd3ce38af16b385c,not_received,The product never arrived.
+02b160a7f6324f3492f25f0fe19b1b3c,late_delivery,Delivery is late with no information from company.
+c76b55c60f815fcdeeaa623af6bda90a,not_received,Merchandise was not delivered.
+8223b52119232884ffa39d94b7fa76db,missing_items,Item arrived missing and waiting for a response.
+606b6258c1c9d5c091b2857bae6e526a,not_received,Product not received yet marked as delivered.
+2c92f770cadb6d43e5ff428e80e2624e,missing_items,Ordered 2 units but only 1 arrived.
+161a5fbb76adb8ba80008e5053308b79,missing_items,The product arrived incomplete.
+3be32536d1f13ad5dede569d6ca97b3c,service_issue,Issues with website order placement and cancellation.
+0d6dc845ab82696b01d7b5cb10dda0e0,service_issue,No reply from customer service regarding returned item.
+9e7027584b883a566624bda9af024c78,missing_items,Merchandise arrived missing parts.
+2518ac1e2962f0f7df21e07966423779,late_delivery,Delivery deadline has already passed.
+841ca4c7309936db53ec53e72d91d77f,late_delivery,Delivery overdue and tracking is unavailable.
+458d87b8d51afc4fbd525a4621b8d44d,late_delivery,Failure to respect delivery deadlines despite high shipping.
+07d712d104a35ced0befc3114d8c0e7c,missing_items,"Missing items and unwanted product, wants refund."
+40acd7e881a1e1b1fecef521e1da46d6,damaged_or_defective,Screen protector arrived slightly cracked.
+9fb79efc374d0280ded76598f6bf326a,not_as_described,Received a counterfeit product and ignored by support.
+d75ccf43316ba5d0b5642c6590469038,late_delivery,Delivery date has passed without receiving the purchase.
+2516f4745288a788924c004eeb5e9830,service_issue,Demanding product delivery or a refund.
+fff423fa29671178879573a06995b199,not_received,Waiting to receive the product.
+bc0f603d79a9fc5a6c2c8c426ec2c4a6,damaged_or_defective,"Package arrived violated, waiting for refund."
+0a6e2e7c3e4365bcac45d499b1a9d6c7,not_received,"Product was never received, customer wants a refund."
+170b122d01f94b40e901a7a1d22cf67a,late_delivery,The product has not arrived yet and is delayed.
+92d916544351c0ed7e6524edd81db3e7,not_received,Have not received the product yet.
+3ff139f4da87ba9b3ccc354b0cea150d,not_as_described,Fake paints received with faded packaging.
+5878e1f535f15f74f5bb3a81dacedb64,wrong_product,Received the wrong color blanket.
+dd4bf233838e89a87e45fad7a6180fbe,not_as_described,"On-time delivery, but the product is too small."
+6c99a3aef68e5330e0b621b38fd742ce,late_delivery,Delivery is severely delayed beyond the estimated date.
+7b9038e4600476ca898b1814cf9f9d37,wrong_product,Received a cheap camera instead of the purchased item.
+e233e51d11511bf30e568c76360ace52,missing_items,Missing one of the air conditioner remote controls.
+42cf505ce0c8f3130644dffd468adfb3,wrong_product,Received colored ink cartridges instead of black.
+686edd45d80abbb623cf146881941935,not_received,Have not received the product yet.
+f3861dfa5211cbd6a27b7148af5d1de3,wrong_product,"Bought multiple lens boxes, but one item was wrong."
+201810001e7a8af0fb46245c53994a48,not_received,Have not received the product until now.
+c9daa3f29177f88632c68dc7a32d4b86,service_issue,"Item was unavailable after purchase, causing trouble."
+3af0c84579dd7573c098da99a26dd1d7,late_delivery,"Product not received past delivery date, already finished paying."
+f8bbc0dfc5f60a0ea6986c6547f635ba,not_received,Product was not delivered.
+cb770d3c460119845882aa6a04606e56,damaged_or_defective,Product arrived damaged.
+b8bf7d8bf6b00b5ad3a204ca4e9ceb2b,late_delivery,"Product not received yet, past the delivery deadline."
+aee1caf0b806baa0e2f95325d29df253,not_as_described,Product is 100% whey instead of isolated as advertised.
+7be0bd72fc71a376c439825e3d3390c1,late_delivery,Product has not arrived past the estimated delivery date.
+613890cb5a7a75b9ae5b6838b2ff498e,missing_items,One of the baskets arrived without a support.
+544573da1145eaeee673de081a35f604,missing_items,"Received only one mat instead of two, in wrong color."
+df772106555b426472e2e5b2fd783235,damaged_or_defective,Poorly made painting does not touch the wall properly.
+5fa6d429e4bf560ca9786763f6247dcb,service_issue,Late delivery and customer support did not respond.
+d43c9dcdb7c9e532f0d0e686a95d8734,service_issue,"Demands product or refund, complaining about partner stores."
+891594fb1418c12f23a9578b7dc1e486,missing_items,"Ordered two pendant lights, but only one was available."
+24eec1d5c2fab1de7ef419e01b9c34ac,not_received,Product not received and no response from store support.
+50362410563e38241afcc077395037ac,wrong_product,Received a different model than the one ordered.
+266253e88d7d0822845b797f81ae266d,missing_items,Waiting for the second product which has not been delivered.
+0bbf094e82e66237544fd0c8624cf0d3,service_issue,Cancellation requested 13 days ago but credit card not refunded.
+646aace48ed51f9e612328635d4bf30e,wrong_product,Ordered hair botox but received hair straightening product instead.
+a862bf72d51efa0d1880ce7e0a7ddf1a,service_issue,Evaluating customer service regarding exchanges and problem resolution.
+6b33effc78d078720eb68ee76a393272,service_issue,Poor customer service and unable to request an exchange.
+692d8bf87554563793e70841d992d9d4,service_issue,Cancelled product before invoice generation has not arrived yet.
+d4553ac6c45ff32d062a6e09863e445e,not_as_described,Poor finish and fragile product wrapped in cheap plastic.
+607eee945057d463a38b5f527df45d09,missing_items,Ordered 3 niches and only received two so far.
+0633839738c6e18afc41bbfbfb384cb9,not_received,Paid for the product but never received it.
+9c8ed35ee28702c7c0a3625154950369,not_received,Still waiting for the item to be shipped.
+f042bb5075dfb84954525296fd81b347,not_received,Have not received the product yet.
+4157b2c159fb239f4b0bd8856138e4cf,missing_items,Paid for 4 packages but only received 2.
+ed4193f666d0d0363de63acca6d5ae0f,late_delivery,Product not received yet and delivery deadline has passed.
+ae38891982e2ff44f5efbec023a80c9a,service_issue,Wants the product delivered or a refund.
+a1ce7379aa79f131d9114591568c6511,late_delivery,Product not received and no explanation from the seller.
+6bc3f84e1a1045f7c2e594bae02694f8,damaged_or_defective,"Defective product, refund requested but no response received."
+658cb3bb5ec6325b15d0f5557383a1d1,service_issue,Delivery person refused to deliver to the apartment.
+dec4fa7e4eff79b97618b83d286c424f,missing_items,"Ordered two products, received only one without invoice."
+0de6136c57a0048df224ff529ca2f6ce,damaged_or_defective,Remote control is defective and buttons do not work properly.
+a3934ff1ab12574ab07f5eb5fbd38c78,not_received,Order did not arrive.
+515da289d55287bc7bf45cc2fa1eda67,missing_items,Paid for two injector nozzles but only received one.
+60a7d138d21e67f0bfaeedee9a7ab783,damaged_or_defective,Glass screen protector arrived completely broken.
+f634e6421cab07c45bffeeec69a65560,not_as_described,Product is too small.
+e5442b735666e05119129509ddab5602,service_issue,Refund requested and not resolved yet.
+e5442b735666e05119129509ddab5602,service_issue,Refund requested and not resolved yet.
+a2208b44b3946e362dbe9e68d65ce076,not_as_described,"Headphone controls do not work, poor sound."
+36cc6e2d8af738c87e8e916305d1920d,wrong_product,"Received semi-automatic instead of motorized, no contact."
+18f7753cc18c4c77f19e0af4fc3081c0,not_received,Product not received.
+cb804e64a838d3de2e7221e655564dd6,missing_items,Product missing from order.
+58150306ba2d5d2794c8b5833543d049,damaged_or_defective,Product arrived dented due to poor packaging.
+2830cebc81269505af5db71b568b05b2,missing_items,"Case and screen protector missing, only memory card delivered."
+96257dac843dada7faadd847356fdc35,not_as_described,Poor quality stitching on the product.
+5ce1a7647783df7cc9c1ce9b5d3ebf91,not_received,Product not received.
+56fa821af03d0ed9b61b3c64b09b119f,missing_items,"Ordered two sets of placemats, received only one."
+0b6ab6fb44f1bd41a7efcdbb825c95d9,service_issue,No response regarding delivery or refund request.
+8cf9038ea96defde8a44b2e7012f04c0,service_issue,Order delayed over a month without invoice or support.
+0c01f46b3776b1a945f90ff3ba1e01a3,wrong_product,Received women's watch model instead of unissex.
+8a512cdbc3ae4049bb6da825e3398f3d,missing_items,Skewers were missing from the order.
+367e99d8822c0870f9cc06141fc5d8f8,damaged_or_defective,"Arrived dirty, sticky, and defective with poor design."
+ca1d460d042296c0ef4a479848722437,not_received,Nothing received yet.
+1bbe11a3e0d55332a77847b8d717b62b,damaged_or_defective,Product weld broke while unboxing.
+877722a3d0a29218a1de22b741e203e6,not_received,Second purchase and nothing received.
+a5dfb121d60c4ad800c026fe53cc6c94,wrong_product,"Wrong product delivered, completely different from description."
+10b125dc8adff6897f03a8605c902a61,not_received,Product not received and no contact from support.
+3adc0ca965b320553d496273267876de,service_issue,Incorrect product information and delayed invoicing.
+ef9ad063821d65c35fd99f09291dda33,not_as_described,Product appears fake and lasts very short.
+2c99e428ec08b0a05f47a5e4c0b4c248,late_delivery,"Great product, but delivery took too long."
+53e1769de7f97ebdc982133326328c48,not_received,Customer has not received their merchandise yet.
+a4fb2d6f2d7f0699f0af7264c3e44531,missing_items,Ordered 2 pendants but only received 1.
+53e616f83058b7f7ee042c1f3c2ec051,wrong_product,The store delivered a different product without prior agreement.
+27c06cbbb2a7e2fd3967743bb26ff619,missing_items,Received only one bottle instead of the full order.
+13d612b1165dbd91435317d03f8b42a3,late_delivery,Product took too long to arrive compared to competitors.
+050beee33a7836519f175a3d6486f648,missing_items,"Received only the rug set, missing the airbrush micro valve."
+37b94a1079608cfcbf51167856d26e50,not_received,Product was out of stock and not received on time.
+3848b75c5bfe221557d5a85708d9c906,not_received,Product was not delivered and order was cancelled without notice.
+43fa97561845d76fb5d730a535bac0ad,missing_items,Ordered 2 items but only received the glass screen protector.
+db90ab0ea5d97cbfa75cb66ea71013cc,other,Negative feedback with no specific complaint provided.
+db90ab0ea5d97cbfa75cb66ea71013cc,other,Negative feedback with no specific complaint provided.
+101953a8fbbf1cc53809d5615bbf893b,missing_items,"Order incomplete, received one calculator instead of two."
+d03d0d6dd3bfa65212e1f12ae7c0de8e,damaged_or_defective,Product arrived defective and could not be replaced.
+8c3a4d5390b2ccf084b413054dbaa3a0,late_delivery,Delivery is too slow compared to competitors.
+b18e318786afa8f9ce97b4249e644d0b,wrong_product,A different product from what was purchased was sent.
+2821ea639af55b026b338c61cb62e70f,missing_items,"Invoice shows 1 bottle instead of 6, plus dosage issues."
+261ea274929dde34c70d4effc988d8dd,service_issue,Waited 30 days only to find out the item was out of stock.
+2991f561e9521f368b35fa51532260f9,service_issue,Cancelled order was still treated as delivery after 25 days.
+ed183d4193950b735b8aeca2d95f81be,missing_items,Received 1 of 2 items and unable to contact customer service.
+87740b010df52d1f32fa553c54a7b386,not_as_described,"Product received is poorly made MDF with bubbles, unlike description."
+8b490825def65415303a602987384b43,missing_items,Order missing a hair kit and support is not replying.
+0580d177365cdd854912ec384e87d5ad,not_received,"Product has not arrived yet, threatening legal action."
+4ba4153b6e242b6074cb086cf3e1102c,late_delivery,Very slow delivery and poor communication from the store.
+940564992edf93c0efb22731a3a754bc,service_issue,Store is bad at resolving problems after purchase.
+c553ae570ddcd722f5c6b5903c881053,not_received,"Website says delivered, but the product was not received."
+fd34f145bdfc90537a178a3bdb70aacc,wrong_product,Received a necklace with a different style and color.
+a916c4b73726471a4889789b4a66a372,not_as_described,Product label shows 500W instead of 450/750W described.
+78a7bab7f24ddadee325bb0e7e1d227e,not_as_described,"Terrible quality product, unable to use."
+25b8671a1c3cdbb52d1a5b9ba536b735,wrong_product,Wants to exchange the wrong product for the correct one.
+ff73170d8a9deb95aa4814ddbec217b4,missing_items,Delivered with a product missing.
+fc21202173d915332023865ec08feb8a,not_received,Still waiting for delivery.
+9dfa8df09b6490ba7638b24d6e7feeef,not_received,Marked as delivered but not received.
+e70abd3068dcaa36295eebd3abf07bb3,wrong_product,Received incorrect cables that do not fit the phone.
+1ed82c4307741e4d0837cb3a24741320,late_delivery,Product not delivered and delivery deadline has passed.
+6f5c639c3b17fff487b22376bf81ef94,not_received,Christmas gift was not received.
+8f015a7e9e6548f89cf8d60b284ed337,not_received,Did not receive goods and got no response.
+3d9186bc9f7b62287aaf17e739a95dca,missing_items,Bought two covers and received only one.
+e8236fe7b6e1bdd513a500de361e2b87,service_issue,Trying to cancel due to high shipping fees.
+18d76645b2372fec665a35c9c57bb6f7,not_as_described,Product does not look like the photo.
+2a03aecc66750484006123ff8358fe16,not_as_described,"Terrible quality and thin material, not what was bought."
+7433f58b9a195ac20e00e108ac6e4de5,other,Arrived fast but charged for expensive express shipping.
+d8bc61c2d9fb074c62e19f549a9f5eba,missing_items,Wants the missing part of the device sent.
+28cfb15fb82d073249fb59491c925ed1,service_issue,Poor customer service and ignored cancellation request.
+bf2a8c08fce8d7e5289794977b7232b3,not_received,Product was simply not delivered.
+250547e2b972461fd01b405b259738c9,damaged_or_defective,Product arrived with a defect in the internal stitching.
+4a02cdb5ae44b765695161891f9aaada,service_issue,Store lacks delivery responsibility and customer support fails.
+745d611023f00ddfaa444e01ebcc9d3c,service_issue,Delivery was delayed and messages to support went unanswered.
+7902c58f342818decef404237205227a,not_as_described,Towel was not plush as expected.
+ca786222b7f7476a697256705de552ce,not_received,Unfortunately did not receive the product.
+fc83b1bf60ba3f4fc8e533ba568bf8b9,not_received,"Product never arrived, unable to review."
+0f8e2131fead738f99a2d2f1f03a7261,not_as_described,Product lacks guarantee seal and is not authentic.
+5f48529be4d74b82ee354ef14a92aa54,late_delivery,Product still in transit with poor tracking updates.
+ade7dccc8ee9d9921b3db67b3ae7d29a,damaged_or_defective,Product arrived quickly but has damaged components.
+d80190346de27cf5d861c6d6004a67ad,missing_items,"Part of the order arrived, but the bed skirt is missing."
+30af4cf750861bb36bd3d64a8adbe004,not_received,Product not received despite website showing delivered.
+63e7d80246143ac20128c947c898a3e8,service_issue,Poor customer service and no solution provided.
+aa6b0ed6f801a5b9fd639145df5037a1,not_as_described,"Poor material quality, chandelier not as expected."
+f185ea476e495b944320aa2ea96c4ae4,not_received,Product never arrived and seller gave no explanation.
+0672e32fc9e476a1f426ccf9f7830b6f,not_received,Product not delivered after more than 30 days.
+a5cfff9868bfbf6aa554f28c6b1196ff,late_delivery,Delivery took too long to arrive.
+d9814f614650700ab0227848f926513e,wrong_product,Pet box delivered in wrong color.
+446e0af1cbd73d5e619953e84d679238,wrong_product,Delivered a different product than ordered.
+4417114efd51bb3e0732dc33f35742b6,late_delivery,Product is good but delivery took twice as long.
+7bae1f3a87b2ab9b0c30f5e6fa08d9fc,not_received,Order delayed for a month with tracking failure.
+0afdaef42f4cef6492069412f42443d3,missing_items,"Received incomplete order, one item missing."
+8111e0c092a1af3beafc471428786b79,not_as_described,Low quality product delivered without proper packaging.
+07a1d72676ab129e2be3b5714ab08a3b,missing_items,Bought two items but received only one.
+18cdd39bfcfe56566996c37cf6103aef,missing_items,Lunchbox arrived but the matching bag is missing.
+629edbad1a5168371146144510f483a8,not_as_described,Product finish is poor and leaves much to be desired.
+b2c4ee3c5cdd98391fcfb0c4676e0534,wrong_product,The item sent was not what was purchased.
+6b21778eafa9658734a05f8b0fca49cc,not_received,Product was not received.
+f738552ad52974645bc7d46536b7c42d,service_issue,Unable to cancel order; customer service does not respond.
+21ba3725dd20c0f98eb646de458c7ffc,not_received,Product was not received.
+4db0484f5ee6730dd03f25db422c3345,damaged_or_defective,Product arrived defective and blew up upon plugging in.
+8fe8cfd7493774f708fd79405412ed93,not_received,Product not delivered but marked as delivered.
+64b7d7f4ac92ee152b568bd408ccc876,not_as_described,"Poor quality, uncomfortable, connection issues, and bad battery life."
+223d599945e3a610f6111484582b01c0,other,Customer will leave an opinion after receiving the product.
+a6181fd23f2f354807ddc989c21d322f,missing_items,Order arrived incomplete and terrible after-sales support.
+7030ebd12401ee1876a726c4a16d0e47,late_delivery,Delivery was slow and shipping cost was expensive.
+e2318d02f7e16ff263978c6849cbd006,not_received,"Product not received, invoice not issued, and no response."
+b85581528ab90e18f71b5f54c56d7ed1,not_received,Product not delivered yet while other items arrived.
+580527717f8bcd239848b2d541e26522,damaged_or_defective,Very poor quality product falling apart immediately.
+16a4b3ebcc79b6ce7f94f0e36496401d,not_received,Paid for the product but never received it.
+ea545b375f2048992ecdd928b028b01d,not_received,"Product delivery delayed at post office, waiting for reply."
+3b3b349f1583be5cb1bc0f0ddaea63e6,not_received,"Product not received, no response to emails, wants refund."
+32e445da9dfe8c44ec75f0f02cc1f212,late_delivery,"Product has not arrived yet, missing the delivery deadline."
+a57a2cd52adcc6244bf34fb39afe70f5,service_issue,Very bad store.
+1c0c84f0e3132c3af0a17f0aa4987879,damaged_or_defective,Very poor quality mirror with burned edges and missing adhesive.
+1c0c84f0e3132c3af0a17f0aa4987879,damaged_or_defective,Very poor quality mirror with burned edges and missing adhesive.
+487f8ff16eaf366dc7c01652202048c3,missing_items,Only one piece arrived despite invoice showing two.
+9172d5432a4f3a7f469e353059de2506,wrong_product,Received wrong size kettle and store refuses to exchange.
+d138272c90421b6c508f9d52999f05f0,wrong_product,The received product was wrong.
+fa28667d64c3526c85674beacea83950,damaged_or_defective,Product arrived early but with a broken zipper.
+9dc3f89c8f5172b157cc41cb4b2b4f6f,not_received,Have not received the product yet.
+bb494afa424c413a384b1e548c98b82c,not_received,Waiting for the order to be shipped.
+fc3e35dad52cfd73d253b71b87bf17c6,not_received,Order not received and no contact or explanation provided.
+e71bf965fc90d96205c0a4c103bc091c,wrong_product,Received a different product with wrong size and lower value.
+d1503a05329ef98a5abb0d7e8c9da8a8,service_issue,Store sold a product they did not have in stock.
+8b592f04ffb1115da4b08205a4f0f3b1,late_delivery,Long delivery time and did not arrive on schedule.
+20d47dbb730a577f0827e9a0dc798d2c,not_as_described,"Product photo does not match model sold, false advertising."
+38c87ada3b0d23f326de2a64decbfeaa,missing_items,Incomplete order received and customer service did not respond.
+f33188c23a0a923d82e2100408fb47f3,damaged_or_defective,Product arrived broken and website exchange does not work.
+33f1e19bd238b6d93aa1b4468aa681b9,not_received,Still waiting for the product to arrive.
+03b8b7bde9dbb96d3d59cfdbc613acec,damaged_or_defective,"Missing parts, defective product, and no reply from support."
+904edfa00a94ddca4e9a1afb59d464d4,not_received,"Product not received, threatening legal action."
+5f12ae31a960e1f46ec6f749df75e5a6,not_received,Product purchased months ago has not been received.
+07b94e4e0f7e0687af02e144c510517c,not_as_described,Poor quality material and holes do not align.
+11912dbae5f169782098a20fc51c0b33,wrong_product,Wrong color received and refund is extremely delayed.
+11912dbae5f169782098a20fc51c0b33,wrong_product,Wrong color received and refund is extremely delayed.
+730a2367889b4823500a49d0bdb7dd2e,late_delivery,No delivery updates provided and order is delayed.
+51a71df77bff4a4ff75ca87c7550fe1c,wrong_product,Terrible customer service and the wrong product was delivered.
+ecd30ad71b1a6be967f483f490915fb1,missing_items,Invoice shows two units but only one was delivered.
+82b5138b179fb9617ef2a306c17e2156,not_as_described,Product is low quality and completely different from photos.
+2275520e6b25ed9e6d690dbc8275fe11,wrong_product,Wrong size was sent.
+adf2a2c1dadacb2ff9fd638f50f73b46,missing_items,Ordered two items but received only one low quality item.
+53d72db9267a9aad45908c26d986a790,not_as_described,Received an unboxed product different from the original listing.
+8d59da32551bf16e44d0094ea8eac746,service_issue,"Late delivery, cancelled order, and forced store credit refund."
+5dcc936952f7e67f7faa64c8f57e97a9,not_received,Product was not delivered and company provides no response.
+f87e60d60e2e4f3e9e761a395a73fc56,missing_items,Described item is missing from the order.
+6957c0682302622ce8737c0a33151d4c,missing_items,Expected four items but only two were delivered.
+df6638eb03e24cf91ff203372108d806,not_received,Order never arrived.
+bf2ddf9a7b226a7d9cacd87ce0805499,missing_items,Ordered two lightbulbs but only received one.
+a36ae1ce75318daff3ec9d9300aa0ecf,service_issue,Delayed resend response led to order cancellation.
+143f6db7fc05f38965da560ef1c44ed3,missing_items,Ordered four items but only received one.
+ad6ca817f959ca1f6ec5b859ed7b3fa9,missing_items,Ordered a kit of two radios but received only one.
+4a1e6022bb04a5fb180f3ff6e280c304,missing_items,Ordered two pairs of pants but received only one.
+cd9d2a5320d309f870acf3d5e6cc7e39,service_issue,No customer support response regarding the delayed order.
+65edb79a59e6efe7c9a3488dabce368f,damaged_or_defective,"Items arrived dirty, in torn boxes, and missing zippers."
+7c449392c607b86cd12c7eb751d7ba71,not_received,The product has not arrived.
+f5cdf7d742ae77c8bc3c730faf420fdd,not_received,"Marked as delivered but not received, poor customer support."
+93076bde8a3c13a909369f97da6f0fcf,wrong_product,Received the wrong size and wrong color.
+3779beb6df9f934f2245267e6e3cc92b,late_delivery,Delayed delivery and unable to contact the company.
+4d6ce7fc32dd0ce3e8fd64f563c37b1e,not_as_described,Product leaks and has poor fragrance fixation.
+ab938137df4cfa0eda6967e32b4a9b1c,other,"Received ahead of schedule, no complaints."
+a4080c3f62809fb2923e5d6f8445c288,missing_items,"Received only one item, poor quality fake product."
+982645839578b50e2484535f7b56bf10,not_as_described,"Product quality is lower than expected, want a return."
+fa011e81cf71706bbed6211af5464b86,not_received,The product has not arrived yet.
+c3eb3b074d1aaba59e5771516c576189,service_issue,Customer demanding a refund.
+541609a3871335766212c852e9c8e6db,not_received,Did not receive the product.
+949cb25b2522e9e7dc4fd06c7a92445b,not_received,Have not received it yet.
+d0855184bd86befb2fd7aaa594d9aa39,not_received,Product was not delivered.
+90f4f4b58ec2f4b75ae779f21ef7b5b0,not_as_described,Slow delivery and product details do not match website.
+da20a9b72ca01eb955137baba5abe1ea,not_received,"Very slow shipping and invoice generation, item never arrived."
+687a142218c10118894bcdb14711e3f8,not_as_described,Product does not match the image shown.
+3267c7623bdf48933354cc846808c706,not_as_described,Screen protector does not match description or fit properly.
+f1d72c86d8801bdf634f944b525ee5e3,late_delivery,Delivery took too long for such a small item.
+06fa2406d29a5719b37315e21bffafeb,late_delivery,Delivery deadline greatly exceeded.
+ba997409a24a5b6a4310dc0aa6f87af5,service_issue,Poor service.
+4e59b7fcf3afce07567b17ba8cf3e548,missing_items,Received an empty cardboard box instead of the items.
+9a7b4b078dda721871f7f535857869d5,not_received,Still waiting for product delivery.
+b0914b08a6cbb14d39e90e90486a4b5c,not_received,Product was not delivered despite tracking updates.
+61c929bb0ceba018dc7a9e3a2b6de583,late_delivery,Delivery took way too long.
+3d02da61a107514df2b917d7f2e2f30f,service_issue,"Seller unresponsive, customer wants a refund."
+bc2b53da5728cdf44996ccf16bc9f785,damaged_or_defective,One of the cubes arrived dented.
+70b246f4e335731bdb18890a03682ed7,not_as_described,Product looks different from the photo.
+f244fdf14b3439052908b1ac02d2aaf2,not_received,Product not delivered and no explanation given.
+eb8450e05041f9172d14d1ae3d4c6668,damaged_or_defective,"Product has a defect, waiting for exchange instructions."
+2fb4a52d7cc609186f218c62c15ea754,missing_items,Colored cartridge missing from the order.
+227efcbeb41b52c41919d370d3626d10,not_as_described,"Poor quality, nothing like the picture."
+df99aafd45e84b6f1e1af43b31c4aad0,missing_items,"Incomplete quantity delivered, missing items requested."
+0f4a6f5adb25ce2011b98ae20a939d57,missing_items,Ordered two combos but only received one.
+41ed8254635784cbc62d612c5ededecc,service_issue,Supplier provided no solution or delivery deadline.
+e3bcf6fcda1b6e45d4a17e553bebe21f,not_received,Product not received and no response about delivery issues.
+64fbf5052ba67fac0cd625282a1e08c2,damaged_or_defective,Armband arrived defective and made of poor quality.
+21e11915fe7895e67c14168a01902c12,late_delivery,Delivery time is too long.
+f1aadf4294fbbc13dd2453241041e574,not_received,Have not received the product yet.
+2ba2732aa0559fdc738308a9f13ee83b,late_delivery,Product was not delivered by the deadline.
+222b1ef8cd0dcded5cc026b62f4a8fb5,late_delivery,Product late and no response from support.
+c85222ec2ed67542ddf2b33bd848cea6,not_received,Bought almost a month ago and still not received.
+81aae8ed71e002e1b101c896312e33a3,not_as_described,Product is too small and not as expected.
+758735feb5365daca2da9dd82453a9ad,not_received,"Product never arrived, customer threatens lawsuit."
+8a3dcc75087382342bd248c608d098fb,wrong_product,Received dark chocolate instead of regular chocolate.
+5bb860eb74b844cd5856af33029e13d8,late_delivery,Delivery delayed past the 17-day estimate.
+7d653c03c2e693ef00bcdffa6dab44d4,not_as_described,Product is crap and expensive.
+9d1951b2e22aeea4d08375975db9a7c2,late_delivery,Product was not delivered on the scheduled date.
+a8ccbd14bb411950b1ddcc0ae3481280,missing_items,"Only the customized thermal cup arrived, the decorative plaque is missing."
+11dd2574e3c196f01017e4df55614b90,not_received,"Product not yet delivered, still waiting for it."
+8f9772ae7dec3db4af0418fd7fb1be4d,late_delivery,Product delivery is late.
+2ddd4bf1a1547976fbdc2210f0830e49,not_received,I still have not received the product.
+5cbd5933dfc41663ab21360f7b436177,not_received,Order has not been delivered to this day.
+20601becaea6981113b33148358569c1,not_as_described,The product did not come full.
+b44f9682476f4353d5eefa3eb8077f3d,not_received,Did not receive the product on time and cannot track it.
+3c6984372c74a8f5547fa868267cbfe4,not_as_described,"False advertising, the knife does not float as described."
+12c50496bd199052d9d1633929d99ab4,missing_items,Product arrived on time but without a manual.
+a9f67d4d31e4a27dea57c4b8db68e1a6,not_received,I haven't received the product yet.
+6ff24a45633e0afb168c452f36a67ef4,wrong_product,Company delivered a completely different product than pictured.
+c92a5cf7bc9adb5907e0f0cc050e34c1,not_received,Received nothing and waiting for contact to clarify.
+1c6d1543dc13cb2465c63ac5de6cb4d0,not_received,Unable to track the shipment.
+cf681f3ac6da6785acb3498b03bf41d0,not_received,"Product not delivered yet, taking too long."
+4839daa67e1328de5155d092c2614d21,late_delivery,Want to know why orders do not arrive on time.
+64342d582ea8f5a6100d61ae0bd0c869,missing_items,"Bought two products, received only one, tracking says delivered."
+e4758a5d4173c04ce04772bddd572ce8,late_delivery,Product took way too long to arrive.
+1c4038ba9f65f510988942f905b8c19c,service_issue,"Store canceled item before delivery, requesting a refund."
+9c528105dfc73bee0dec5dda37d5a1d8,not_as_described,"Did not like the product, but logistics were good."
+0602ad202fd3f04fdfeea2d8f0f3ea57,not_received,Waiting for confirmation if it will be delivered.
+68144df84a53e4f96dcd21173d577b92,wrong_product,Product is incompatible with the specified notebook model.
+7924102b26310ea441554601a4b013ac,not_as_described,"Photo shows 36 pens, description says 30, misleading buyer."
+33c74359f586d4a74dc0d3cf53e866d5,late_delivery,"Terrible delivery, purchased a month ago and still not received."
+a776ae006a687c5ba2cfe69fe12cebb8,damaged_or_defective,The watch arrived with small stains near the battery.
+7b5e11cb50b3afb09adda2ec8c5d67f1,other,Complaining about postal service delivery partners.
+6656126d5cd931d877987a2216a2b679,not_received,Product was never received and lacks delivery tracking updates.
+6d37eb645f46d37141215fa503053152,not_as_described,Received same line product but weight and description differ.
+756535cde17cec0de605f613331bb90a,not_as_described,Car cover looks like a trash bag and terrible quality.
+cda5b097e1a7be19409ce76f2ef8cdf5,not_as_described,"Poor quality item does not match photos, plus late delivery."
+500eccbf8e0595982705ffc3f3e39438,not_received,Product has not been delivered and customer service ignores inquiries.
+a94124008ee71e180f467f0414347d62,late_delivery,Paid for home delivery but had to pick it up.
+8eddc1c3ac2a98a69844e8857d734614,late_delivery,Delivery delayed likely due to trucker strike.
+e478ea33c62393caf54942f470ebdc46,other,Great quality.
+c7678bab1a0764781dfc86ac563a2be5,wrong_product,Received wrong product and had to pick up at post office.
+adb3f8d34cd17a3e271150c5cd03ee82,service_issue,Sold out of stock item without prior notice.
+30706b374c811d3c10a8f60a04bf337f,wrong_product,Ordered blue but sent beige because desired colors were out.
+ed19b8468c90e6938dac4a77311b8ecb,missing_items,Ordered two products but only received one.
+8cff0965039c3325506537c6619c397e,missing_items,Received only one item out of two purchased.
+69e5909573f227a07767341e066f976c,service_issue,"Extremely slow shipping, invoicing, and refund process."
+b342972cf31feb82d518923fb5e7dd01,not_as_described,"Product of very poor quality, would return if possible."
+36775bdca0223f044d30bd111c90eadf,not_received,Waiting for the delivery to arrive.
+96df2863f53bd321444ffcdef3fdfda5,not_as_described,"Item feels fragile, lightweight, and lacks proper packaging."
+71fe980e19f71e249d44431096726b19,missing_items,Only two out of four items have arrived so far.
+5d3f295c79cc8255a38a9fd15c7ef4a3,damaged_or_defective,Product started shorting out after two days of use.
+00d39d8952f26e6bd4b68f24bfefbe6c,service_issue,Invoice sent with incorrect lower price and missing items.
+77d1ca44260a4214d0c9e72d1d785a11,service_issue,Received wrong product and customer service will not reply.
+161a1f245c7f56d6fe1503c285980b71,service_issue,Customer service does not answer requests.
+86068b0b71f7842927799528606b8492,damaged_or_defective,"Product is defective, will contact support for an exchange."
+5332b72bdb781ad2bd607c774c450563,late_delivery,Lack of punctuality in delivery.
+3756e3931a1d87086db8cf4c5b1ce60a,damaged_or_defective,Defective product and unhelpful marketplace support.
+4a746391af112fb32935992ad3d0e913,missing_items,"Received the machine quickly, but the nail clipper is missing."
+7268f4d156efdb66adf83d86fd584670,missing_items,Ordered two products but only received one.
+a6f92fc80e55c61a5c5ec4508b17edc5,missing_items,One of the two purchased perfume items was not delivered.
+cab9227e04805bce0e4401cee06b0232,not_received,Have not received the product yet.
+a1632ef0a21095df47e3ec94b161decb,not_received,Christmas gift bought in advance did not arrive.
+2a0eacb8d46cba576552cd2a09d834b8,not_as_described,"Product is compatible, not original as advertised, requesting return."
+78869498cf4fa18c659a978c8d2399cb,not_received,Did not receive the product despite company claiming delivery.
+d0cf723144715e66cea360b7f257f534,missing_items,Only received one rug although two were purchased.
+ecd47c74ec819f1501925a83c59d9eaa,missing_items,"Received only the magic cube, rugs have not arrived yet."
+a13cd550dd016412ac1318e1990882ab,damaged_or_defective,"Product arrived broken and missing parts, asking for exchange."
+cd4e51c7d8e953943f08b723196df463,wrong_product,Delivery took too long and one item was wrong.
+647180e0d3af1055d95f758f75e67593,not_received,Cannot review a product that has not been received yet.
+18b8cb823b512faee6402eefd4362e27,wrong_product,"Received on time, but the wrong product was delivered."
+f2df57ee9dcec7b9856dc25ed8882a80,not_received,Product not received even though someone is always home.
+e4aa9557c9355612df82caddb8477460,not_received,Cannot evaluate as the product has not been received.
+d769d6d2f03d36b3a7598cd23cf57ef8,late_delivery,Very delayed delivery and only partial items were delivered.
+acc5be38e23b98b546f10e84639ccdee,other,Terrible.
+b4e8ec7012eef81503df0e1e6c65f281,damaged_or_defective,Product arrived defective and does not turn on.
+966af7e35d920f216832c624eba697d0,not_as_described,Delivered item looks nothing like the photo and poor quality.
+1c22e36f2ea8496e5791b53b8a3965bb,late_delivery,Delivery took too long due to store confusion with order.
+6387c2ef4ca190ef97609cec9622c66e,late_delivery,Past the delivery deadline and still not received.
+1503ebc29924d7996f38ea1703d3ea81,missing_items,Received only one lens box of three and no support.
+a6b04aa8f3c756a9b4a31e59928b47fe,not_as_described,Purchased watch turned out to be an undisclosed replica.
+57a84a0bb3c84121414fb1815fbed687,not_received,Waiting for weeks and still nothing arrived.
+f4e46354e0f577109f610bde000e2ed2,other,Praises the store for having everything needed.
+02c72f8c48dc484ad3c572335c0fdcfc,damaged_or_defective,The watch arrived without a working battery.
+c1e955ce419fe225bb25a23e9a781e25,missing_items,Received only one memory card and wrong items.
+10002fb54ca944273e324ebebb5f0a83,not_received,Product was not received.
+25ac1a18a83479d82609fa3b51051e35,other,Waiting for delivery within the given timeframe.
+46107de7ef5bea096eeecf6454bab22d,missing_items,"Only one item arrived, waiting for the rest."
+5fbaf2d47b555b58748f5f7b9db01a7d,not_as_described,Black edge paint is peeling off the product.
+fb9845a6c87b6603990b3d1ed077b3c7,not_received,Product did not arrive due to an error.
+973b527727f24b344ba29084263fa55c,late_delivery,Delivery is delayed with fake tracking records.
+fcec38a323a1120a152e2a6939692bae,not_as_described,Product has poor finish quality.
+92fc88d99622e08c0975b8649358ff0e,not_as_described,Product is of very poor quality.
+0d15750b6094880358ceec278e20d406,late_delivery,Delivery is past the deadline and still missing.
+c6031c3e59cfb8eecb829d564f80c106,other,Product is stuck in another city for pickup.
+faf7d1f8c50686c22302a6a3974759e4,not_received,Product was likely lost in transit.
+b204e6e1e01d5ad3cbe74b2c6399b492,damaged_or_defective,Tire is out of center and unusable.
+6b82136f209ec6f8c45f319ca11b3d7e,service_issue,Received wrong product and no one replied yet.
+38ca7174c9bc8492a5e03e5a31d9b562,not_received,Products were not delivered by the store.
+1db860276337a4153f3ee1ecf2bd7d56,other,Complaining about postal service delivery partner.
+80b2610a394f3f95a702abaf5365e6e1,missing_items,Paid for three products but received only two.
+739d388965b6e2284700a73d0369497c,damaged_or_defective,"Most functions do not work, only the clock."
+96a758a8efbd43c00f778b9644360292,missing_items,Received only one bottle instead of the advertised three.
+0d322bcc61875aa8332aa2c4b85d7704,not_as_described,Product of low quality.
+0b3f4e2e9f63f05eab04d64f02a81be0,wrong_product,Received wrong product along with another customer complaint letter.
+f0602a1fc2bab219060e9bec9b861224,other,Store should notify when items are out of stock.
+478bae99f340058a2334f46027b7eb0e,damaged_or_defective,Watch arrived damaged and requested a return.
+8ca71915bddcfa5879516b3c660c999b,missing_items,Missing one device and the other was defective.
+bf68f0bf31e736b53bc366e7b7b4277f,not_received,Product not received yet and no response from support.
+daa18c83e2c0018156735751e134f5ec,wrong_product,Ordered size 6 shirt but received size 7.
+7791b069b631653faff166a056ca7ec2,missing_items,Bought two products but received only one.
+05d49508e8ef4575a2fde920baafdcf4,missing_items,Ordered two items but only received one.
+d6a14617b3f025bed0a01359a2f4a0ad,missing_items,Bought two units and received only one.
+4809b3883a9b382adeebed0d7ea53b5a,service_issue,The product was canceled.
+17a87c6d2690a9123a94531ea4f16bbc,not_received,Product has not arrived after more than 15 days.
+4509268e73002d14328d37b8f43ab3c4,missing_items,"Only the toiletry bag arrived, the necklace is missing."
+4509268e73002d14328d37b8f43ab3c4,missing_items,"Only the toiletry bag arrived, the necklace is missing."
+e3bd6c69ad1f4e5f8ccf7931743468c5,wrong_product,Received a different watch model than ordered.
+f42017bb0ac785a20d0c07fae1ad0974,missing_items,Ordered 50 plastic balls and only 42 arrived.
+2d5369cab620a25a50c6aa3393eeabda,wrong_product,"Delivered on time, but the wrong item."
+a0d00f05ef7bb48ac2447aaa7d7a5a43,not_received,The product has not arrived yet.
+c25c7fc4b8c869de1ccf33e60044bec6,not_received,I still have not received the product.
+1792b41a34c6e0619c0387e9fa8f80af,late_delivery,Order not delivered yet and delivery deadline has passed.
+65b9d7609efc229860f89e08dd349ae8,missing_items,Only 1 of 3 purchased items was delivered.
+f20c3a21e6b9ac69584f1385a6b93c11,damaged_or_defective,Product has small defects despite being expensive.
+7dd8e7b2280324790f10e99dd0c87804,service_issue,"Cancelled item, but asked about receipt; has not arrived."
+153dafddf4454c6e8fa11ab312441727,wrong_product,Received a different wallet model than ordered.
+be207ae469f39c13a2b30ad368358fc7,not_as_described,Product quality is much lower than expected.
+69074582b3f4c2075f387fa7df12614a,not_as_described,Poor material quality and bad finish with imperfections.
+0ee4eed6279555809f98df5866811ad8,missing_items,Ordered two packages and only one arrived.
+beefeeb6bbe174d9c5d6ee3daa7e036a,late_delivery,Waiting 17 days for the merchandise to arrive.
+daaaf9b939433dfba6377055b246489c,not_received,Product not received and no update from store.
+bc26bf91cb762a0bc870f0e195f42251,service_issue,"Order was cancelled, voucher blocked, refund unclear."
+13ed63af43bdec2de422fa2ddd497185,wrong_product,Extension does not fit gate and model was completely different.
+092b0bd7576700d896582cfc19a21ec3,not_received,Customer did not receive the product.
+8748bf554db3d38bc6499959921be700,not_as_described,"Poor quality towels, requesting a return."
+0fb0a78bd50c7141b5d64b645f3a1a1a,wrong_product,Rug delivered in chocolate color instead of black.
+28f52b893a7aff4a2c1557000233a2f8,late_delivery,"Waiting for the product for days, still not delivered."
+2733716358ddf04da0df237ba62445f5,other,Picked up at the post office depot.
+435f7e9c1b354ae359ca3e96b3a47fbd,missing_items,Received incomplete filter missing the collector siphon.
+95236fb21973657ce199ff98ed501d49,wrong_product,Ordered red but received pink without consent.
+d765064065d3c324c90f7e24ed6e0d12,missing_items,Ordered multiple items but only received the hammock.
+6adf77c19e7a413cfd2409f6cb52f3b4,missing_items,Order not received at home and missing parts.
+d22b4fddc51c016d60001d8d0022e235,not_received,Cannot review yet as product was not received.
+37586b3330624a9a18633d80fc32b830,not_received,Products not delivered by the post office.
+c9fe5fda6e756c2865f11f433017273c,wrong_product,Ordered one phone case model and received another.
+dbc9866f7378db8f34dea1ba258f1a1f,service_issue,Had to cancel orders and wanted better customer service.
+dc110fcada8f6c43e6cef5741eb11fb6,service_issue,Delivery issue with no response from seller or support.
+8a20acdef184eeddcdf3665368b921a8,late_delivery,Product not received past the delivery deadline.
+46ffd6fad1105a0f497956cc11d24bf4,other,Terrible.
+98e87c5ee69c0e518bdfa264e59ca220,missing_items,Missing game set to complete the order.
+22596996f7a815c6fe656e6dfed65863,missing_items,Only received one unit instead of two purchased.
+f9c985fc18af85b021ff330723505773,not_received,Where is my order?
+46bafba3877fce82d2daf3c296e8f22e,not_received,Did not receive the product or refund.
+2fa017ad6887aa80635fadc575d8f09c,not_received,First time not receiving a product.
+f4ac38a0c605e0acf87051fd53a414fc,not_received,"Goods not delivered, want to cancel and refund."
+cd5456007623da2dd224661d1e058130,not_received,Still have not received the product.
+7312244806651234199206c84f565453,not_received,"Bought long ago, where is my device?"
+ac53d1065178f2b57173c882c858e212,not_received,Product has not been delivered yet.
+5d2e4b2e1347683843d8da6af8ef4c6f,missing_items,Received only one bag instead of two and no reply.
+6b786cc159c74ea26ff9087d88dea1b0,not_received,Bought the product but have not received it yet.
+228d4930edcfd910dce8c6e307d2ca5b,wrong_product,Received a different product and cannot contact the store.
+71c1c712870bd259db8676cc5e2742f7,not_received,Store did not have the product for delivery.
+81f072455786d33de5a41ea4abda1466,missing_items,"Ordered bed and towel sets, but only received bed set."
+115f129f19b4976b3eabd65ed6901f0c,damaged_or_defective,Product arrived broken and unable to exchange on website.
+e20ae0855757cb01f251ffc1df26b3a5,other,Customer states it is their first and last purchase.
+9092e2717d30b2cc14bc81ea15e4b9eb,service_issue,Customer urgently needs to contact support.
+50a4cdf48e356497174b7e190eb82ba8,wrong_product,Ordered one product and received another.
+abea85baffd7018b22455d119288e1a2,not_received,Product did not arrive.
+a4f9f285b2ed89a616d93dea024eb31b,not_received,Deadline was not met and product did not arrive.
+459c0d0a025865576d199e10d29410d7,damaged_or_defective,Arrived on time but is defective and not working.
+d7ab800fa792657ded6d9b94786ffdb1,damaged_or_defective,Size defects with uneven sides and incorrect stitching.
+3dca11df77acc554aa2f0f98292bbe43,wrong_product,Received a different vacuum cleaner model than ordered.
+20fa4f5ea7a3fc181c46dd08a614290b,not_as_described,Counterfeit product sold as original and delivery too long.
+09072d9a4be84409dec05262ce7386aa,not_as_described,Manual is entirely in English making it unusable.
+ccb63d6e612c2ce6914bd0b1095b701c,not_as_described,Case does not fit tablet properly despite description.
+747e9824288cbea78e678059e9a6b5f8,not_as_described,Poor paint quality with wrong colors.
+e6571cc9b14378cc7a8cb904587e33cf,missing_items,Only received one multimedia center instead of two.
+dea2f4582b9db0bc31434a80e5decf4c,not_received,Products not delivered and difficult to contact seller.
+f8cb8036c5d8c77dfad81f7f86431347,missing_items,Missing one quilt and poor product quality.
+d9964e0f60c8bf699f9f1d73ebdaf97d,service_issue,Seller offers a product that is out of stock.
+fe5e4133b0db28481fa240e96f28daeb,not_as_described,Size is very different from the ad image.
+4bbd26c22370d9ceeb45fc685ee15d63,not_received,Product not received because it was returned to sender.
+8af24f8acc7e355297272485e455ec7f,late_delivery,"Took way too long, I didn't like it."
+5a5a499c84c17a4ac69fdbcb22a62a88,not_received,Product was never delivered and I am already paying for it.
+886af5818a814f54abb2d845406b0c3c,wrong_product,Received two 110v resistors instead of one 110v and one 220v.
+eed4a553a4bfe2f2c0fd80995eb6ac8f,wrong_product,Ordered a Type-C cable and received a mini USB cable.
+50159d6f192b0273ebea2d9e1382640c,wrong_product,Towels received had incorrect colors compared to the assortment ordered.
+d63ca21f7dea5e205b17303f92327b1e,other,Had to pick up heavy chairs at the post office.
+c02468a6a0192a529a45d2e50cb52f6a,missing_items,"Only the curtains were delivered, waiting for the paintings."
+7fde6a6520102a25fd5ab7728bafbc9b,not_received,"Order not fully received, some items stuck at post office."
+b3cc50376d5cb6ae0aa935a8179d96fb,not_received,Product not delivered.
+a4013d060bf08da0df541a5e45c61bf4,late_delivery,Initial delivery deadline has been exceeded.
+736270382ae8498f9230f893d0e8f4fc,late_delivery,Delivery deadline passed and nothing arrived.
+5654a822ec02f629e3f41576d0ac874d,missing_items,Only one of the kits was delivered.
+8ea780895f362ce949029f95b7181ff0,not_as_described,"Item is a shaker, not a mini cajon as described."
+b5a97efbb8ea10b7f15e94a6ec7f4ced,service_issue,Seller should not claim to have stock if they don't.
+b19b3da265d2e2d3f4f18fd77bbba111,damaged_or_defective,Product arrived with a broken lid.
+f864398a79a36a828a5decc251ca0cbb,not_as_described,"Poor quality product, requested a refund."
+f7e0c5eed646de56152c17868ffc8ab5,service_issue,Paid for shipping but had to pick it up myself.
+7e4eb93116e10cd20ba92574b742ede1,not_received,"Product has not been delivered yet, still waiting."
+6b1e30af35e98780170a8d04784ed8dc,missing_items,"Bought two pans, only one arrived."
+e55a3be1e1c813ddb7fdc1c0739a0a57,other,"Delivered on time, very well made."
+4055d9630abc0fa8048c912e07de9aac,missing_items,"Good delivery time, but missing other ordered items."
+165bef5979bc57501c6acfa72d8cece6,late_delivery,"Invoice issued on delivery deadline date, product still not here."
+463f8ec8a34b8b5e0e0f9d9a8cc34318,other,"Seems good, haven't used it yet."
+252221d5b7d674dd0a07dfc0b2eba75e,not_received,Where is my product?
+ec2d7cefd2f64b13174c7eabb9ac2a66,late_delivery,Delivery was past due date with no update from support.
+b8c405af9a78700fbcfc3dea8cb849da,wrong_product,Received a smaller capacity product than ordered.
+c8953fdac2721068fda086e9af911db0,service_issue,Order cancelled due to stock and refund pending.
+bc9b3289b5b11c1e858b143220f519cc,service_issue,"Wrong colors received, returned, and no response from support."
+fe2b23ad0ceab842bfd6243e89401290,not_received,Order has not arrived yet.
+ab7b3573f2c9401783161cc1741a320f,late_delivery,Shipping took too long and item has not arrived.
+72a3a7a726de97f8927550607e48bb52,not_received,"Product not received, threatening legal action."
+1b89f2633d7ab40957461f786d6ec7c4,wrong_product,Received wrong color and inferior quality product.
+21763cc54596086ad0b4a48abf6df36f,not_received,Order not received and no explanations provided.
+d2a09ac205127f576265837b686126c4,not_received,The product has not arrived yet.
+883551f603e4a434e733c274cdc625b6,damaged_or_defective,Sent a similar product that does not work.
+8240e1b32761dd226e5d63dbee7fa6ce,not_as_described,"Toys were cheap imports, not original as expected."
+515f9b87972d61cb787cc44fa41eeddb,not_received,Did not receive the product.
+e70de8c5f30630975b8fd4fe64263db8,missing_items,Only received one cushion instead of a pair.
+75f3ea178bde212a5cfe90e4c6196f08,damaged_or_defective,Product arrived with the box open.
+7eabad6a9f68bc736952667adfb09236,service_issue,Seller claimed product was out of stock.
+046748be03abb9d0829a5b8a9188e2cc,service_issue,Notified of out of stock after purchasing.
+11eb20303bc6c13c41eeb1496e64aa97,not_received,Product not received and seller ignored messages.
+95c5b958c36bdac83340d240e556c428,missing_items,Missing facial massager from the order.
+963c6b2026c77c91a718e8a3aa6e30c7,missing_items,Ordered three watches but only received two.
+28f5afc6eb4553ecd0d97dacb35a0f70,wrong_product,Received inferior product and no return support.
+71aa3b30e045e227e40d2178cd05d7ba,missing_items,"Received two curtains, one is missing."
+1a6763b35ea712ac4530a70a61898a6c,late_delivery,Delivery is very delayed and not received yet.
+11fd635265e09e34a165499cab31420b,not_received,Did not receive the product.
+9c2a621242dbcd5ff870059aad326a43,wrong_product,Received wrong product and support is unresponsive.
+695606d3fcf68d4735e85698b9344688,not_as_described,Received a cheap replica instead of original watch.
+a1e9b5056896b01638a5aa8e02673955,late_delivery,Delivery is delayed and has not arrived yet.
+55801bc4b43b4119173f60e2c777f116,not_as_described,Product received is different from the description.
+f5b0bef3321132757017f8b91651d6ab,not_received,Product has not been delivered after many days.
+fa58c1cc692cdd5e4d378ff443b587f4,other,Neutral or regular rating without a specific complaint.
+c287f9ddfc7416dfd6e9bdc30fc955ce,not_received,Purchased in September and still not received.
+fa9a905d9fc5dce711c00437dc218fac,late_delivery,Delivery deadline expired and waiting for product.
+4f49e2653b0ec714c8d6c7baf008dad8,damaged_or_defective,Thermostat arrived on time but does not work.
+89e75ed68b900ad9b283ec29a82db686,missing_items,Paid for two items but only one arrived.
+95565652d4dddb31ca69e9ea04297b3e,not_received,Product not received.
+bb386d014587878d25a4d151d233865e,not_as_described,Printer detected that the cartridge is not original.
+c32ee371c3d835db805856587a580b5a,not_received,Shelves were not received.
+0e249472bec47b0c4b88a8e8bfa8d241,not_received,Order has not been received yet.
+0e249472bec47b0c4b88a8e8bfa8d241,not_received,Order has not been received yet.
+8668dc5d02f1a4d15920adc2a81c3334,wrong_product,Received the wrong product and requested an exchange.
+81b3d45fd350ffd436d8efdfd8e18866,late_delivery,Delivery delayed past the estimated date.
+d4ff0377b49ce1f5606f66aac0fcf10b,service_issue,Products not delivered and unauthorized cancellation.
+7b66de927426b71a817aa36df5e8a0b3,other,Positive review about product and price.
+41cad022dd271b16e815af8ba584cb27,not_as_described,Phone case does not fit and screen protector is too small.
+cdf7e0ccf26ce958423a8163447190db,service_issue,Seller cancelled order without notice and charged credit card.
+122b32ac58c98ffe19a6de910bfe2326,damaged_or_defective,Headphones do not recharge or hold a charge.
+62c5649a423353f169127c62e0db79df,service_issue,Pending cancellation with no customer service response.
+f1113397deaa086cabe785984be993b8,service_issue,No refund or response after returning the product.
+68cb286743b81e363127f87b13ebd5c6,service_issue,Store is untrustworthy.
+300396190614d563a0e4dc97535f71ed,late_delivery,Order not shipped yet and no explanation given.
+361c6a6fe512e2997843b45e2f3426d6,not_received,Did not receive the handbag.
+3547ade529a1b5a5e093456476b22c58,damaged_or_defective,One wallet arrived defective and the other was wrong.
+c764d5f03946d998b9d1d08d60f65cc5,not_received,"Product not delivered by the deadline, no updates provided."
+424bc4170465c59191525d16e6a0b673,not_received,"Product not received yet, customer requests a refund."
+4c7caaa704e36bc80d2c4cd4713d216b,not_received,Product has still not arrived.
+182d1e01b0829336adc4d933956896b6,not_received,Have not received the product yet.
+17592266cd3216a98665ebfd6365843a,not_received,Did not receive the product.
+17592266cd3216a98665ebfd6365843a,not_received,Did not receive the product.
+e242683494b12963102e54791bf922f7,not_received,Order has not arrived yet past the deadline.
+03a047ebc544e597b4e65d8808b586dd,service_issue,Waiting for a product exchange.
+8e5623e7ff97383c53bd34cf427ffe93,not_received,Curtains not delivered; found out it was a risk area.
+1f4d8ed526e74cbad5e6eb9b808169ac,not_received,Extremely long delivery time and never delivered by terrible seller.
+4d7293ad5e15209e5caccd76f22b1422,service_issue,Needs update on product or wants a refund.
+4a8d739553fd90d040bda4572aab5bbf,missing_items,"Product is just okay, but items are missing."
+09908e667958f1bc9015ef683f6cccdc,missing_items,Chairs delivered missing the flange part for assembly.
+b10a077c65ccd8cab33e94a06beb13fe,missing_items,Chairs were missing.
+25ea0060c951491a12dc00fafe5a627c,damaged_or_defective,The product is not working.
+42ee317fa88dad6a0a963bddbd0194b6,service_issue,"Item canceled at deadline, no invoice generated."
+76bfb0a0c911ed1396bd2855ae995ddb,not_received,Still have not received the merchandise.
+03129dea7c12fa5878b2e629ccdf2ce6,missing_items,Bought 14 units and received only 9.
+8680324b5f5941b67ac875674c2c3edd,service_issue,Requested return instructions but received no email reply.
+b0460f161ad3affcb80f4e155a6514e3,not_as_described,Product material composition differs from the online description.
+728358c1ddae52a3b951c0962a74118d,not_received,"Product not received, no store response, requesting refund."
+8fc663ed572dac85edc7b4f1aa77a67a,service_issue,"Sells unavailable products, does not solve issues or reply."
+df2349ca936181c2a7a3ceabbe33b346,late_delivery,Failed to deliver within the one-month deadline.
+f67c215f6e2b0e5d7d4cfdd598e823ae,late_delivery,Delivery is extremely delayed with no response received.
+9513626487d894bfb2bad968496c416c,missing_items,"Ordered hoverboard with bag, but the bag was missing."
+1f76168d64114654d52b821d45c86804,not_as_described,Product looks nice but has poor quality and defective assembly.
+6488b98c9c31df97ab3608d6003fb392,not_received,"System says delivered, but product has not been received."
+027816b74a0cba9ce961d8be5dae3472,wrong_product,The correct product was not delivered.
+d98088708b78c7a6d3b9652c70b112bd,service_issue,"Delivery issue occurrence, customer wants position from store."
+01bf1d38e5032c73e86ec20395b14950,not_as_described,"Product is of low quality, from Paraguay."
+d61eee3cd116c727648fd23b95412003,wrong_product,Received a blue sling instead of black after long delay.
+ff57b8f9a45e44955bfc306123b28da4,not_received,Need the product to be delivered.
+0f4f901f29f85eb7eb6e03bdbddaa101,wrong_product,"Chair did not arrive, received the wrong one instead."
+b42de5b18300907a9cbaada574dcd5a0,not_received,My product never arrived.
+d2d0ff7f2173f6e1ac83de85e6e49f41,late_delivery,"Product not delivered on time, no satisfaction given."
+a6ac57c2f97ecf649539a0c83acc614e,not_received,Received nothing.
+f60ce4a420c7623ac1e2d045cd4c988d,not_received,Products were expected by November 8th and still nothing.
+6e31b62e00211b49b1d9089fa451b0bd,not_as_described,The product is terrible.
+04c17aaad5d50a6ea5e86ac461df0278,not_as_described,"Product does not work well on tiles, do not recommend."
+44f7482ffa6b98bc55f68fd6452cb308,not_as_described,"Poor quality Chinese product, was not clear when buying."
+b7927cabc4a7e8d5a4f6a33ac9fe11cc,not_received,"Offers product and does not deliver, asking about refund."
+ef3905df6593f5fa7faebc82fb85e2e6,late_delivery,Delivery is delayed.
+a3d0aa1ade63a7d134d25472cb4f659b,service_issue,"Watch paid and ordered a month ago, no reply to emails."
+f19964d8d15017f46b2324b45229b7d4,damaged_or_defective,Basket received with dented hinge and missing screw.
+ceb69b00366d93d755658f3f0931c26b,not_received,"Product not received, no answers to open protocols."
+7dd64cc31c6306e01a850757227cb7ab,service_issue,Delivery status changed to unavailable on the scheduled day.
+2dede05114bba1a4edac26c0b1427e4c,not_received,Product has not arrived yet.
+fa598a2cbeb3e9e4979052c332ef424f,missing_items,One pendant kit missing from order.
+f289c25e9f09c952fac807679dff1419,not_received,Not delivered and no refund received.
+0b616ec02228c8cc779c8ce8fad9440a,not_received,Product has not arrived yet and customer cannot contact support.
+3ed39aae04dca5211edd1cecca65b29b,damaged_or_defective,Product arrived broken and does not work.
+2d328b6fc1ffd83ef41801c681fc3447,not_received,No response or update regarding the order delivery.
+b871d7123b1308e7abacd44cd1e2304a,not_as_described,Customer did not like the product.
+0bf5c41b3587018d0367b47b6bc6d76e,missing_items,Ordered two rugs but only received one.
+8d968d9669c06182a369aaf670761799,not_received,"Product not delivered yet, difficult to make complaints."
+b25aac4426f130c0559c2380700a8ed8,not_received,Customer has not received the product yet.
+7f839ea98959a3b1f6b3b5c2c6b7fac7,late_delivery,Delivery is late past the scheduled date.
+e77d654fb4e8aca0fb07ebb57d5b58a1,missing_items,Only received one tire instead of two.
+9d106f9bb8a43555d49dd23e8387abd2,missing_items,Bought two units but received only one.
+ec43768e3d2cb4c9d3d9e6709a4f9200,missing_items,"Ordered mask and backpack, but only received the mask."
+47a4f48be34dd4a1c24b24a173ed1f6d,wrong_product,Order delivered to someone else and received wrong item.
+ac6cac9eda27ea7f850dcee5fe1bed74,not_received,Customer is still waiting to receive the product.
+4253e35c9142c7ad3c7ee3590f28f8f6,late_delivery,"Product is good, but delivery was very late."
+bbc9ad3de2911ece9a362ba234f6003b,not_received,Over a month since purchase with no return.
+f3b4a9638b0a8cd028a0da429512c48d,late_delivery,Paid high shipping cost and order is not delivered.
+57c84f84b75390161d753fe35299224c,missing_items,Order arrived late and missing two out of three units.
+15898b543726a832d4137fbef5d1d00e,service_issue,Waiting for a response from the store.
+1367724ae07df1ba0b26c07f181578e8,late_delivery,Delivery is overdue and stuck at the post office.
+7543b6d6a2e2bb641ee6064affdc0ba1,not_received,Cannot evaluate product because it has not arrived yet.
+d3d5aae3ac1a8b79c1f504e5cfc568f4,wrong_product,Received wrong product and unable to resolve return.
+b54c1776f5955ced2f54c711c665a025,service_issue,Invoice was not issued.
+0cfbae37fe8a71519696f3589a4050bb,missing_items,Received only one metal detector instead of two.
+d12221ec135c0b9da1a2a850397632cd,damaged_or_defective,Product arrived scratched and defective.
+69ff49ae349c0adf35a84cfd9f4e15c3,other,Customer has not opened the package yet.
+6d4b0bf4028a10e32c1fc2fd12f1b1a3,not_received,"Product not received yet, waiting for a delivery solution."
+a47b3b42fdf8a73281e7f029a6062bdb,damaged_or_defective,Damaged packaging and one earphone does not work.
+4f3650278a96ae7bc5ca30316a2e2fc3,late_delivery,Product was not delivered on time.
+bcca3ec70c4b98a85cd8aaac5df8d724,not_as_described,Product arrived without a sharp edge.
+5b89f8685fa4514218d6088dccbb8415,missing_items,Ordered two packages but received only one.
+8eef550b3f0b30e00d4a8abc4ea472ac,damaged_or_defective,Niche kit arrived with chipped paint from handling.
+01b1e890078ae36da559713cd7435e72,not_as_described,Product has an incorrect Roman numeral four.
+6c84bb989c958289b6301979e35c93d9,not_received,"Order was not delivered, requesting more information."
+78aa6b6534497595990de75b4faeeadb,damaged_or_defective,Cannot assemble because the screws are loose.
+19598cd09f0f4013b84e4cba52f89576,not_received,"Product not delivered yet, past the estimated date."
+7230a29ce2d4376fe9ab010db8282f8b,not_received,Have not received the product yet.
+a1a692f23e2db235790c99b28ac26fd8,missing_items,Product delivered missing accessories like earphones and supports.
+c4f32ad72e38c4c4cdf666745e460777,not_received,"Did not receive the product, requesting a refund."
+5f36be498c1db1126df5337909bcd378,not_received,Product not received and no delivery information provided.
+214f0fc23bb53be4ac063fa53f3a07bb,not_received,Have not received it yet.
+d9da94eb9866243cb58bedd655153d21,late_delivery,Major delivery delay with no explanation given.
+b1a335df57343b993b719956ce25aaa0,late_delivery,"Second product late, tracking info given too late."
+64b42367806757ba34448678dd38920c,not_received,Over 30 days and product has not arrived.
+b1369cd1e29c25a216d676ee01b5ec4f,missing_items,Bought two items but only received one.
+22da30dde9db9742eef832df2e82018c,other,No clear complaint provided.
+4719a11c739d46335774414e69587f9a,wrong_product,Received a blue item instead of green.
+79789912b048662bfc97db16131a94f3,service_issue,Unable to cancel the order or separate purchases.
+885cafe505f836bc4694b2742d21aa5a,not_received,Asking if the package will still arrive.
+491cd9ac4b45ec71d28d7d0b5bdede7a,wrong_product,Received a completely different product from what was ordered.
+0a496b93b0b74d53cfab255b07317881,not_as_described,Product has manufacturing errors with keyboard number keys.
+452f87fdbbb74a3f8b729cd0ff13e0e9,not_received,Product not received after 60 days with no explanation.
+eed6ca142f3dbc79829eb3f84e932ce8,not_received,Product purchased and not delivered by today.
+ca1b50eebdb6cde1545b08f8a22f0cce,not_as_described,Product received is not the brand advertised on site.
+8bb518b99d58c23e2fbd8f0246be8c18,not_as_described,Counterfeit product received with no seals or proper packaging.
+f04a4a665bb80d73cbf41988a16607e8,not_received,Customer has not received the product yet.
+201f0358b7be59abe89ca124c16d104b,wrong_product,Wrong product was received.
+b16247154a847628ebdb31518a9d7a39,not_received,"Product not yet received, asking when it will arrive."
+7a4a9f6edaa212e88099992f7a1608ab,not_as_described,Received a parallel cartridge instead of the original ordered.
+a9ee2d1e4f840d94f43289d693461a1f,not_received,"Terrible service, product has not been received yet."
+a7a597f744033ff359f499e6b65cd285,not_received,Product was not received.
+97caadd5e32f5f5eda5d0670b39d53dd,not_received,Paid 30 days ago and product was not delivered.
+a768a3ba8b71b68923a3c7104fe979c7,wrong_product,"Received wrong color, waiting for return and refund."
+a0bdfd3077d3914bd7339681cad3a50c,not_received,Urgent product has not arrived after more than a month.
+ebd6fe59a49aff8223ce1d5cfe6a4592,wrong_product,Wrong product delivered and customer service has not replied.
+6ebb919c9387777d2073e7c50eebd352,damaged_or_defective,Product arrived with defects.
+899639f9578be773a63934e44b3a27f5,service_issue,No communication was provided to the customer.
+ac2fa9a59de554b841672a098874ff14,wrong_product,The requested color was not sent.
+b2b6bc222acb64c3a561c96aa7838330,not_received,"Product not delivered, requesting refund and missing contact number."
+dea399e826cc0c091d9af30f4a9ec7bf,not_received,"Nothing received yet, cannot evaluate."
+d0dad1cda5714e5e94b70fb5243349a6,other,Order and delivery without any details or issues.
+9020be6d282868bdb2cb1b3f95aa42c9,not_as_described,"Poor quality material, peeling plastic coating, not worth cost."
+1aa594a514a38e08b1eb32ada5ba71be,damaged_or_defective,Defective product stopped working shortly after first use.
+fa8036621e96223d03b9fb0e1f3df59f,missing_items,Ordered two supports but received only one.
+ffa9dcc605393c4ed10ff13d843b1200,not_received,"Product not received yet, purchase has been cancelled."
+e74498365abc77dc2625a9e1dfadbfb4,not_as_described,Product does not look like the photo.
+769b1b2382301d920be23e641e13a049,missing_items,Ordered two items and received only one.
+441e079057d19aa62a9e6cfe38c2b4c1,not_received,Product not received and customer service is unresponsive.
+bd1c00587654394aa0a627c034092223,missing_items,Only the tablecloth was delivered; towels and doormat are missing.
+bf0fa246aced173e2c8255204a471e0c,wrong_product,Received the item in pink instead of blue.
+cf6506ccf9e5680269e733ff320d514d,not_received,"Product has still not arrived, causing professional financial loss."
+bbda0f82a8660bd24aeb546c0ad6517b,not_received,Asking why the order has not arrived yet.
+ddbdbd07536c26529e7bad6ed08ea29a,other,"Loved it, arrived super fast. Perfect."
+36f89fb6042fdc08a3a01658a0d51e15,missing_items,Bought two memory sticks but only received one.
+245d316770c8e8ada158c0fc56794854,not_received,Product not received and not available at the post office.
+fb6d1e2f69d79f643ac42db6d3a247a1,not_as_described,Did not like the packaging.
+f57f092b1bdc4ebe6359ac73a409feac,not_received,"Terrible delivery, have not received it to this day."
+51582549dcefa1ad0ccf5f4d3bf75215,damaged_or_defective,"Chair arrived dirty, damaged, fragile, and wanting a refund."
+13fda443af3ce6df563ffe6956042056,service_issue,Inquiring about order status after purchasing through a seller.
+e156b9d22f7a6d8dffc564febb1498df,not_received,Did not receive the product and cannot repurchase at the same price.
+f4fc36e2897a40b18fdb358d96c953f6,service_issue,Had to pick up at post office and was not refunded.
+4c51327e53cf16db09ff506da553f4cd,not_as_described,"Did not like it much, poor quality."
+f82331c770937a9b52582faa2b799762,missing_items,Accessories were missing.
+6f4801888572adf80560244081832b91,not_received,Nothing has arrived yet.
+b9677c5ecaf9a9030e9ce79b23539688,service_issue,Very bad experience regarding refunding money.
+2e1da3cdbb12ba8276c370ece3bd754b,other,"Very good, I liked it."
+e731bda8d8fa4c172e6d7deba37ab58c,wrong_product,Received the wrong brand and lower value shower.
+348f34416eac579e847a3bd3eb44f023,missing_items,"Ordered two books, only received one with an invoice for both."
+034ce0925a7fd303b622c2b0edb855f8,late_delivery,"Delivery deadline passed, product not received and no contact made."
+327b08931777223e853e3bf495590d9e,other,Believes there is a problem with the postal service.
+6ba40a2143ea669bcb401b5b4876d322,not_received,"Delivery deadline expired, product not delivered, status unknown."
+c3084e1f8472a19337c2b8e32998df6c,not_received,Product not delivered
+aaa5fba9e8840f7ea9a68f4e2c6efa0e,service_issue,Waiting for return request progress
+aaa5fba9e8840f7ea9a68f4e2c6efa0e,service_issue,Waiting for return request progress
+e6df55a4fcad12115a04d304a0a28a20,damaged_or_defective,Damaged product received
+c897e33a89aa55ac82e2296d65b651a7,late_delivery,Late delivery with no communication
+60f94367afe0dfb43a258543fa81a3f4,damaged_or_defective,Product became defective upon use
+18bef55047c82448823a68ff23798275,other,Unexpected issue with the order
+5d4beea8e2c71baee7f55c7ae3ae3313,damaged_or_defective,Chair arrived with factory defects and broken parts
+50417ae8c494d4510a2454dc1d8f35c5,missing_items,Product missing assembly manual
+caaf0fd00c0f129dd0471585f60503d6,wrong_product,"Wrong product received, waiting for exchange"
+3fcdc59670b97dcbf747e0a9d6888fd4,not_as_described,Poor quality and towel not as described
+7ccb1f433d8aa5131f3d1138a1733e42,not_received,Product not delivered yet
+8e6867391ed88ac3c579b4e73ff72ce9,wrong_product,Received blue bears instead of pink
+8e6867391ed88ac3c579b4e73ff72ce9,wrong_product,Received blue bears instead of pink
+28294855f599854f4fc2124de5af907c,not_received,Have not received the product yet
+fe5c833752953fed3209646f1f63b53c,late_delivery,Delivery difficulties reported in tracking
+fe5c833752953fed3209646f1f63b53c,late_delivery,Delivery difficulties reported in tracking
+63b200e3fd827f335c9fa50aef26bf1a,missing_items,Only two of three chairs delivered
+782c457e9ccb80bc36f2d770687e0ea0,not_received,No contact from manufacturer regarding non-delivery
+6cd550417b0d2d01329b5cc4233da170,missing_items,Received one unit instead of three
+f44b6dbf20f151171a738e166535ac7c,missing_items,Only one of two units delivered
+e0dfc656a434463ee9497b6a73438b41,wrong_product,Different product delivered instead of purchased one
+04b7694418e9891cc67289741dc0785a,not_received,Waiting for my order
+fd42d8c4319a7ba48242a3844c6f77e7,service_issue,No response for cancellation and refund request
+db3a4c330dfeff89abf78e776b66ed38,damaged_or_defective,Poorly finished wood product with detached parts
+6c0cc22b79e4e7b8aa5f22a61bdbf158,not_received,Product has not arrived yet after the delivery date.
+cfb24acad1cb914ca9e62539d9d2ddfd,not_received,Product not received and deadline has passed.
+ea8094a35dd48edc1b7d72628f864774,wrong_product,Product received in the wrong color.
+62ef7e1470149fb9a05753520caef577,service_issue,Invoice not issued in time and wants to cancel.
+7316fc4002647b36dd5612760682316c,other,Bad store.
+02649779ce4dfba8bec124e13b448f45,service_issue,Product out of stock after completing the sale.
+512f435ddebc382762fcfa7f7867d166,other,Good product.
+04d1d914493b56701919f40ebe399206,missing_items,One item was not delivered despite site showing both.
+e775c41a3df4e0792c5802b7c2b12231,late_delivery,Delivery deadline was not met.
+40abd7f9b2eab81bb6f612b6cf129a23,late_delivery,Delay in delivery.
+514a7f033c82d8c49decfd331c0509f7,not_received,Customer asking where their product is.
+87411173e0827087d68fb751b746f2b3,not_received,First time not receiving a product.
+d58e60845560c4577f6d865cf6deece4,damaged_or_defective,Cartridge arrived defective.
+3ddf8cae85b066e8dbc7f46961bfb6b4,missing_items,Received fewer dish towels than paid for.
+6882162478da55753a244854074f347b,missing_items,Only one of the items was delivered.
+63920f731a16cb9f225ff624aee9bccb,not_as_described,Charger is different from photo and is counterfeit.
+676765c48a132ba456c2b22509aaadb5,missing_items,"Ad showed 4 pieces, but only received one."
+33a6227503ecfc4e5a9a611c4d9aabf5,missing_items,Only received one of the ordered items so far.
+1a77b1f3390930779939286b5d15c0ce,service_issue,Delivery issue and seller did not reply to messages.
+cd50524d1ca194b7b90db54e58a55598,service_issue,"No response from company, forcing purchase cancellation."
+5875e483649c04bcfd1368c8aba682e7,not_as_described,Lack of product information such as measurements.
+6cc6312c741405ce7052899d16ddf6ad,missing_items,Paid for 6 chairs but only 5 delivered.
+4eb848c0624f12e5a88f77ef43a4411c,wrong_product,Delivered product was not the one ordered.
+34225aad00d699f4bddfab036e4e81b5,not_as_described,Product does not match the description and pictures.
+a555fec0a2d54ccb104762e54f058603,missing_items,"Ordered 4 items, but only received 3."
+a555fec0a2d54ccb104762e54f058603,missing_items,Ordered four items but received only three.
+75679fc9406a0bc32999807e7c526e3e,wrong_product,Received picture frames with incorrect measurements.
+fddadbf97b7b0bed29cc25cc6363fbd9,not_as_described,"Product is fragile, overpriced, and disappointing."
+fb5821a5488b27075860c77b8aed0384,wrong_product,Received a completely different product than purchased.
+b5b6d82851e4971eab101e275f28ac33,damaged_or_defective,Watch arrived defective with the back coming loose.
+3647dc72b41ce81a578fe4861d5dd737,missing_items,Only three of four items arrived without invoice.
+d7ef7a62b27922d4b3989fa54be0d117,wrong_product,Received Ginkgo Biloba instead of Fenugreek.
+f29e6d77fec6ddf0f64438efe2ceda49,not_received,Product did not arrive at my home.
+368207270aac9f3136d08f7f2d76029e,missing_items,Ordered two tires but only received one.
+386da4eff50e8bf8f70f562af7a28663,damaged_or_defective,Product delivered defective with no solution provided.
+0d38d463f582db8b6dd0dcd7f3413bd1,late_delivery,Delivery is very delayed and still waiting.
+bfa1b2d401106cff2962545c73d0c0fd,damaged_or_defective,Received product does not work at all.
+0b02c2a65dda278c123dd228d3f3cf35,service_issue,Company took 15 days to say item was out of stock.
+3c9670bfa9204bf16e5813ee66f9c5cb,late_delivery,Delivery deadline was extended and arrived unexpectedly late.
+63fc1507f5bd7b7b3e3c49bab26f26c9,not_as_described,Product image is unclear and completely black.
+f09e0dc145a58f0cb1f8da0113cf8088,service_issue,Package sent to a distant post office despite paid home delivery.
+f5aae70ed57d8f255a28fc232aacaa50,not_as_described,"Product does not match photo, poor quality."
+58615332d1fc21a40bf62878c7730490,wrong_product,Received a sample instead of the full foundation tube.
+02c2e703ac1ec44d3e84d8479670868e,not_as_described,"Poor quality watch, poorly finished and fragile."
+c5a815f89971cd69e828bc8c2d992524,late_delivery,Absurd delay in product delivery.
+bef30f6cc7c608fe09c60764ab497bc5,wrong_product,"Delivered wrong, inferior model; want to cancel."
+b1d218f3d372789a8db1ea0a425abe7e,service_issue,Wrong order received and customer service phone is busy.
+7ed4f1e14f137e8b5865a74c93cd9ee6,not_received,Product not received and no response from store.
+27b6c874b2a73a28a86101dd925aea70,damaged_or_defective,Package arrived crushed and poorly packed.
+2b2aacfb015dc3eba24fabea07e84ef5,late_delivery,Delayed delivery and unable to contact anyone.
+65e9ee99e18f7c79cf4e10f294259e38,service_issue,Unable to contact support regarding the returned product.
+27b9110a63e134128465c47d9f12c088,not_received,Customer has not received their purchase and wants a response.
+80457ae14ae95b6b2cca6ce4bffb123a,late_delivery,"Delivery took way too long, worse than international shipping."
+88dce7f8594f6d0a01adb5108c281f60,wrong_product,Received wrong voltage grinder and got no customer support.
+88dce7f8594f6d0a01adb5108c281f60,wrong_product,Received wrong voltage grinder and got no customer support.
+fd92ce526f98a9bee9fd1945e4f22bce,missing_items,"Only the base arrived, missing stroller and car seat."
+8e970dc9edca8ae010ee08eed6185831,missing_items,"Paid for two units but received one, no support response."
+74818bfe63efcf28bf371f9e26162bb5,not_received,Cannot review because the product was never received.
+80f7fd67133ad59cee29cfe4000caef6,not_received,Only an envelope arrived instead of the product.
+10b73c782535c2ca6f5df1188f3785a6,service_issue,Terrible customer service with no complaint channel available.
+1f612c8dda6e0a52a2ee8bf8de8f0458,not_as_described,Product looks completely different from expected and very poor.
+3a94769a1069d3cbb3df95d7147481c5,service_issue,"Order was shipped despite cancellation, refused delivery."
+9e8f96a873c95107f4a18a9b8de80b04,wrong_product,Advertised one product and delivered a completely different one.
+6b92469d51a79082d9c40f8f5b53e03c,service_issue,"Terrible website service, second purchase that failed."
+c599c00c144f03e3837c5595f4b1cab7,service_issue,"Item sent to pickup without notice and returned, got cancellation."
+a86084f9001e3ce4120bf52e6fc44d6f,not_as_described,Product color is completely different from the online advertisement.
+c589f090aff7a12fca5d31a5d80d749a,not_received,The product was not delivered.
+23ee6bc2492808dca0e807e131ec9aeb,late_delivery,Poor customer service and failure to deliver on time.
+c9035725ab33e5ff76de4cb2b28df64f,wrong_product,"Received the wrong item, causing hassle with the exchange."
+c033d59d7a3899d7ad004a2cd7564098,not_received,"Made two orders, neither was delivered, still paying."
+947dc14e4e3eeca771d0976e95a0eb94,late_delivery,"Delivery deadline missed, waiting over 15 days so far."
+4f2d420b33665f546c373953c8dfb5fd,not_as_described,Disliked the product due to very poor material quality.
+66258fb138e415674be685920e7b3997,other,"Cannot evaluate, unknown issue with the order."
+83a4feae179836a9552ede6eef305499,wrong_product,Mercchandise received does not match the order.
+168ee7dada8c99577ca064c0fef3be4b,service_issue,Unable to cancel the order shortly after purchase.
+85044344a28408d8fc9224b1f597c8ec,missing_items,Only the thermal bottle arrived; the towel kit is missing.
+31ea10d1351bccdee9ee720cd9ce94f3,other,Review says ok with no clear complaint.
+683a794c1a2986ae07f92f6580542ff0,not_received,Order stuck awaiting invoice and not delivered.
+c8ede1ec763e2e4e0a8d5d270761ad11,missing_items,Ordered two curtains but only one arrived.
+e7716f13c06657822fb53afb521bad2d,late_delivery,Having problems with the delivery through a partner.
+e8440b1e9150ed83415cc8805f91fa46,other,Praise for the product finish and durability.
+48321f2b40569378083d5dd4ccb18539,damaged_or_defective,"Poor quality, torn seat, and dusty."
+7e3b4393a443a81b64ff829f2636542a,not_received,Product not received yet.
+0254bd905dc677a6078990aad3331a36,missing_items,"Ordered two items but received only one, status says delivered."
+0254bd905dc677a6078990aad3331a36,missing_items,"Ordered two items but received only one, status says delivered."
+de01904cf74808ba87e1df65f7882ef0,not_as_described,Low quality for the price.
+83cd7b1a4bf8ee07f648ef71bc94ea8a,missing_items,Received only one out of three items purchased.
+149625d8068d75db67ad844c16202815,wrong_product,Received dark pink instead of light pink.
+72b1cdc1aaa09984c703d1cce2f2a8a0,not_received,"Delivery not received, asking about refund."
+8b0c21dd8a1834d8afedd20c7e1ca9c6,missing_items,Bought two kits but only one arrived.
+90448ea50e6a7e66b792bb8f5db02be5,late_delivery,Product not delivered on time and no update given.
+886e5852eba5b843037834765840dc53,damaged_or_defective,Doll button is broken and speech feature does not work.
+8ab1cbaa45ab4ca97d24f5e5884c0c39,damaged_or_defective,Product arrived with a huge crack on the lid and messy.
+e6f12046e2d8c2faca72fc593a8a9a61,not_received,Did not receive my merchandise.
+30aa72099c89d5e62c3e2fa35d0ab4b0,wrong_product,Wrong order delivered.
+b82c84c9deaafa29cafcb948adfc7708,wrong_product,Ordered Spider-Man bike but received Captain America.
+7aa2d4e5d17fea931b9e7f62ebd59ad6,late_delivery,Product not delivered within the deadline.
+0c945ea8559964747662519dbddda79b,not_received,Did not receive the product.
+b5eda55be2a355f7e63e606760e28872,damaged_or_defective,"Scratched, broken button, frayed wire and defective temperature control."
+f783a6c8d1fdd0a75c2d5501b07afc8e,service_issue,Missing parts and unable to contact the store.
+1ab809bb76bdc6381003489366f63b1f,wrong_product,Received a completely different product that is incompatible.
+445039377c9ce49bbfa8e4822c99ead7,missing_items,One pendant light is missing from the order.
+20dbc4f36f60fc511170929d26e314db,late_delivery,Delivery is late and customer service did not reply.
+9283454a9548d2bbb39aae159bcab38a,late_delivery,Excessive delay of almost thirty days for delivery.
+951e6a570b2082aaeb6c51f4f28819cb,other,Incomplete or unclear review text.
+d0a222871f5bc0369fae1154723d1cce,wrong_product,Delivered product is completely different and of another brand.
+85d756e4f54d11953b9a055b6d3a6bd5,damaged_or_defective,The product arrived broken.
+258733928e25312b3753269c3978f264,missing_items,Missing items in order and no reply from support.
+6198b2c248b829365baae348d12d4f0d,wrong_product,Received a white photo frame instead of black.
+cecc8de850678fe00c8341dcf782fcac,damaged_or_defective,Product stopped working after one week.
+ae9e341f1395ddf511fd3d830c272d4d,not_as_described,Poor quality and missing parts for assembly.
+5fc6deb67d0e36f9b808633caf9a9886,service_issue,"Negative experience, would not recommend the store."
+3eb5efdcd5130b4f56130d313b9bbe58,not_received,Tracking says delivered but product was not received.
+308f1be584d8764be2ce6dd1b4d5275d,other,Product is ugly but works as promised on time.
+49b3a0f3ee5cab9c2a57b37c2e0c67b3,wrong_product,Disorganized service and received the wrong product.
+e8d8f824f2133fd07e2a6c5e8e7a5edd,missing_items,Ordered three pendant lights but received only two.
+173a3726fb0b4e5a83412b1abc8ffa6e,missing_items,"Incomplete kit delivered, missing stroller item."
+82838fec35aacfd785d5696d4c0459fd,late_delivery,Delivery carrier problems and lack of local support.
+e6440fb40ebd6225a3dedb2e1d6e7220,not_received,Product has not been received yet.
+745666692975c47d0c6412372c19cbcb,not_received,"Excessive delivery delay, product still not received."
+252b934455d29ca8cc070504686ecc52,not_received,Product has not been received yet.
+1b9e9fd24f1b77defa3da16f03f26531,not_as_described,Towels received are of very poor quality.
+ff837671b95f5eb5f605bb60bb84adb2,not_received,Product not received and not even dispatched yet.
+e871b580cf3e54692ed08fc8f1d2bd66,late_delivery,Late delivery and tracking is not working.
+4a3f0013c2098372181134b10b412b15,late_delivery,Product arrived in good condition but very late.
+a21110b49f3ddefcd50e591273e2f537,late_delivery,Delivery is late.
+25317866bc04a5e3514e4a86adbaa9c6,late_delivery,Delivery is taking too long.
+7f57f4a23e5893facbd35de4fe065806,late_delivery,Product took almost a month to arrive.
+6a59897f51914dc07226fb474462c9a8,missing_items,Received only 3 out of 10 items purchased.
+3212f55943be9add2368001f1a71e709,damaged_or_defective,All four carpets arrived torn.
+dae5174116d950a23616a58119738eb8,not_as_described,"Product quality is very poor, watery."
+33a2798e11aa48957856efba7a68e072,missing_items,Ordered two items but only one was delivered.
+81e82856b0bca7505d0dcbaeb5ddcf98,missing_items,Only part of the ordered products was delivered.
+063206d99c13a5fb17596e17de8719ed,wrong_product,Received two smaller curtains instead of the correct size.
+bf8dad1ed02a48807cbe4027625c5bc8,service_issue,Conflicting emails received and delivery status is uncertain.
+036fa675f5ffec2179222b7c47f747b5,missing_items,Stroller is missing from the delivery.
+cd8848adbec5cf1b07a63c1d461ee8a3,not_received,Product has not been received yet.
+2c573bdf789cae8761dc8357cc6d2663,service_issue,Product not received and customer service does not reply.
+67b0ebf7b5260d71c73290af4418e545,damaged_or_defective,Product is not working and return was requested.
+e3c160b9f40b8c16e2e7d5f8ec3d375d,late_delivery,Delivery deadline passed and product not yet received.
+693d2c0172b28a418ccf4d8cd8180a37,not_received,Goods not received and no explanation given.
+fd1799ec3102ccc8a85761733fd1bfb3,not_received,Merchandise has not arrived yet.
+a2718a43961c959072d7caa5b030969a,other,Negative feedback rating with no text.
+7b395616622736266d6690d1be448b26,damaged_or_defective,Product arrived with a broken lid and leaking.
+f47d028b504f238cbfdd2bde03f7dfd3,damaged_or_defective,Product arrived cracked and customer service is unreachable.
+161f01713c98308528107791c17bed8f,other,Customer expresses frustration about buying and reviewing.
+378b4c91b5d825b2b05df4323bbd20e9,late_delivery,Delivery deadlines not followed and tracking information lacking.
+ce6f0f87db1a3c082e32bda0286bf5aa,not_as_described,Product quality is very poor.
+cf81de2d1408912d9b412cc75501998c,wrong_product,Received the wrong color for the phone case.
+3becbcf552ae5d0522f407750cdeae0b,wrong_product,Mosquito net arrived damaged and in the wrong size.
+977fc521a36f6269941a335820431f67,damaged_or_defective,"Product is poorly made, dangerous to use, and has bad joints."
+6860cfc61023d8d05436c1af4b657879,service_issue,Poor customer service with no communication from the company.
+f5c7bb41a0546fa40b1b451b8b49624d,not_received,Order has not arrived and tracking is stuck.
+ff0693cd9ed942fed4dc10a397be570d,missing_items,"Did not receive the petals, only received the wall sticker."
+3abaf6217e7c80e962446cc98ab6b74a,service_issue,Customer wants to return the product and requested a refund.
+95e7f613e3dfe80a79306a8c80084739,late_delivery,Delivery took way too long.
+5065761b18c7c5b73ec934b68cdd9efe,damaged_or_defective,Rackets arrived with the rubber peeling off the wood.
+b488ab93ddee7e8d1ab1999bc01b2f61,wrong_product,"Product not available in the shown color, and not yet delivered."
+1a565226a99f5814c469787e5297a321,late_delivery,Package is late and tracking information is unavailable.
+f8d94c466b88fedfddc6517a4d8650b6,not_as_described,Microphone does not perform as expected.
+ea127854477fd38c5b17ebd4251d5c71,not_as_described,"Product has poor quality, is unstable, and feels unsafe."
+9a398a569312f6e58b054b0136c91260,service_issue,Customer wants to return the product.
+5e6181cf56646f7df53b4c25555c2eb2,not_received,"Item was posted but never arrived, and replacement was not sent."
+c7e644aa88ad36fc72563f34f2139385,service_issue,Card has problems and does not show up in orders.
+7d41f8269eb532a7f86290e33669b667,missing_items,Piece is missing from the order.
+ac348e3b4981c58e13e69ff917a5ca16,late_delivery,Order is past the delivery deadline and has not arrived.
+dd5d5b718dc3d8aae7ab848e2d52379f,late_delivery,Carrier is incompetent and has not delivered the product yet.
+20f2f0c5a046fff30a97c4f35fb60fa0,not_received,Product was not received past the expected delivery date.
+4f065935e9c6ee0e47a0b3a6796267d7,damaged_or_defective,Product arrived bent in half and PVC material is deformed.
+c3542714507b3198ccc76a6627523dff,damaged_or_defective,Product arrived with chipped side paint due to factory defect.
+58c3798ac38a6a99cd42df4a7f1551bf,wrong_product,Received Love Spell instead of the ordered Pure Seduction.
+b5cc5f602b5b3ded75463b43ffcfac54,missing_items,"Watch arrived without its box, left unprotected in the mailbox."
+6530028e554a695f3c74d214229a549c,damaged_or_defective,"Chair arrived damaged with wrong parts, bad welds, and no manual."
+074c39cb5e90578eaeb560e6f632ae1e,not_as_described,Product has terrible quality and poor finish.
+c3c23649b369713e7df8f1f5c8895146,not_received,"Product not received yet, but review deadline has already arrived."
+d79eb87498a1144743293504a9977ac7,missing_items,"Only received the double blanket, the single one is missing."
+e7f5a48e19c9c48e66ff0a23d333b96b,wrong_product,Wrong color received and it was too small.
+96b0620a8e09ce02f2b1d52b15af1442,service_issue,Product arrived without the invoice.
+84c4bb013d32789b5d77bd9473559285,missing_items,"Only received one slipper, waiting for the other one."
+7ee219d53d560f6b4e29f7d6c6e11ee0,other,Customer is asking a question about the watch.
+713ddaca33912145bba4761947770a7c,damaged_or_defective,Defective product and unable to contact support for exchange.
+91fc37606f7495568cce729dcb8caa44,missing_items,"Only one cartridge delivered, missing the other one."
+7bf69dc497497622fcb4c2164ce30bd6,missing_items,"Only one towel set received, the rest is missing."
+71fbc1feab3216ba3f837a9dbc36d3db,service_issue,Poor quality and store does not reply for return.
+0ba0eb2b255cfe3925088677a49add35,late_delivery,Paid high shipping and wants the product delivered now.
+e848b70d2cecf8bcdd040aded739f250,not_as_described,"Perfume lacks scent and fixation, cap arrived loose."
+39f49ddbbfa1f3b390eb9276f9b4cd09,missing_items,Bought two watches but only received one.
+197b3a4e0835ef2c24b3186f5197bea6,service_issue,Bad store with no customer support reply.
+a9a569ae5ab1238db904c9d24a35f4a8,late_delivery,Store missed the delivery deadline and still waiting.
+b6130b4cd2c21e5029aaaaea26180cbf,damaged_or_defective,Discs do not play and return website keeps crashing.
+26f0944ffd64e91fbbee4c70e35fd9d5,not_received,The order was not sent.
+b8ee78b3ced2f119b89b611a0efdba7b,not_received,"Marked as delivered but not received, store not answering."
+a68df871b3ca65507355d602e0b5ddd9,wrong_product,Ordered one thing and received another.
+1f9e281646436215f40f536283dd029a,late_delivery,Product did not arrive on time and no explanation given.
+e4c52fbb954d31e969f66c365227e0b4,late_delivery,Delivery issue due to restricted area and post office.
+6d27bb9cc292221e17c055cb27db588c,damaged_or_defective,Product does not work.
+8328543c957b15f94e81fdd22e58b70e,not_received,Product not received.
+45bb429b7595646ed5139784dafa7fc2,not_received,"Product has not arrived yet, waiting for response."
+403920bff16a185c2c754d6e8f31bb2e,damaged_or_defective,"Fragile material with a small hole, wants to return."
+8692515cb18ecfbfc9a57777ddcef331,late_delivery,The product delivery is delayed.
+65082ae4066f3c86efb919b4969c7dad,not_as_described,Towels are too thin and do not dry well.
+43e964b1086d9857a9628a12068e3c85,missing_items,Ordered two items but only received one cheaper item.
+eacf7d1c77655bf3f8aa87e53e033078,wrong_product,Received wrong color and incompatible plug standard.
+5922d73c4cc61e2d5357a8a0332986c5,wrong_product,Received a poker set instead of the ordered painting.
+af73e2ba5098ca6c02e8079aa82bfa78,wrong_product,Ordered 100% cotton bedspread but received 100% polyester.
+af73e2ba5098ca6c02e8079aa82bfa78,wrong_product,Ordered 100% cotton bedspread but received 100% polyester.
+25aa9015efadcd1123a8239124864e7c,not_received,Product was not received.
+a742c5e347fa6cae3fad4adfa404af14,not_as_described,Product has a fixed cord instead of automatic rewinder.
+8414819daa8e12c0dd50b6878f0c9456,not_received,Order never arrived despite being billed and paid.
+6c035933a41f17dca6d63bd5ff03291f,not_received,Order never arrived and customer support provided no update.
+b54d93335f6d35fd40f41494ca9bf0fa,not_as_described,Received a counterfeit product instead of original Apple item.
+a2d62a57e2b5e70a60997378ae059c07,damaged_or_defective,Thinning scissors arrived defective and need replacement.
+a2d62a57e2b5e70a60997378ae059c07,damaged_or_defective,Thinning scissors arrived defective and need replacement.
+cdcece0cb8ec834e67d217c25ffe5b1f,late_delivery,Delivery is late with no tracking status available.
+8cec9a9b9e2671c1932bc236e43345f6,service_issue,No response on how to return a cancelled delivered product.
+9d8c414738305af1419d9ab505caceef,not_as_described,Curtain quality and colors are very poor compared to pictures.
+7cf61e71deaebff9bc8cb56aa8748364,late_delivery,Product arrived much later than expected.
+d29970315492268bd2900ac5b6ce393b,service_issue,"Order delayed then cancelled by seller, refund is pending."
+1d302aa45a8b088bb8b5615b70719bf8,not_received,Order past delivery date and still not received.
+5cdc35ff756e338d971c9b9862d574d3,wrong_product,Received wrong medicine and seller is unreachable.
+a08b21505e345a62737b9a01aa9c7019,missing_items,One ring is missing from the order.
+ca79d98533c33a3d9bfb194e87fd0100,damaged_or_defective,Refused delivery because product arrived broken.
+f1ebd1ddf16d3f7c1bf931e4741849cc,damaged_or_defective,Product does not work and requested a return.
+78ef188726f0bf273844e117b63e1d80,other,Company shows no commitment to the customer.
+9ad877baa64571c127eb02fa55dffffe,service_issue,Terrible customer service for returns and exchanges.
+9eb2e56b505c2cec094833032f94d3e1,damaged_or_defective,Product arrived broken and does not work again.
+451d7fae7f2242a445685d2f89df7ed3,wrong_product,"Received a different, cheaper model than ordered."
+bacf1c70ccb3d403fe6759179502fb69,damaged_or_defective,Poor packaging caused damage to the product.
+4f796e29d260d905901a2545b24e849c,wrong_product,Received scissors from a different brand than ordered.
+ef2ad8304ff791bc56a7586cd228b97d,not_received,"Product never arrived, likely due to postal strike."
+223aae73375d548116aaacb25719c24b,missing_items,Only half of the items were delivered.
+6902c7530ba05c8f2927697108f42732,late_delivery,Still waiting for delivery with no contact from support.
+6902c7530ba05c8f2927697108f42732,late_delivery,Still waiting for delivery with no contact from support.
+931ca2b73c9eda0996ee23bfb16a106e,service_issue,Sold out of stock item and refused refund.
+57f7c9b02921e73153bf2fa0173a0099,late_delivery,Delivery is delayed and not yet received.
+ee9b99e11ec627e17202dd2d98ce28f7,not_received,The product has not arrived yet.
+4c1563dc28a5340594c4a9055e53fe4f,damaged_or_defective,Bad packaging caused the container to burst open.
+942ce178b66e9c6bef6771051cea5678,not_received,Stroller has not been received yet.
+0df0db0cddd69ecc5810ba0620d837cf,service_issue,"Product not delivered, site unstable, cannot cancel."
+870689a77782d717b33575a43127cef3,other,Terrible experience.
+6b34c927f43523c2a870f502beabf90b,service_issue,"No reply to emails, product not received, want refund."
+a8221e7e9a7fe49195b4dd46044bcff1,service_issue,Delivered despite a requested cancellation before invoice.
+1f47adc2fd3f0ad69d20f73858eb6405,not_received,The product did not arrive.
+b5a3419cc784fa4fcfa65d7cc44145ac,late_delivery,Product past the delivery deadline and not received.
+d41ff464a0cf3ba10b89f133084676eb,missing_items,Ordered two transformers but only one arrived.
+72b96a42174014fb2b2db17e389a99cd,missing_items,One item from the order is missing.
+aa378f267344354b25d24f709dc712b0,other,Liked and recommended.
+1309e136a41c9f8d07407d21c32c42f7,missing_items,Received one lamp instead of two ordered.
+3da4008101767323a4ed75e1ce68d51e,not_as_described,Received plastic product instead of stainless steel.
+fdd2a2aa5328047534cae53d5175b606,missing_items,Received stopwatch but missing the gymnastic ring.
+1dc746e02441451c76b88a5338019e0c,not_received,Product never arrived and seller gave no satisfaction.
+6553387898aa41aaf1fb71231e116ba2,other,No clear complaint provided.
+13cb7132726e2f10d735be108efb4cae,not_received,"Product not delivered, questioning refund and billing."
+2156da38d627f305a32dc653a1620f20,missing_items,Only one of two chairs arrived and it is torn.
+ac4818ce2d34a34ff6c71d40d2cc9400,wrong_product,Wrong beer tower model was sent.
+e3b059877e3130f32aeb7de294aef7cd,wrong_product,Received the wrong product.
+ee40ec76a6566abad15cb95596544d9e,not_received,"Order not delivered, no notification or refund."
+ee40ec76a6566abad15cb95596544d9e,not_received,"Order not delivered, no notification or refund."
+7c1bf23cbb9bcc5b6ed29c623c0965bc,not_as_described,Delivered product is completely different from the website description.
+4231bfba740dd6e9cb0d62b40d391a8e,other,Customer did not like the product.
+f29a7c81c82ce0ec195adbb72030bba8,late_delivery,Delivery time is too long and missed the deadline.
+141f509f693b7146f71e5f5544d7deda,not_as_described,Watches are counterfeit and customer service ignores emails.
+5247997bc84587c8125a38b3c9562a30,not_received,Did not receive the product.
+cd224fcd17a7fe4415fe070b3e8f8f85,not_received,Product not received despite website status showing delivered.
+6f1a19bf03b03565115f376a64dd4ae4,wrong_product,Received a spare tire cover instead of car mats.
+307fb88d1b18c179c299fe1fd2311491,not_as_described,Product is 100 percent fake and of poor quality.
+13248e0a6ed19401edf67300f7000078,missing_items,"Fast delivery, but extended warranty and data were missing."
+3f18507c2637629a02783ba7d609ae89,not_received,"Product not received, requesting urgent information."
+68da8c0b251599be554dea4e46b98197,wrong_product,Received a completely different chandelier than requested.
+3048ab17e39285ed6f995b5dcd0e74db,missing_items,"Received only 4 of 6 cartridges late, no support."
+e9582fbb8e37ed54b5e546bc797629fc,wrong_product,"Wrong color, damaged and used-looking product received."
+60a9e896bec8cc3ada143f2954262a25,wrong_product,Received black toner instead of yellow.
+c73ad6e9ad5b02b6582614af3acfb60f,service_issue,Customer is requesting a refund.
+9fdf51ed03ffa1995fd22d514e8bda64,not_received,Did not receive the product.
+755064345b43800f2321cb1b7fc4c021,not_received,Product never arrived and no update provided.
+da4b154f311bec3afac98bbe688be114,damaged_or_defective,Product does not meet expectations and does not work.
+5dbcac7e25e538545a3d4a154afdf764,wrong_product,Received black and beige chandeliers instead of black and gold.
+fc9c4e60c17f341a9e5af9cc14ddaed5,not_received,"Product not delivered yet, postal service confirms no arrival."
+915d2be677f29ca902e232444a071a96,missing_items,"Received only one tablet instead of two, store unresponsive."
+1e6d4c8f20a4ff9e58a72cde81eed6ed,late_delivery,"Extremely delayed delivery, asking for help to resolve."
+c20586a9d649f04e6d938a0021fe583d,other,No comments provided.
+365a560d8207b3bfa990bae1c7043348,missing_items,Missing the network cable tester from the order.
+7e211924b558886ca5625fa3f1e41536,not_received,Package is still stuck at the post office.
+9d88de3dfdee595681d37a3aca23b0b9,missing_items,One watch is missing.
+fd03011a0b0f790c8530518c079cd1f0,wrong_product,Received the wrong product.
+b73e8f69439e629c14a33368e5c917fe,wrong_product,Received a different product than ordered on the website.
+52c21a5f6d96179722a49b008cd05946,other,Very bad.
+c7e792059a7414b7c006de1c2da5399b,not_as_described,"Product looks different from photo, poor quality packaging."
+92a38f57ab94ec95ac80bc79b6fe97a6,service_issue,Wrong color received and customer service is not responding.
+f9c222274a6027351b47f6f51057b890,damaged_or_defective,Product arrived damaged and customer service is unresponsive.
+8ff6181cba380f5e072a56e9b2b7d850,service_issue,No customer support or ombudsman to report non-delivery.
+2abb25fde5aafe9bc85d031dffb2f4ac,damaged_or_defective,Product severely dented and damaged before shipping.
+29efcdf73b2b69cba131a8479bbe171c,not_received,Paid for shipping but the product was not delivered.
+40ff631b27322f0d881a87477be378ac,other,"Positive feedback, good material."
+017c2b5a9152db1baac14d2c33b934e8,late_delivery,Delivery was late without any explanation.
+4ba5b0ecd10c4a46a58493b5ab2547f6,not_received,Store takes money but does not deliver the goods.
+4ba5b0ecd10c4a46a58493b5ab2547f6,not_received,Store takes money but does not deliver the goods.
+3b6534bb01f491fa9e7bd3aca76ec8ee,other,Product arrived opened though it works properly.
+3f54d87c14480fc8dad12acea8dce31d,not_received,"Waiting for a response, merchandise not delivered."
+a7025424e2bef9bc16b191e57be2aea3,wrong_product,Received a 60-capsule bottle instead of 120.
+6b47a3257da75745f1a3e5c468e573f8,late_delivery,Product delayed and tracking is not working.
+6f112dbce323fb891889b5ed1d1df783,not_as_described,Delivery was slow and product quality is poor and weak.
+030883ae6b53796dcd2a4c323da8ae1d,missing_items,My order arrived missing a product.
+d8caf32d508cf4c570b223e38eb23b0a,not_as_described,"Product is a fake replica, not the original brand."
+5f3500798d575c8915789a3592d7acf1,not_as_described,"The product is not good at all, very unsatisfied."
+e8b0e8aa4aa6bc43fc936579da18787c,missing_items,"Ordered two identical curtains, received one wrong and one missing."
+e8b0e8aa4aa6bc43fc936579da18787c,missing_items,"Ordered two identical curtains, received one wrong and one missing."
+d46e3bfa6f26307347c4bc1347761529,not_received,I did not receive the product.
+4de5a792f54b3dedef52ee850e2ff9c4,late_delivery,Partners do not meet delivery deadlines and lack customer support.
+a099d25e117c98a5d7ae5b70119b7f32,other,"Delivered on time, but delivery could be faster."
+825bff3c8adb131544ee928f62b94ca3,not_received,Product did not arrive and no updates were provided.
+b9eab909ea5dd345f9b498136dd232ea,damaged_or_defective,"Received damaged product, trying to return but nobody helps."
+0c0e3a42de61c6cabc62e0b0c061fea2,not_as_described,Picture showed original product but received inferior quality.
+0fc42b14539f4177f534382d69d82d3c,late_delivery,Delay in delivery.
+817db8a8e313c5033168187285c40f44,service_issue,Store sold a product they claimed they did not have.
+497438152868f8bbe2cbfc72eede83a1,service_issue,I want a refund.
+cb6b5f55da128bdec95389796e7d6cc5,not_as_described,"Advertised as original HP cartridge, but received a fake one."
+cbdb4a9bf37ab2e94d48b3f427970c3e,not_received,Have not received anything until now.
+c94a802ee78567467d762d68991eb202,not_received,Order was billed but I did not receive it.
+09405b70c02b15c1260a000fe1df5fe9,not_received,I still haven't received the product.
+e8d169289c6437a99a82f36d58b0884f,missing_items,I received only half of my purchase.
+c163c72f6684064dd9c10f0e26d63282,damaged_or_defective,"Product arrived early but defective, already posted for return."
+efb0886cab0e624dbafaebbdc9b58a65,not_received,Product paid in full and was not delivered.
+d506879ecd2a5fc78a3bdf42932191d5,missing_items,I received only 1 unit.
+4d3bca65847a5825f40c22605d340eb7,wrong_product,"Ordered white with red roses, received beige, different from photo."
+1057b5e89116992789c31ad775bc2063,other,"Within the given deadline, waiting for delivery."
+c2ed33bcbe7d48bdb67bc5a31bdb442e,not_received,Not received yet and taking too long.
+707499a6bf06efa5f1b76cebd54936aa,not_as_described,Aerator is not articulated and does not fit.
+414bd5bdc0867b4b4230c048d11d3328,late_delivery,Stuck at the post office since January 8th.
+e781a0e40c96ff7df9ae343a8d38641d,missing_items,Ordered two filters but package arrived with only one.
+5aff478bcf049564022294737e8890c0,not_as_described,Generic product received.
+989d6baa4f2f2dc2c03dda1daef5a6e1,wrong_product,Partial order delivered with wrong items.
+cd206b8a1fb1b17c4d91b163ad11259c,late_delivery,Delivery deadline has passed and no product.
+e63cd665153e48e2bf4e0536003bfdef,wrong_product,Product different from description and wrong size sent.
+bf9cef1e8996ecf8a981caef0e312b23,wrong_product,Ordered couple size and received queen size.
+df499c7f2298ec2475ec58c019b6b950,not_received,"Product has not arrived yet, very dissatisfied."
+598e47192d56e3c563011edfc2fad6b8,not_received,Did not receive the product.
+abdb5f5966cac2ff528f6b5c75b6afd6,service_issue,"Scam experience, will report to consumer protection."
+6532f3ce8359fe5f1f69a476974556c1,missing_items,Two pendant lights are still missing.
+6ec426df90098ed69f5eaf251cc47432,damaged_or_defective,Product arrived with defects.
+254757105deb49eaddc3f03249b6a89d,missing_items,Ordered 3 units but only 2 were delivered.
+01aeec294fb418aa779497b302ea10e9,not_as_described,"Poor finish, exposed staples and screws, no instructions."
+1b30acf4a3bc38694ede93b1c8a24221,late_delivery,Waiting for delivery for 40 days without receiving it.
+6b1b4ee77c1d54aefd56555bec98aa0b,damaged_or_defective,"Terrible product, scissors arrived warped."
+6ef12ee4985ba9f74fda873b98f5adc6,other,"Great recommendation, arrived before the deadline."
+4f058f79427c719b0b603b7cad80c48d,not_as_described,Cheap item received without quality seal or original box.
+3619dffbd490da227cd530c7c7f90d2b,not_received,Not received yet but already charged on credit card.
+62a6fe4b0f0a1d6ccbf96afea383703e,late_delivery,"Delivery deadline expired two months ago, still not arrived."
+3c1a06e4289787526a37bf3144821415,damaged_or_defective,Wrong watch style and arrived with super damaged packaging.
+ffbdbca364b05f38fd4b457358f845ff,not_received,Product has not been delivered yet.
+9eb4d4e722bdc4f8456f22284a488d1f,damaged_or_defective,Products sent with an expiration date that is too close.
+b8b71b26501c33521ea53f57050dee14,late_delivery,Christmas gift arrived late after the holidays.
+c25e8d3d7db9b8d562c7f8b9a1db61a7,not_received,Product marked as delivered but not received yet.
+b7c1d885fa0c082684aac845250b6635,not_received,Product not received and tracking code never updated.
+ad0f2d32ddc630252875bfa2d800942b,not_as_described,Rug quality was lower than expected for the price.
+02d90afea6e1d460602ff71b3d601659,late_delivery,Product not yet received past the estimated deadline.
+6dcf665855761aabe8853ff99498a892,service_issue,Poor customer service and problem remains unresolved.
+fb37a1f6f9d72bbd4706ad9332813af7,not_received,Order has not yet arrived at the post office.
+4589b661245306b0f4ce2ee972bbf1ab,missing_items,Delivery issues and some products were missing.
+5a833db21fb1476fa966506d5b304181,not_received,"Late delivery, product not received, and no store support."
+534e500c912db8956498899d32729533,not_received,Product not received and store has not contacted buyer.
+b9891d1733edec452e8d78e3f7001632,not_received,Product has not been delivered yet.
+f2e1f75e072626b94b70907c03c216ee,not_as_described,"Extremely poor product quality, do not recommend."
+4db282664837c4d23f58699d952d7823,wrong_product,Received the wrong product with no solution from store.
+96b82d371797d41265bd32ea9dc50880,missing_items,Thermos flask was not delivered and missing from invoice.
+c270f13515c6ac91b36142c139960356,not_received,One item from the order has still not arrived.
+23d88edeb65c02b0a08c73d1a1a2b8d3,other,Did not like the product.
+99edbe9a64f23d27c9d104f39676b36b,damaged_or_defective,Product arrived completely broken and exchange is pending.
+b2eb6e036ff001f946cb7229b624ded6,not_received,"Order was not delivered, cancelling and requesting refund."
+2da18c2de7e273cb984781f01ff9c539,not_as_described,"Product is different from advertisement, made of plastic."
+ae247e0d17a03dfd7d030e5488b64ddd,not_as_described,Packaging is very different from what was advertised.
+2835986fb61a9e646a7d2c79155ebdfa,other,"Good price, delivered on time."
+7bff121efdd65eafdd0c0f2871a2baa0,late_delivery,Delivery is taking way too long.
+4415559799a83656ace5fbbcb1bd08f3,late_delivery,Delivery took an unacceptably long time.
+598948161581421e4a4dc450d9d6de01,missing_items,This was the only ordered product not delivered.
+018e39b7dbe872fd3b7b9ea07fe6a9bd,not_received,Product was returned to sender after a single delivery attempt.
+dab10d7c18a8cfd71a4d5cef08ddd05d,not_received,"Product not received yet, stuck in transit."
+d5d6a48c467aca0d52dbdebc73f4911f,missing_items,Ordered six cushions but received only five without invoice.
+162dabc4bb037d92a1497b3c2358038d,not_as_described,Product has low quality and poor resistance.
+1d04002b2de634976fc0d2739979f17b,not_received,"Product not received, customer is waiting."
+562cc5a3af9357fd7f6edb0e0b48b4d2,not_as_described,"Painting has poor print quality, blurry image, and terrible material."
+6137736e63c63b146f3012dd3419e657,wrong_product,Received a product different from the advertisement.
+216c748e504c4bc25804d97340c9e27c,not_as_described,Product is way too small compared to the picture.
+607957a0a16be63148e7e51fc2b7c1a5,late_delivery,Had to pick up at the post office instead of home delivery.
+2d4303fd561eb4ab51c87faa6598dc10,not_received,"Product not received, no reply, planning to cancel order."
+8876c26e2b5db478d4a2242ed01482b7,missing_items,Only the invoice was sent without the actual merchandise.
+aabca8f2a1517ea2de2a1babbd924aea,not_received,"Purchased long ago and still not received, very slow."
+cb30c1d49c50132378faa2a855dbbb6d,service_issue,No status updates and poor communication from the company.
+b3867d1e906f220e886f3c8c9ced8d30,wrong_product,Company should send what is advertised.
+d5308f48b32d24592840810ab7ebe830,not_received,Still have not received what was purchased.
+b654f0de38f0558f566ce465688afbc8,other,"Horrible product, wants to exchange."
+b6bddc2e0825752505b2d905552ac41d,wrong_product,Did not receive the product as advertised.
+f6966d98371f08d6c6cfdf44cc554264,late_delivery,"Product not received by promised date, and no new deadline given."
+bde7ccced6733d653c292c217144c498,not_received,"Tracking shows delivered, but the product never arrived home."
+334ef57aef68266ecf98a925b072d0a2,late_delivery,Delivery delayed multiple times and still not received.
+354da7dbbb34736a7dd557a1776938c1,other,No complaint provided.
+acad5109a1947913a28927ba836cae3a,missing_items,Received only one unit instead of six.
+a6ae1375e10c5bd2f0984336dbfaf998,damaged_or_defective,The product has defects and problems.
+d6731a57e34fb13976b8c84fdae2c4e7,late_delivery,Had to pick up at post office despite paying for home delivery.
+553f005f4d7bb361c3c343d706657878,not_as_described,Product is not as good as expected.
+c92bc08c3d7ad52714bd1155c62d2ddb,not_received,The deadline passed and I did not receive the product.
+e2e729eb640d33f5be9ff317a3a3007d,not_as_described,"Poor quality, very different from the advertisement, and difficult to return."
+909bc973705370018ca28b5c3323cb1b,not_received,Did not receive the product and am paying for it.
+957d130476b6ade12d4d1a2a0aa37023,missing_items,Bought 2 pillows and received only 1.
+c92b0f021ec1e5bb5d894195ab8ed1ce,not_received,Transport box was not delivered but marked as delivered.
+6217fb5bbfd21073a74bce0d81e7e47b,missing_items,"Bought 2 units, only one arrived, seller ignored 4 emails."
+67d4885715f633777265347d720ac53f,not_received,"Product never arrived, very disappointed with the delivery delay."
+f6de0cc6fe79a9a4e9401ed097b96135,not_received,"Still waiting for my sofa cover, haven't received it yet."
+d52fef187cce8d55918722e4f605bb85,missing_items,Bought 2 Yo-kai watches for Christmas and only 1 arrived.
+ac47ca7efd8af43516a05cf45e1f8503,not_as_described,"The cover has poor finishing, looks unfinished, lacks quality."
+ec2b59dc81ca520bbec62f9650807764,not_received,Conflicting tracking information stated the product had not arrived.
+d571ab32d973c7e1afe387fbed465df2,not_as_described,"Product is good, but photo is different; white zipper looks terrible."
+2275289f8c8b766d77b1d501f40a93cb,missing_items,One item is missing.
+90fdf0d26600c67b9b2755e273b03874,not_received,Still haven't received the Christmas gift for my daughter.
+dda38806e96109cfce587a1b71a4d76d,not_received,Have not received it to this day.
+5caccf1f37c49ef076ea0e418cecb2b4,not_received,Product was not delivered and no explanation was given.
+1454b44d5200c8569950f6d6f6cda652,not_received,Have not received the product yet.
+1fb3c49a0ad6fb595c87c0d376fbcf21,missing_items,Only the lunchbox arrived. The backpack is missing.
+8abb05c6542a11ece1be62184efb3303,other,"Used to like this site, now I do not recommend it."
+9679909703b398a06a973382962cfcfb,missing_items,"Invoice shows two backpacks, but only one arrived."
+3a76b78fb885a107f69ea1e913e82791,service_issue,Was not notified I had to pick up at another municipality.
+7f7e3d48df444435f00284699ba6a4ac,missing_items,Bought 4 weight plates and only 1 arrived.
+c5fdfc93818c85901d014c03dbcc058e,service_issue,"Cancelled the product beforehand, but they shipped it much later."
+9f8fd076fe0c2d29fb0136e5f288275b,missing_items,Partial delivery: received curtain but remote control is missing.
+6f2319ffdc28de7c37dacdeb65cf7c77,not_as_described,Received a replica watch completely different from the image.
+c2ebd8b250a674b84a0024b057761c73,wrong_product,Received wrong ink cartridges instead of the ordered ones.
+12b603d498868605d23129b81416a455,not_received,Product has not been delivered yet.
+3d68425b05abfcb80277f9615fda60c2,not_received,Cannot evaluate product because it has not arrived yet.
+9dd82c651799bbaeabfd11deed989cd4,wrong_product,Sent wrong product and failed to contact back to solve.
+441ef33b59f7b35f2b3aa7f654440315,wrong_product,Received incorrect size product.
+27e23e9a4217bbbf2e98610d19b2ea59,not_as_described,Perfume quality is lower than expected and previous purchases.
+d051e989fea2d657460b1bae7169afbd,not_as_described,"Product quality did not meet expectations, returning it."
+e97be4601a6fa63ed4bb9f20a944a396,not_received,Order has not arrived and no notification was sent.
+ea38158dab891e619d3226c31cc60e2f,not_as_described,Product quality left much to be desired.
+c2f1bf051b3f485c9f71bcad74b49308,not_as_described,Product arrived without manual and appeared used.
+7f88572b1b1cd27bedc3ee707cb69712,not_as_described,"Very weak fragrance, product appears to be counterfeit."
+98e5c6962f35fb49e0ce132d43b8ed77,not_as_described,Poor quality product with very weak resistance.
+5996f015679189ea4416c5c7b73f3e30,late_delivery,"Product was delivered, but took too long."
+f8318b8dfa51a8c7a239f190cec30816,not_received,Asking when the delivery will happen.
+6125f0c76587f106f8593c1a8f1edb92,wrong_product,Received washing machine cover in wrong size.
+59c45120064c0bcfda4c98c099fb9acc,damaged_or_defective,Fake product with scratches on the screen.
+e8eb3d45b060370d7da1703f095b593c,not_received,Product never arrived and store did not reply messages.
+50cf6c77e0ef5751aa4193960a1ce51b,damaged_or_defective,Seal is weak and leaking.
+1030493aa553ec4f90c6f5843b4df621,not_as_described,Product is different from expected with poor sound and connection.
+7039e20686ccf338c13f9dd850fe5e5e,missing_items,"Order incomplete, missing one cartridge despite invoice."
+3859d922360acb3d9acbd22e9b1d3d31,damaged_or_defective,Product arrived defective and does not turn on.
+31e60ea253684567293ba02673d47914,wrong_product,"Delivered a different, lower quality product than advertised."
+b23884a121b0d630f7f4a8120aa9b0e2,missing_items,"Missing cushion, and sterilizer box arrived damaged."
+49f3989fdff3c465e56b11bea4009ac5,not_received,Did not receive the order.
+0bc389c7e84c2a5fd44ad7836d94cd83,not_received,"Did not receive products or invoice, and no phone support."
+85f5e7fd31952fe2733c02f90ff88d38,not_received,Customer never received the product and wants to exchange.
+e238185fa4b23a79140b1c11df690d99,missing_items,Paid for two items but only one arrived.
+c3e3262d732c0a6b4c3d01f4538a95bf,missing_items,Did not receive the correct quantity and waiting for reply.
+f735225ee3fe196ab804bf330e5fc364,damaged_or_defective,Clock hands stopped working on the same day received.
+1c446e901435104da84d8ae77f7d39f9,not_received,"Product has not arrived yet, requesting refund."
+aed4d3206b5f7198dcfa96d99877d6ff,not_received,The order was not delivered.
+cf7894a01d39387c69b573315e850a4c,not_received,"Product was not delivered, demanding a refund."
+8758550b654c71f147357e90a12f8867,not_as_described,Wallet is too big and outside traditional standards.
+765e77727f9e2f992854535a9679952b,late_delivery,Seller delayed shipping and product has not arrived yet.
+96667382e8a1867dcae942a21d7e02f3,late_delivery,Delivery deadline expired and product was not delivered.
+84cabc30f97a349b59e80c6f4a782977,not_received,Did not receive the product.
+11d5fe6e2087fe51dde5b633725e8f33,wrong_product,Received scissors of a different model and color.
+67885d53e287b748a706aa79d8e530f2,late_delivery,Delayed delivery.
+2ddce679716d5a677ea18fbb8a13b534,service_issue,"Delayed cancellation notice, missed gift deadline, no refund yet."
+c27d249bf194633c43767e22eb0493d6,late_delivery,Delivery is late and still has not arrived.
+497f8e655482498f4fa9b0e264accf4a,not_as_described,Product is of very poor quality.
+1467012b095deca935230eaca065f42c,wrong_product,Ordered one color and received another.
+b3e872bf70b6b54f82b468147ad1319d,service_issue,Product was not at the post office for pickup.
+28e0bc2d5fd816e013b268064b45d8b1,not_received,Paid for shipping and did not receive the product.
+ec25b17013f463f5f8e09af65e9a1fbc,not_received,Cannot recommend store as product was not received.
+5aae83cb75b399520cfe95604b8aa05d,missing_items,"Ordered black and color cartridges, color one never arrived."
+01822b206cbbf85560305930977ca8f7,late_delivery,"Delivery issue reported, delayed customer service response."
+248a0f310a227d8888a0daa0d85e7b20,late_delivery,Order is past the estimated delivery date.
+8c76d52672aa4da7b7ffa68060b9fabb,not_received,Still waiting for the product to arrive.
+7c13593fbb3317137ce7d58995ea1ba1,missing_items,"Only the invoice arrived, no product."
+7ba96f95841f5317463f8a4bba91a879,late_delivery,Delay in delivery
+cd76397f23913425751779c775bb8499,not_received,Product not delivered after a month with no refund explanation
+cc938526ed131efccd9cfb84d0a31f5a,wrong_product,Received a different brand than ordered
+7c88c29407e82fbac5ddc261ba59cdd3,missing_items,Received only two of five lamps ordered
+85a7a4fb8e0cc2de46ec8bbeb1308947,wrong_product,Received a dual USB charger instead of iPhone charger
+23c61a533808b4764335b13fa9bef443,other,Highly recommend
+bfc09a1f0c25985c969a7a048f38adda,damaged_or_defective,The mirror arrived very scratched and terrible
+c0a7a991d26976cd59e8a25e64062d25,other,"Good product, my daughter loved it"
+43280506a3d8d2c879f01a4a98701f45,missing_items,Bought 5 pendant lights and received only 3
+b0b6250dcb1edff49cded259ab14e8cc,wrong_product,Received a different chair model than chosen
+270a08be0e0d84171af358127ad43918,not_as_described,Sofa cover with terrible quality
+18541b22340aae377d731bcf740d1595,not_received,Unfortunately I have not received the product yet
+f01d1292f0cdd12b184e7e0c49528da2,wrong_product,Ordered beige and received black with a different design
+9d3ebc41e0557af28115d2edc2f2765a,not_received,No information received so far
+0129b638739c9008f9d6fb068da23e22,other,Do not know what happened
+6060ab5c65e6a7c657ad4d4bdcf07b08,wrong_product,"Wrong size kettle delivered, poor quality and scratched"
+9983b13b1075042219e24083c7398b07,damaged_or_defective,Clock arrived broken with no success in exchange
+0a17a80d17d08afa96fcf81a39c32c62,wrong_product,"Wrong product sent, returning for refund"
+bb2810db10122816078f39284c68f2d1,late_delivery,Very long delay in delivery
+ec4d5b503b4ed1989e1eff726974d98d,not_received,The product does not arrive
+20837da7ec7a629d9c0ab70280c5cf3c,missing_items,Bought two products and received only one
+338632274a93a44373237d6307f534e9,damaged_or_defective,Too slow for a poor quality product that arrived bent
+e11e331528b0858e4fadc6214c73736c,not_as_described,On-time delivery but very low quality product
+00ce8865795823c7ceb6234fc4e046ed,not_as_described,Product very different from announcement with poor stitching
+c3d03d375a3169a02f2e54f0433d4e1b,service_issue,"Wrong product received, no customer service response for return"
+d36c41b88586fe863a44db0d0e84effe,not_as_described,"Poor fabric quality, thinner than expected."
+8bbdf91a176b4c6910f4b4999fb13580,service_issue,Vague tracking information and poor order updates.
+38d0c8c8a7ae5eedd6a5d3afc87b72aa,not_received,"Very delayed delivery, product not received yet."
+f9e24b292db472d101af0508ac4c019d,missing_items,One chair was missing from the order.
+a4480d6565048ea43ec25f519d540614,late_delivery,Very long delay and no information provided.
+1d5b8cc3cac5888ebfc80a0dcd337f07,not_received,Items not received while other items arrived.
+1d5b8cc3cac5888ebfc80a0dcd337f07,not_received,Items not received while other items arrived.
+b705e9809054fd5c6dc07e09d2a17043,service_issue,"Sold out item, cancellation issues, and poor service."
+20998804e742d5f05b80d95aead8e0c7,late_delivery,Delivery period took too long.
+ddf12e9921f5ea99f6ce41d06fc4ee7d,other,Customer does not recommend the product.
+681a450c0c294390422a8557d645d03d,late_delivery,Product missed its delivery deadline.
+17bf199dad9351d93c2c7b35963b5e1a,service_issue,No feedback provided regarding delivery failure.
+d69fcd69f7fb8e5378c8aebaadbadd2f,damaged_or_defective,One of the lamps arrived broken.
+3310345582c65826f31d3c331aab7a11,not_as_described,"Towels are rough, thin, and misleading."
+ef181093d964e9871504d6eb31a68b54,not_as_described,Product does not fulfill its promises.
+7f6e2e0c6fe79e876261b2fa3d4a51bd,not_as_described,Watch is smaller than described and pictured.
+b9326e8616bfd6040691de0f511a919e,not_received,Delivery not received and customer service unresponsive.
+c6516c06c0d4d740735aa0f108b3a5a7,not_as_described,Headphone quality is poor and seems fake.
+bd712ab77b38f97b90a1ff95d7151e7b,damaged_or_defective,Medicine bottles arrived violated and unsealed.
+63ce4901a793a21bfc50b15675ed363c,not_received,Product not received and no delivery estimate.
+81dafff2e05211f93cc251a32732e24c,wrong_product,Wrong item delivered with invoice in another name.
+77fd8abcd41a384690d832b347594fc5,not_as_described,Product color is very different from the photo.
+dbbead3c5e041c545281902d86b29db0,missing_items,Ordered two items but only one arrived.
+716fa137edff8838adff0d9f70703e41,service_issue,Seller transfer issues and missing invoice.
+a26e963d873775389ca30af15e7694fb,damaged_or_defective,Product poorly sealed and leaked paint everywhere.
+214deaabf69eb3d26c7bae540e03d1b2,late_delivery,Excessive delay in delivery.
+17f1f63fd0d9fad6d9d2f5fae225d68b,service_issue,Missing items and no customer service response received.
+2d0d80576ee9bbab49cc108d9ec7a0fb,service_issue,"Defective product returned, but no refund or update received."
+853350b029b9f93b256373868d2cb13a,not_as_described,The offered product is not the same as delivered.
+20d6abc8336d724ddb68d8dec10d5845,late_delivery,Delivery is late past the deadline.
+deff1f0853e25b9cc02476848131b52e,not_received,Have not received it yet.
+0a2aeffc195ac033d69f0aad32b1edf5,missing_items,Paid for two towels but only received one.
+bb5d57e5e35bd19706154b962a62ebc7,missing_items,"Ordered three curtains, only one was delivered."
+28f4c89b661532d392fbb2307db4b142,not_as_described,Product quality is much lower than expected.
+c9a369ece58998f19bed1ee70db6297b,missing_items,"Ordered 3 units, only 1 unit arrived."
+fb1321b312a6afbf2fb5d308d66dca71,damaged_or_defective,Late delivery and product arrived with defects.
+a87ec51be1a3a393778f97a66998b369,wrong_product,Wrong ink cartridges delivered; requesting a refund.
+4c36d261a36a98c4b322f635c4c370d1,not_received,Product not delivered a month after purchase.
+fb83e6cb1e56797aacaeb0686c9202b2,missing_items,"Ordered a kit of two, paid for two, received one."
+32838f58f834c1635096dfff04eea07f,service_issue,Customer demanding a refund.
+4042576c22e8fc636c793ab6fee3ea1d,not_received,Product was not delivered.
+24d29d7003241863ee30d77750b189a2,not_received,Did not deliver the product.
+1505b3f70ffd4ca313ab2a11f5122a64,service_issue,Customer requesting a money refund.
+fac6571201b18fdf3b22db06450a8f7a,not_received,Did not receive my purchase.
+08b14f5019e574219597c5b85a6fe11f,wrong_product,Lunchbox came in the wrong color and cannot be exchanged.
+1c579127a6869cf10a62026f5ea75204,wrong_product,Received green butterfly stickers instead of the pink ones ordered.
+79dec548891d0737a6fa7e71fb0385e5,service_issue,"Product works and arrived on time, but no invoice issued."
+b16f8ba8d2a8677c090ae8f36d095db1,not_received,I have not received it yet.
+61f417491a5ba5eb62ce4023fc15a1bf,missing_items,Arrived missing one piece.
+44bb8c2ad3bb9c2bb3552a034eeffc4c,wrong_product,"Ordered a metallic red water fountain, received a pink one."
+80f1340fba5fdae06be5b19a498541b0,missing_items,Ordered two items but only received one.
+7a3fb462e72b1e2b1e68f1f1699c43fc,not_as_described,Poor fabric quality considering the price paid.
+05bfc02874ba328dd8d96926f79c3cbe,not_as_described,Rug pile is shorter than described.
+c5b1543a4748b93ed8eb2dfca4e11198,wrong_product,Received wrong product and exchange was refused.
+9ccb5308ab1cfc3b9199e67c7b00004c,damaged_or_defective,Product arrived broken inside the box.
+a42830cfaa99e52ca583f21d91b81dcf,not_received,Product has not been received yet.
+3b1de1bc082d413c0583014bd2e4782a,not_as_described,"Bedspread is thin, faded, and poor quality."
+50873387202cf407932d93a264b36271,service_issue,No reply regarding the delayed massager delivery.
+22f1429c44c757fb27fed0182fb78dab,late_delivery,Delivery is two days late.
+e34fd36927c18de73e4edbfec0ae4ba7,not_as_described,Keyboard is incompatible with Mac Mini.
+fffd68e8a9fb73a56a2f504011b0f1f1,not_as_described,Very poor quality product.
+444d9dcb28e9b964627314fe5873a1e1,missing_items,"Only one of two MP3 players arrived, no support."
+f5da89cb294381e77da561e35c89389a,not_received,Product was not received.
+fdd3fea45535b3b6e2a9763bdf22fcd6,missing_items,Ordered two scales but only one was delivered.
+fc89d30e5b1a489b273b114d04e3bfc6,missing_items,"Received two suitcases instead of three, no response."
+045d330f147f09c3bd2426266ec5d414,late_delivery,Complaint about delayed delivery.
+4c3aa7cff3e114947bbfb9b8bdf12e26,not_received,Product was never received.
+8c4914594f9999082293dfcbfc19683d,not_received,Still waiting for the waterfall item.
+5e63a03c44a7415aeff1778a0f960fdd,service_issue,Cannot reach customer service and product not received.
+a074a7b17119653287035cfbcbac4b7c,damaged_or_defective,"Damaged backrest, wheels do not turn, bad packaging."
+317fe58503a6f37404cce852649ca0b4,not_received,Did not receive the product.
+ba69f69a15cb6150534acdffbcb4e731,damaged_or_defective,Product arrived defective and no response to request.
+78646aeb7460fb178278b8543218fcff,not_as_described,Product is different from expected.
+676ec543b8a320e7351ab2fd0907b30b,not_received,Still waiting for delivery.
+3aa93a18e63fa74c4534ae0135bdccca,not_as_described,Poor product quality for the price paid.

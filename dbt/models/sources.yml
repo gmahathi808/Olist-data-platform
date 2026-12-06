@@ -14,3 +14,9 @@ sources:
       - name: sellers
       - name: geolocation
       - name: category_translation
+
+  - name: llm
+    description: "Complaint categories created by llm/tag_reviews.py (Google Gemini) for a sample of low reviews."
+    schema: llm
+    tables:
+      - name: review_tags
