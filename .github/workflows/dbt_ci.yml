@@ -18,7 +18,7 @@ jobs:
       DBT_PASSWORD: ${{ secrets.DBT_PASSWORD }}
       DBT_DBNAME: ${{ secrets.DBT_DBNAME }}
       DATABASE_URL: ${{ secrets.DATABASE_URL }}
-
+      DBT_PARTIAL_PARSE: "false"   # always parse the project from scratch in CI
     steps:
       - name: Check out the code
         uses: actions/checkout@v4
